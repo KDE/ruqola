@@ -1375,6 +1375,11 @@
       <description>
         <ul>
           <li>Show status custom text</li>
+          <li xml:lang="ca">Mostra el text d'estat personalitzat</li>
+          <li xml:lang="nl">Aangepaste tekst voor statusweergave</li>
+          <li xml:lang="pt-BR">Mostrar texto personalizado de status</li>
+          <li xml:lang="ru">Показ пользовательского текста статуса</li>
+          <li xml:lang="uk">Реалізовано показ нетипового тексту стану</li>
           <li>Minimum RC server support 7.0.</li>
           <li xml:lang="ar">الحد الأدنى لإصدار خادم RC هو 7.0.</li>
           <li xml:lang="ca">Implementació mínima de servidor RC 7.0.</li>
