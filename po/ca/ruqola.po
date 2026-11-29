@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-26 09:24+0100\n"
+"PO-Revision-Date: 2026-11-28 09:46+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -2596,11 +2596,9 @@ msgid "Bot"
 msgstr "Bot"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Ha fallat: %1"
+msgstr "Fins a: %1"
 
 #: core/utils.cpp:94 core/utils.cpp:369
 #, kde-format
@@ -10592,25 +10590,22 @@ msgstr "Disminueix la mida de la lletra"
 #: widgets/misc/clearaftercombobox.cpp:23
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "No netegis"
 
 #: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 minut"
+msgstr "30 minuts"
 
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 hora"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Personalitzat"
+msgstr "Personalitzat…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10684,10 +10679,9 @@ msgid "Message Status:"
 msgstr "Missatge d'estat:"
 
 #: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Text de l'estat:"
+msgstr "Neteja l'estat després de:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format

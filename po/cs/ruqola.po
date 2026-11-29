@@ -1004,9 +1004,7 @@ msgid "Impossible to start create discussion job"
 msgstr "Nelze exportovat data."
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
 msgstr "Vytvořit místnost"
 
@@ -10511,13 +10509,12 @@ msgstr "%1 minuta"
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 hodina"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Vlastní"
+msgstr "Vlastní…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format

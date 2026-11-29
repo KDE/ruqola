@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-26 08:40+0200\n"
+"PO-Revision-Date: 2026-11-28 12:52+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -2618,11 +2618,9 @@ msgid "Bot"
 msgstr "Бот"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Помилка: %1"
+msgstr "До: %1"
 
 #: core/utils.cpp:94 core/utils.cpp:369
 #, kde-format
@@ -10665,25 +10663,22 @@ msgstr "Зменшити розмір шрифту"
 #: widgets/misc/clearaftercombobox.cpp:23
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "Не знімати"
 
 #: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 хвилина"
+msgstr "30 хвилин"
 
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 години"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Нетиповий"
+msgstr "Нетиповий…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10757,10 +10752,9 @@ msgid "Message Status:"
 msgstr "Стан повідомлення:"
 
 #: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Текст стану:"
+msgstr "Зняти стан після:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format
