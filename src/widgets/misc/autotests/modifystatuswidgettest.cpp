@@ -9,6 +9,7 @@
 #include "misc/clearaftercombobox.h"
 #include "misc/modifystatuswidget.h"
 #include "misc/statuscombobox.h"
+#include <QDateTimeEdit>
 #include <QFormLayout>
 #include <QLineEdit>
 #include <QTest>
@@ -40,14 +41,21 @@ void ModifyStatusWidgetTest::shouldHaveDefaultValues()
 
     auto mClearAfterCombobox = w.findChild<ClearAfterCombobox *>(u"mClearAfterCombobox"_s);
     QVERIFY(mClearAfterCombobox);
+
+    auto mDateTimeEdit = w.findChild<QDateTimeEdit *>(u"mDateTimeEdit"_s);
+    QVERIFY(mDateTimeEdit);
 }
 
 void ModifyStatusWidgetTest::changeStatusMessage()
 {
     ModifyStatusWidget w;
+
+    auto mClearAfterCombobox = w.findChild<ClearAfterCombobox *>(u"mClearAfterCombobox"_s);
+    QVERIFY(!mClearAfterCombobox->isEnabled());
     const QString messages = u"messages"_s;
     w.setMessageStatus(messages);
     QCOMPARE(w.messageStatus(), messages);
+    QVERIFY(mClearAfterCombobox->isEnabled());
 }
 
 #include "moc_modifystatuswidgettest.cpp"

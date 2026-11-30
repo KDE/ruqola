@@ -23,6 +23,9 @@ public:
     [[nodiscard]] QString messageStatus() const;
     void setMessageStatus(const QString &statusStr);
 
+    [[nodiscard]] qint64 messageStatusExpireAt() const;
+    void setMessageStatusExpireAt(qint64 expireAt);
+
 private:
     ModifyStatusWidget *const mModifyStatusWidget;
 };

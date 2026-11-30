@@ -13,6 +13,7 @@
 class QLineEdit;
 class StatusCombobox;
 class ClearAfterCombobox;
+class QDateTimeEdit;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ModifyStatusWidget : public QWidget
 {
     Q_OBJECT
@@ -26,8 +27,12 @@ public:
     void setStatus(User::PresenceStatus status);
     void setMessageStatus(const QString &statusStr);
 
+    [[nodiscard]] qint64 messageStatusExpireAt() const;
+    void setMessageStatusExpireAt(qint64 expireAt);
+
 private:
     StatusCombobox *const mStatusCombobox;
     QLineEdit *const mStatusLineEdit;
     ClearAfterCombobox *const mClearAfterCombobox;
+    QDateTimeEdit *const mDateTimeEdit;
 };

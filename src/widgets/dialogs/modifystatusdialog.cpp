@@ -52,4 +52,14 @@ void ModifyStatusDialog::setMessageStatus(const QString &statusStr)
     mModifyStatusWidget->setMessageStatus(statusStr);
 }
 
+qint64 ModifyStatusDialog::messageStatusExpireAt() const
+{
+    return mModifyStatusWidget->messageStatusExpireAt();
+}
+
+void ModifyStatusDialog::setMessageStatusExpireAt(qint64 expireAt)
+{
+    mModifyStatusWidget->setMessageStatusExpireAt(expireAt);
+}
+
 #include "moc_modifystatusdialog.cpp"

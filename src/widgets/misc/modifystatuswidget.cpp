@@ -10,6 +10,7 @@
 #include "misc/statuscombobox.h"
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
+#include <QDateTimeEdit>
 #include <QFormLayout>
 #include <QLineEdit>
 
@@ -19,6 +20,7 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
     , mStatusCombobox(new StatusCombobox(this))
     , mStatusLineEdit(new QLineEdit(this))
     , mClearAfterCombobox(new ClearAfterCombobox(this))
+    , mDateTimeEdit(new QDateTimeEdit(this))
 {
     auto mainLayout = new QFormLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -27,6 +29,11 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
     mStatusCombobox->setObjectName(u"mStatusCombobox"_s);
     mClearAfterCombobox->setObjectName(u"mClearAfterCombobox"_s);
     mClearAfterCombobox->setEnabled(false);
+
+    mDateTimeEdit->setObjectName(u"mDateTimeEdit"_s);
+    mDateTimeEdit->setVisible(false);
+    // TODO verify
+    mDateTimeEdit->setDateTime(QDateTime::currentDateTime());
 
     mStatusCombobox->setUseOnlyStandardStatus();
 
@@ -40,6 +47,8 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
     mainLayout->addRow(i18n("Status:"), mStatusCombobox);
     mainLayout->addRow(i18n("Message Status:"), mStatusLineEdit);
     mainLayout->addRow(i18n("Clear Status After:"), mClearAfterCombobox);
+    mainLayout->addRow(mDateTimeEdit);
+    connect(mClearAfterCombobox, &ClearAfterCombobox::customRequested, mDateTimeEdit, &QDateTimeEdit::setVisible);
 }
 
 ModifyStatusWidget::~ModifyStatusWidget() = default;
@@ -62,6 +71,16 @@ User::PresenceStatus ModifyStatusWidget::status() const
 void ModifyStatusWidget::setStatus(User::PresenceStatus status)
 {
     mStatusCombobox->setStatus(status);
+}
+
+qint64 ModifyStatusWidget::messageStatusExpireAt() const
+{
+    return mDateTimeEdit->dateTime().toMSecsSinceEpoch();
+}
+
+void ModifyStatusWidget::setMessageStatusExpireAt(qint64 expireAt)
+{
+    mDateTimeEdit->setDateTime(QDateTime::fromMSecsSinceEpoch(expireAt, QTimeZone::utc()));
 }
 
 #include "moc_modifystatuswidget.cpp"

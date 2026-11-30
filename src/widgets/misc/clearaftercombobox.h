@@ -22,7 +22,7 @@ public:
     ~ClearAfterCombobox() override;
 
 Q_SIGNALS:
-    void customRequested();
+    void customRequested(bool state);
 
 private:
     LIBRUQOLAWIDGETS_NO_EXPORT void init();

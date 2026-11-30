@@ -13,7 +13,9 @@ ClearAfterCombobox::ClearAfterCombobox(QWidget *parent)
     init();
     setSizeAdjustPolicy(QComboBox::AdjustToContents);
 
-    // TODO connect to activated
+    connect(this, &QComboBox::activated, this, [this]() {
+        Q_EMIT customRequested(currentData().value<ClearAfterCombobox::Expire>() == ClearAfterCombobox::Expire::Custom);
+    });
 }
 
 ClearAfterCombobox::~ClearAfterCombobox() = default;
