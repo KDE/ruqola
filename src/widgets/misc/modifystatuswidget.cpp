@@ -26,12 +26,16 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
 
     mStatusCombobox->setObjectName(u"mStatusCombobox"_s);
     mClearAfterCombobox->setObjectName(u"mClearAfterCombobox"_s);
+    mClearAfterCombobox->setEnabled(false);
 
     mStatusCombobox->setUseOnlyStandardStatus();
 
     mStatusLineEdit->setObjectName(u"mStatusLineEdit"_s);
     mStatusLineEdit->setClearButtonEnabled(true);
     KLineEditEventHandler::catchReturnKey(mStatusLineEdit);
+    connect(mStatusLineEdit, &QLineEdit::textChanged, this, [this](const QString &str) {
+        mClearAfterCombobox->setEnabled(!str.isEmpty());
+    });
 
     mainLayout->addRow(i18n("Status:"), mStatusCombobox);
     mainLayout->addRow(i18n("Message Status:"), mStatusLineEdit);
