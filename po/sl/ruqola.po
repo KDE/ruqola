@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-09 07:05+0100\n"
+"PO-Revision-Date: 2026-11-29 17:06+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -903,10 +903,9 @@ msgid "Misc"
 msgstr "Razno"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Direct Messages…"
+#, kde-format
 msgid "Create Direct Message"
-msgstr "Ustvari neposredna sporočila…"
+msgstr "Ustvari neposredno sporočilo"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:46
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:54
@@ -936,35 +935,29 @@ msgid "No account found"
 msgstr "Ni najdenega računa"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:55
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing user names"
-msgstr "Manjka ime uporabnika"
+msgstr "Manjkajo imena uporabnikiv"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Direct Messages - %1"
+#, kde-format
 msgid "Create direct message failed: %1"
-msgstr "Ustvari neposredna sporočila - %1"
+msgstr "Ustvarjanje neposrednega sporočila ni uspelo: %1"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create direct message job"
-msgstr "Ni mogoče začeti naloge odlikovanja sporočil z zvezdico"
+msgstr "Ni mogoče začeti opravila za ustvarjanje neposrednega sporočila"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:30
-#, fuzzy, kde-format
-#| msgid "Create Discussion…"
+#, kde-format
 msgid "Create Discussion"
-msgstr "Ustvari razpravo…"
+msgstr "Ustvari razpravo"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Missing room identifier"
+#, kde-format
 msgid "Missing parent room identifier"
-msgstr "Manjka določilnik sobe"
+msgstr "Manjka nadrejeni določilnik sobe"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
@@ -977,80 +970,65 @@ msgid "No room found with identifier \"%1\""
 msgstr "Sobe z določilnikom \"%1\" ni bilo mogoče najti"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:74
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing discussion name"
-msgstr "Manjka ime uporabnika"
+msgstr "Manjka ime razprave"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:108
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Discussion - %1"
+#, kde-format
 msgid "Create discussion failed: %1"
-msgstr "Ustvari razpravo - %1"
+msgstr "Neuspelo ustvarjanje razprave: %1"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:111
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create discussion job"
-msgstr "Ni mogoče začeti opravila posodabljanja nastavitev sobe"
+msgstr "Ni mogoče začeti opravila za ustvarjanje razprave"
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
 msgstr "Ustvari sobo"
 
 #: core/mcpserver/createroom/createroomtool.cpp:63
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing room name"
-msgstr "Manjka ime uporabnika"
+msgstr "Manjka ime sobe"
 
 #: core/mcpserver/createroom/createroomtool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Create room failed: %1"
-msgstr "Neuspelo iskanje: %1"
+msgstr "Ustvarjanje sobe ni uspelo: %1"
 
 #: core/mcpserver/createroom/createroomtool.cpp:92
 #: core/mcpserver/createroom/createroomtool.cpp:103
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create room job"
-msgstr "Ni mogoče začeti opravila posodabljanja nastavitev sobe"
+msgstr "Opravila za ustvarjanje sobe ni mogoče zagnati"
 
 #: core/mcpserver/createteam/createteamtool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Team"
+#, kde-format
 msgid "Create Team"
 msgstr "Ustvari ekipo"
 
 #: core/mcpserver/createteam/createteamtool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing team name"
-msgstr "Manjka ime uporabnika"
+msgstr "Manjka ime ekipe"
 
 #: core/mcpserver/createteam/createteamtool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Create team failed: %1"
-msgstr "Odlikovanje sporočila z zvezdico ni uspelo: %1"
+msgstr "Ustvarjanje ekipe ni uspelo: %1"
 
 #: core/mcpserver/createteam/createteamtool.cpp:87
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create team job"
-msgstr "Ni mogoče začeti naloge odlikovanja sporočil z zvezdico"
+msgstr "Ustvarjanja ekipe ni mogoče začeti"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:29
-#, fuzzy, kde-format
-#| msgid "Go to Message"
+#, kde-format
 msgid "Get Message"
-msgstr "Sporočilo"
+msgstr "Dobi sporočilo"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:54
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:53
@@ -1061,22 +1039,19 @@ msgid "Missing message identifier"
 msgstr "Manjka določilnik sobe"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:66
-#, fuzzy, kde-format
-#| msgid "Message not found."
+#, kde-format
 msgid "Message not found"
-msgstr "Sporočila ni mogoče najti."
+msgstr "Sporočila ni mogoče najti"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Get message failed: %1"
-msgstr "Odlikovanje sporočila z zvezdico ni uspelo: %1"
+msgstr "Pridobivanje sporočila ni uspelo: %1"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:95
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to get message"
-msgstr "Opravila za pripenjanje sporočila ni mogoče zagnati"
+msgstr "Sporočila ni mogoče pridobiti"
 
 #: core/mcpserver/getmystatus/getmystatustool.cpp:27
 #, kde-format
@@ -1226,29 +1201,24 @@ msgid "Impossible to start pin message job"
 msgstr "Opravila za pripenjanje sporočila ni mogoče zagnati"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Sound Message"
+#, kde-format
 msgid "React on Message"
-msgstr "Ustvari zvočno sporočilo"
+msgstr "Odzovi se na sporočilo"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:65
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing emoji"
-msgstr "Manjka ime uporabnika"
+msgstr "Manjka čustvenček"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:82
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "React on message failed: %1"
-msgstr "Odlikovanje sporočila z zvezdico ni uspelo: %1"
+msgstr "Odziv na sporočilo ni uspelo: %1"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to start react on message job"
-msgstr "Opravila za pripenjanje sporočila ni mogoče zagnati"
+msgstr "Opravila za odzivanje na sporočila ni mogoče zagnati"
 
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:35
 #, kde-format
@@ -2546,13 +2516,12 @@ msgstr "Počisti podatkovno bazo (Uporabljajte previdno)"
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Navedi podprta orodja MCP in končaj."
 
 #: core/ruqolacommandlineparser.cpp:85
-#, fuzzy, kde-format
-#| msgid "List Rooms"
+#, kde-format
 msgid "List of Tools:"
-msgstr "Seznam sob"
+msgstr "Seznam orodij:"
 
 #: core/timestamp/timestampinmessagesconverter.cpp:57
 #, kde-format
@@ -2645,11 +2614,9 @@ msgid "Bot"
 msgstr "Bot"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Neuspelo: %1"
+msgstr "Do: %1"
 
 #: core/utils.cpp:94 core/utils.cpp:369
 #, kde-format
@@ -4077,21 +4044,18 @@ msgid "Delete All Messages"
 msgstr "Izbriši vsa sporočila"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:64
-#, fuzzy, kde-format
-#| msgid "No user found"
+#, kde-format
 msgid "No reported user found"
-msgstr "Ni zadetkov med uporabniki"
+msgstr "Ni najdenega prijavljenega uporabnika"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:69
-#, fuzzy, kde-format
-#| msgid "%1 user (Total: %2)"
-#| msgid_plural "%1 users (Total: %2)"
+#, kde-format
 msgid "%1 reported user (Total: %2)"
 msgid_plural "%1 reported users (Total: %2)"
-msgstr[0] "%1 uporabnik (skupaj: %2)"
-msgstr[1] "%1 uporabnika (skupaj: %2)"
-msgstr[2] "%1 uporabniki (skupaj: %2)"
-msgstr[3] "%1 uporabnikov (skupaj: %2)"
+msgstr[0] "%1 prijavljenih uporabnikov (skupaj: %2)"
+msgstr[1] "%1 prijavljen uporabnik (skupaj: %2)"
+msgstr[2] "%1 prijavljena uporabnika (skupaj: %2)"
+msgstr[3] "%1 prijavljeni uporabniki (skupaj: %2)"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:137
 #, kde-format
@@ -8246,19 +8210,16 @@ msgstr "Odstrani kategorijo"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgid "Team already exists."
+#, kde-format
 msgid "This name %1 already exists."
-msgstr "Ekipa že obstaja."
+msgstr "To ime %1 že obstaja."
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Category"
+#, kde-format
 msgctxt "@title:window"
 msgid "Category"
-msgstr "Katagorija"
+msgstr "Kategorija"
 
 #: widgets/category/managecategorieswidget.cpp:196
 #, kde-format
@@ -10624,25 +10585,22 @@ msgstr "Zmanjšaj pisavo"
 #: widgets/misc/clearaftercombobox.cpp:23
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "Ne počisti"
 
 #: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 minut"
+msgstr "30 minut"
 
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 uro"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Po meri"
+msgstr "Po meri…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10716,10 +10674,9 @@ msgid "Message Status:"
 msgstr "Stanje sporočila:"
 
 #: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Besedilo stanja:"
+msgstr "Počisti stanje po:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format

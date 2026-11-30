@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-26 06:23+0100\n"
+"PO-Revision-Date: 2026-11-29 06:33+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1880,7 +1880,7 @@ msgstr "ჩართვის დრო"
 #: core/model/emoticonmodel.cpp:87
 #, kde-format
 msgid "Custom"
-msgstr "ხელით მითითებული"
+msgstr "მორგებული"
 
 #: core/model/inputcompletermodel.cpp:40
 #, kde-format
@@ -2588,11 +2588,9 @@ msgid "Bot"
 msgstr "ბოტი"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "შეცდომა: %1"
+msgstr "სანამ: %1"
 
 #: core/utils.cpp:94 core/utils.cpp:369
 #, kde-format
@@ -10530,25 +10528,22 @@ msgstr "ფონტის შემცირება"
 #: widgets/misc/clearaftercombobox.cpp:23
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "არ გასუფთავდეს"
 
 #: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 წუთი"
+msgstr "30 წუთი"
 
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 საათი"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "ხელით მითითებული"
+msgstr "მორგებული…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10622,10 +10617,9 @@ msgid "Message Status:"
 msgstr "სტატუსის შეტყობინება:"
 
 #: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "სტატუსის ტექსტი:"
+msgstr "სტატუსის გასუფთავება დროის შემდეგ:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format

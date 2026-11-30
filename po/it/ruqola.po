@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-20 14:03+0100\n"
+"PO-Revision-Date: 2026-11-28 13:20+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -903,10 +903,9 @@ msgid "Misc"
 msgstr "Varie"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Direct Messages…"
+#, kde-format
 msgid "Create Direct Message"
-msgstr "Crea messaggi diretti…"
+msgstr "Crea messaggi diretti"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:46
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:54
@@ -936,35 +935,30 @@ msgid "No account found"
 msgstr "Nessun account trovato"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:55
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing user names"
 msgstr "Nome utente mancante"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Direct Messages - %1"
+#, kde-format
 msgid "Create direct message failed: %1"
-msgstr "Crea messaggio diretto - %1"
+msgstr "Crea messaggio diretto: %1"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create direct message job"
-msgstr "Impossibile avviare l'operazione di aggiunta ai messaggi speciali"
+msgstr ""
+"Impossibile avviare la creazione di un'attività di messaggistica diretta"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:30
-#, fuzzy, kde-format
-#| msgid "Create Discussion…"
+#, kde-format
 msgid "Create Discussion"
-msgstr "Crea discussione…"
+msgstr "Crea discussione"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Missing room identifier"
+#, kde-format
 msgid "Missing parent room identifier"
-msgstr "Identificatore di stanza mancante"
+msgstr "Identificatore della stanza superiore mancante"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
@@ -977,78 +971,60 @@ msgid "No room found with identifier \"%1\""
 msgstr "Nessuna stanza trovata con identificativo «%1»"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:74
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing discussion name"
-msgstr "Nome utente mancante"
+msgstr "Nome della discussione mancante"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:108
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Discussion - %1"
+#, kde-format
 msgid "Create discussion failed: %1"
-msgstr "Crea discussione - %1"
+msgstr "Creazione della discussione non riuscita: %1"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:111
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create discussion job"
-msgstr ""
-"Impossibile avviare l'operazione di aggiornamento delle impostazioni della "
-"stanza"
+msgstr "Impossibile avviare l'attività di creazione di una discussione"
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
 msgstr "Crea stanza"
 
 #: core/mcpserver/createroom/createroomtool.cpp:63
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing room name"
-msgstr "Nome utente mancante"
+msgstr "Nome della stanza mancante"
 
 #: core/mcpserver/createroom/createroomtool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Create room failed: %1"
-msgstr "Ricerca non riuscita: %1"
+msgstr "Creazione della stanza non riuscita: %1"
 
 #: core/mcpserver/createroom/createroomtool.cpp:92
 #: core/mcpserver/createroom/createroomtool.cpp:103
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create room job"
-msgstr ""
-"Impossibile avviare l'operazione di aggiornamento delle impostazioni della "
-"stanza"
+msgstr "Impossibile avviare l'operazione di creazione della stanza"
 
 #: core/mcpserver/createteam/createteamtool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Team"
+#, kde-format
 msgid "Create Team"
 msgstr "Crea squadra"
 
 #: core/mcpserver/createteam/createteamtool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing team name"
-msgstr "Nome utente mancante"
+msgstr "Nome della squadra mancante"
 
 #: core/mcpserver/createteam/createteamtool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Get message failed: %1"
+#, kde-format
 msgid "Create team failed: %1"
-msgstr "Impossibile ricevere il messaggio: %1"
+msgstr "Creazione della squadra non riuscita: %1"
 
 #: core/mcpserver/createteam/createteamtool.cpp:87
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create team job"
-msgstr "Impossibile avviare l'operazione di aggiunta ai messaggi speciali"
+msgstr "Impossibile avviare l'attività di creazione della squadra"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:29
 #, kde-format
@@ -1226,29 +1202,24 @@ msgid "Impossible to start pin message job"
 msgstr "Impossibile avviare l'operazione di fissaggio del messaggio"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Sound Message"
+#, kde-format
 msgid "React on Message"
-msgstr "Crea un messaggio audio"
+msgstr "Reagisci al messaggio"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:65
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing emoji"
-msgstr "Nome utente mancante"
+msgstr "Emoji mancante"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:82
-#, fuzzy, kde-format
-#| msgid "Get message failed: %1"
+#, kde-format
 msgid "React on message failed: %1"
-msgstr "Impossibile ricevere il messaggio: %1"
+msgstr "Reazione al messaggio non riuscita: %1"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to start react on message job"
-msgstr "Impossibile avviare l'operazione di fissaggio del messaggio"
+msgstr "Impossibile avviare l'attività di reazione al messaggio"
 
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:35
 #, kde-format
@@ -2537,13 +2508,12 @@ msgstr "Pulisci la banca dati (da usare con cautela)"
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Elenca gli strumenti MCP supportati ed esci."
 
 #: core/ruqolacommandlineparser.cpp:85
-#, fuzzy, kde-format
-#| msgid "List Rooms"
+#, kde-format
 msgid "List of Tools:"
-msgstr "Elenca le stanze"
+msgstr "Elenco degli strumenti:"
 
 #: core/timestamp/timestampinmessagesconverter.cpp:57
 #, kde-format
@@ -8258,16 +8228,13 @@ msgstr "Rimuovi categoria"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgid "Team already exists."
+#, kde-format
 msgid "This name %1 already exists."
-msgstr "La squadra esiste già."
+msgstr "Il nome %1 esiste già."
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Category"
+#, kde-format
 msgctxt "@title:window"
 msgid "Category"
 msgstr "Categoria"
@@ -10627,25 +10594,22 @@ msgstr "Riduci il carattere"
 #: widgets/misc/clearaftercombobox.cpp:23
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "Non cancellare"
 
 #: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 minuto"
+msgstr "30 minuti"
 
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 ora"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Personalizzato"
+msgstr "Personalizzato…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10719,10 +10683,9 @@ msgid "Message Status:"
 msgstr "Stato del messaggio:"
 
 #: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Testo di stato:"
+msgstr "Cancella lo stato dopo:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format
