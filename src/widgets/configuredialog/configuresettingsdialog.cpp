@@ -61,7 +61,7 @@ ConfigureSettingsDialog::ConfigureSettingsDialog(QWidget *parent)
 
     const QString generalPageName = i18nc("@title Preferences page name", "General");
     mConfigureGeneralWidgetPage = new KPageWidgetItem(mConfigureGeneralWidget, generalPageName);
-    mConfigureGeneralWidgetPage->setIcon(QIcon::fromTheme(u"ruqola"_s));
+    mConfigureGeneralWidgetPage->setIcon(QIcon(u":/ruqola/ruqola.svg"_s));
     addPage(mConfigureGeneralWidgetPage);
 
     const QString accountPageName = i18nc("@title Preferences page name", "Accounts");
