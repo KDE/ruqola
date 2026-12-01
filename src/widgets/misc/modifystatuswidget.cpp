@@ -53,34 +53,22 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
 
 ModifyStatusWidget::~ModifyStatusWidget() = default;
 
-void ModifyStatusWidget::setMessageStatus(const QString &statusStr)
+ModifyStatusWidget::StatusInfo ModifyStatusWidget::statusInfo() const
 {
-    mStatusLineEdit->setText(statusStr);
+    return {
+        .status = mStatusCombobox->status(),
+        .messageStatus = mStatusLineEdit->text(),
+        .messageStatusExpireAt = mDateTimeEdit->dateTime().toMSecsSinceEpoch(),
+    };
 }
 
-QString ModifyStatusWidget::messageStatus() const
+void ModifyStatusWidget::setStatusInfo(const StatusInfo &info)
 {
-    return mStatusLineEdit->text();
-}
-
-User::PresenceStatus ModifyStatusWidget::status() const
-{
-    return mStatusCombobox->status();
-}
-
-void ModifyStatusWidget::setStatus(User::PresenceStatus status)
-{
-    mStatusCombobox->setStatus(status);
-}
-
-qint64 ModifyStatusWidget::messageStatusExpireAt() const
-{
-    return mDateTimeEdit->dateTime().toMSecsSinceEpoch();
-}
-
-void ModifyStatusWidget::setMessageStatusExpireAt(qint64 expireAt)
-{
-    mDateTimeEdit->setDateTime(QDateTime::fromMSecsSinceEpoch(expireAt, QTimeZone::utc()));
+    mStatusCombobox->setStatus(info.status);
+    mStatusLineEdit->setText(info.messageStatus);
+    if (info.messageStatusExpireAt >= 0) {
+        mDateTimeEdit->setDateTime(QDateTime::fromMSecsSinceEpoch(info.messageStatusExpireAt, QTimeZone::utc()));
+    }
 }
 
 #include "moc_modifystatuswidget.cpp"

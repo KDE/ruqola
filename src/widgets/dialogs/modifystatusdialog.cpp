@@ -6,7 +6,6 @@
 
 #include "modifystatusdialog.h"
 
-#include "misc/modifystatuswidget.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
@@ -32,34 +31,14 @@ ModifyStatusDialog::ModifyStatusDialog(QWidget *parent)
 
 ModifyStatusDialog::~ModifyStatusDialog() = default;
 
-User::PresenceStatus ModifyStatusDialog::status() const
+ModifyStatusWidget::StatusInfo ModifyStatusDialog::statusInfo() const
 {
-    return mModifyStatusWidget->status();
+    return mModifyStatusWidget->statusInfo();
 }
 
-void ModifyStatusDialog::setStatus(User::PresenceStatus status)
+void ModifyStatusDialog::setStatusInfo(const ModifyStatusWidget::StatusInfo &info)
 {
-    mModifyStatusWidget->setStatus(status);
-}
-
-QString ModifyStatusDialog::messageStatus() const
-{
-    return mModifyStatusWidget->messageStatus();
-}
-
-void ModifyStatusDialog::setMessageStatus(const QString &statusStr)
-{
-    mModifyStatusWidget->setMessageStatus(statusStr);
-}
-
-qint64 ModifyStatusDialog::messageStatusExpireAt() const
-{
-    return mModifyStatusWidget->messageStatusExpireAt();
-}
-
-void ModifyStatusDialog::setMessageStatusExpireAt(qint64 expireAt)
-{
-    mModifyStatusWidget->setMessageStatusExpireAt(expireAt);
+    mModifyStatusWidget->setStatusInfo(info);
 }
 
 #include "moc_modifystatusdialog.cpp"

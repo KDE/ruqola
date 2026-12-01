@@ -169,7 +169,9 @@ void MyAccountProfileConfigureWidget::load()
     mName->setText(mOwnUser.name());
     mUserName->setText(mOwnUser.userName());
     mNickName->setText(mOwnUser.nickName());
-    mStatusWidget->setMessageStatus(mOwnUser.statusText());
+    auto statusInfo = mStatusWidget->statusInfo();
+    statusInfo.messageStatus = mOwnUser.statusText();
+    mStatusWidget->setStatusInfo(statusInfo);
     Utils::AvatarInfo info;
     info.avatarType = Utils::AvatarType::User;
     info.identifier = mOwnUser.userName();
@@ -195,9 +197,9 @@ void MyAccountProfileConfigureWidget::save()
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::UserName;
         updateInfo.userName = mUserName->text();
     }
-    if (mStatusWidget->isEnabled() && (mOwnUser.statusText() != mStatusWidget->messageStatus())) {
+    if (const QString messageStatus = mStatusWidget->statusInfo().messageStatus; mStatusWidget->isEnabled() && (mOwnUser.statusText() != messageStatus)) {
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::StatusText;
-        updateInfo.statusText = mStatusWidget->messageStatus();
+        updateInfo.statusText = messageStatus;
     }
     if (!mName->isReadOnly() && (mOwnUser.name() != mName->text())) {
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::Name;

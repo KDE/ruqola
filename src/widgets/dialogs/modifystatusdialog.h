@@ -7,9 +7,8 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "user.h"
+#include "misc/modifystatuswidget.h"
 #include <QDialog>
-class ModifyStatusWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ModifyStatusDialog : public QDialog
 {
     Q_OBJECT
@@ -17,14 +16,8 @@ public:
     explicit ModifyStatusDialog(QWidget *parent = nullptr);
     ~ModifyStatusDialog() override;
 
-    [[nodiscard]] User::PresenceStatus status() const;
-    void setStatus(User::PresenceStatus status);
-
-    [[nodiscard]] QString messageStatus() const;
-    void setMessageStatus(const QString &statusStr);
-
-    [[nodiscard]] qint64 messageStatusExpireAt() const;
-    void setMessageStatusExpireAt(qint64 expireAt);
+    [[nodiscard]] ModifyStatusWidget::StatusInfo statusInfo() const;
+    void setStatusInfo(const ModifyStatusWidget::StatusInfo &info);
 
 private:
     ModifyStatusWidget *const mModifyStatusWidget;

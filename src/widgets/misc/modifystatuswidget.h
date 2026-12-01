@@ -18,17 +18,17 @@ class LIBRUQOLAWIDGETS_TESTS_EXPORT ModifyStatusWidget : public QWidget
 {
     Q_OBJECT
 public:
+    struct StatusInfo {
+        User::PresenceStatus status = User::PresenceStatus::Unknown;
+        QString messageStatus;
+        qint64 messageStatusExpireAt = -1;
+    };
+
     explicit ModifyStatusWidget(QWidget *parent = nullptr);
     ~ModifyStatusWidget() override;
 
-    [[nodiscard]] QString messageStatus() const;
-    [[nodiscard]] User::PresenceStatus status() const;
-
-    void setStatus(User::PresenceStatus status);
-    void setMessageStatus(const QString &statusStr);
-
-    [[nodiscard]] qint64 messageStatusExpireAt() const;
-    void setMessageStatusExpireAt(qint64 expireAt);
+    [[nodiscard]] StatusInfo statusInfo() const;
+    void setStatusInfo(const StatusInfo &info);
 
 private:
     StatusCombobox *const mStatusCombobox;

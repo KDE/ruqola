@@ -37,7 +37,7 @@ void ModifyStatusWidgetTest::shouldHaveDefaultValues()
     QVERIFY(mStatusLineEdit);
     QVERIFY(mStatusLineEdit->isClearButtonEnabled());
 
-    QVERIFY(w.messageStatus().isEmpty());
+    QVERIFY(w.statusInfo().messageStatus.isEmpty());
 
     auto mClearAfterCombobox = w.findChild<ClearAfterCombobox *>(u"mClearAfterCombobox"_s);
     QVERIFY(mClearAfterCombobox);
@@ -53,8 +53,8 @@ void ModifyStatusWidgetTest::changeStatusMessage()
     auto mClearAfterCombobox = w.findChild<ClearAfterCombobox *>(u"mClearAfterCombobox"_s);
     QVERIFY(!mClearAfterCombobox->isEnabled());
     const QString messages = u"messages"_s;
-    w.setMessageStatus(messages);
-    QCOMPARE(w.messageStatus(), messages);
+    w.setStatusInfo({.messageStatus = messages});
+    QCOMPARE(w.statusInfo().messageStatus, messages);
     QVERIFY(mClearAfterCombobox->isEnabled());
 }
 

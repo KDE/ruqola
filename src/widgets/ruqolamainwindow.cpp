@@ -1224,11 +1224,14 @@ void RuqolaMainWindow::slotStatusChanged()
     if (status == User::PresenceStatus::Unknown) {
         QPointer<ModifyStatusDialog> dlg = new ModifyStatusDialog(this);
         const auto currentStatusInfo = mCurrentRocketChatAccount->statusModel()->currentStatusInfo();
-        dlg->setMessageStatus(mCurrentRocketChatAccount->statusModel()->customText());
-        dlg->setStatus(currentStatusInfo.status);
+        dlg->setStatusInfo({
+            .status = currentStatusInfo.status,
+            .messageStatus = mCurrentRocketChatAccount->statusModel()->customText(),
+        });
         if (dlg->exec()) {
-            messageStatus = dlg->messageStatus();
-            status = dlg->status();
+            const ModifyStatusWidget::StatusInfo info = dlg->statusInfo();
+            messageStatus = info.messageStatus;
+            status = info.status;
             delete dlg;
         } else {
             mStatusComboBox->setStatus(mCurrentRocketChatAccount->statusModel()->currentUserStatus());

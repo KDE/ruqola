@@ -36,7 +36,7 @@ void ModifyStatusDialogTest::shouldHaveDefaultValues()
     auto button = w.findChild<QDialogButtonBox *>(u"button"_s);
     QVERIFY(button);
 
-    QVERIFY(w.messageStatus().isEmpty());
+    QVERIFY(w.statusInfo().messageStatus.isEmpty());
 }
 
 #include "moc_modifystatusdialogtest.cpp"
