@@ -8,6 +8,7 @@
 
 #include "connection.h"
 #include "dialogs/asktwoauthenticationpassworddialog.h"
+#include "misc/modifystatuswidget.h"
 #include "misc/passwordconfirmwidget.h"
 #include "myaccountprofileconfigureavatarwidget.h"
 #include "rocketchataccount.h"
@@ -37,12 +38,12 @@ MyAccountProfileConfigureWidget::MyAccountProfileConfigureWidget(RocketChatAccou
     , mEmailInfo(new QLabel(i18nc("@label:textbox", "Your administrator has disabled the changing of email."), this))
     , mUserNameInfo(new QLabel(i18nc("@label:textbox", "Your administrator has disabled the changing of usernames."), this))
     , mNickName(new QLineEdit(this))
-    , mStatusText(new QLineEdit(this))
     , mStatusTextInfo(new QLabel(i18nc("@label:textbox", "Your administrator has disabled the changing of status messages."), this))
     , mDeleteMyAccount(new QPushButton(i18nc("@action:button", "Delete my Account"), this))
     , mLogoutFromOtherLocation(new QPushButton(i18nc("@action:button", "Logout From Other Logged In Locations"), this))
     , mPasswordConfirmWidget(new PasswordConfirmWidget(this))
     , mRocketChatAccount(account)
+    , mStatusWidget(new ModifyStatusWidget(this))
 {
     const KStatefulBrush bgBrush(KColorScheme::View, KColorScheme::NegativeText);
     const QColor color = bgBrush.brush(palette()).color();
@@ -85,9 +86,8 @@ MyAccountProfileConfigureWidget::MyAccountProfileConfigureWidget(RocketChatAccou
     mainLayout->addRow(i18n("Nickname:"), mNickName);
     mNickName->setClearButtonEnabled(true);
 
-    KLineEditEventHandler::catchReturnKey(mStatusText);
-    mStatusText->setObjectName(u"mStatusText"_s);
-    mainLayout->addRow(i18n("Status text:"), mStatusText);
+    mStatusWidget->setObjectName(u"mStatusWidget"_s);
+    mainLayout->addRow(mStatusWidget);
 
     mStatusTextInfo->setPalette(pal);
     mStatusTextInfo->setObjectName(u"mStatusTextInfo"_s);
@@ -155,9 +155,8 @@ void MyAccountProfileConfigureWidget::initialize()
     mEmail->setReadOnly(!mRocketChatAccount->ruqolaServerConfig()->allowEmailChange());
     mEmailInfo->setVisible(!mRocketChatAccount->ruqolaServerConfig()->allowEmailChange());
 
-    mStatusText->setReadOnly(!mRocketChatAccount->ruqolaServerConfig()->allowCustomStatusMessage());
+    mStatusWidget->setEnabled(mRocketChatAccount->ruqolaServerConfig()->allowCustomStatusMessage());
     mStatusTextInfo->setVisible(!mRocketChatAccount->ruqolaServerConfig()->allowCustomStatusMessage());
-    mStatusText->setClearButtonEnabled(mRocketChatAccount->ruqolaServerConfig()->allowCustomStatusMessage());
     mPasswordConfirmWidget->setVisible(mRocketChatAccount->ruqolaServerConfig()->allowPasswordChange());
     mDeleteMyAccount->setVisible(mRocketChatAccount->ruqolaServerConfig()->allowDeleteOwnAccount());
     mConfigureAvatarWidget->setVisible(mRocketChatAccount->ruqolaServerConfig()->allowAvatarChanged());
@@ -170,7 +169,7 @@ void MyAccountProfileConfigureWidget::load()
     mName->setText(mOwnUser.name());
     mUserName->setText(mOwnUser.userName());
     mNickName->setText(mOwnUser.nickName());
-    mStatusText->setText(mOwnUser.statusText());
+    mStatusWidget->setMessageStatus(mOwnUser.statusText());
     Utils::AvatarInfo info;
     info.avatarType = Utils::AvatarType::User;
     info.identifier = mOwnUser.userName();
@@ -196,9 +195,9 @@ void MyAccountProfileConfigureWidget::save()
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::UserName;
         updateInfo.userName = mUserName->text();
     }
-    if (!mStatusText->isReadOnly() && (mOwnUser.statusText() != mStatusText->text())) {
+    if (mStatusWidget->isEnabled() && (mOwnUser.statusText() != mStatusWidget->messageStatus())) {
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::StatusText;
-        updateInfo.statusText = mStatusText->text();
+        updateInfo.statusText = mStatusWidget->messageStatus();
     }
     if (!mName->isReadOnly() && (mOwnUser.name() != mName->text())) {
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::Name;

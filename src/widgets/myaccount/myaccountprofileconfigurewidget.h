@@ -15,6 +15,7 @@ class PasswordConfirmWidget;
 class MyAccountProfileConfigureAvatarWidget;
 class RocketChatAccount;
 class QLabel;
+class ModifyStatusWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT MyAccountProfileConfigureWidget : public QWidget
 {
     Q_OBJECT
@@ -35,11 +36,11 @@ private:
     QLabel *const mEmailInfo;
     QLabel *const mUserNameInfo;
     QLineEdit *const mNickName;
-    QLineEdit *const mStatusText;
     QLabel *const mStatusTextInfo;
     QPushButton *const mDeleteMyAccount;
     QPushButton *const mLogoutFromOtherLocation;
     PasswordConfirmWidget *const mPasswordConfirmWidget;
     RocketChatAccount *const mRocketChatAccount;
     OwnUser mOwnUser;
+    ModifyStatusWidget *const mStatusWidget;
 };
