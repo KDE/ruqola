@@ -28,7 +28,7 @@ public:
         };
         Q_DECLARE_FLAGS(BasicInfoTypes, BasicInfoType)
 
-        BasicInfoTypes type = {};
+        BasicInfoTypes type;
         QString email;
         QString name;
         QString userName;
