@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:09+0000\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
 "PO-Revision-Date: 2020-06-13 21:18+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -4061,7 +4061,7 @@ msgstr "Kasutaja kohandatud olek"
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
 #: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
 #: widgets/dialogs/directchannelinfowidget.cpp:117
-#: widgets/misc/modifystatuswidget.cpp:36
+#: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
 msgstr "Olek:"
@@ -11259,22 +11259,22 @@ msgctxt "@action"
 msgid "Decrease Font"
 msgstr ""
 
-#: widgets/misc/clearaftercombobox.cpp:23
+#: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "Do Not Clear"
 msgstr ""
 
-#: widgets/misc/clearaftercombobox.cpp:24
+#: widgets/misc/clearaftercombobox.cpp:26
 #, kde-format
 msgid "30 Minutes"
 msgstr ""
 
-#: widgets/misc/clearaftercombobox.cpp:25
+#: widgets/misc/clearaftercombobox.cpp:27
 #, kde-format
 msgid "1 Hour"
 msgstr ""
 
-#: widgets/misc/clearaftercombobox.cpp:26
+#: widgets/misc/clearaftercombobox.cpp:28
 #, fuzzy, kde-format
 #| msgid "Custom Status:"
 msgid "Custom…"
@@ -11360,12 +11360,12 @@ msgctxt "Message Style"
 msgid "Compact"
 msgstr ""
 
-#: widgets/misc/modifystatuswidget.cpp:37
+#: widgets/misc/modifystatuswidget.cpp:48
 #, kde-format
 msgid "Message Status:"
 msgstr "Sõnumi olek:"
 
-#: widgets/misc/modifystatuswidget.cpp:38
+#: widgets/misc/modifystatuswidget.cpp:49
 #, fuzzy, kde-format
 #| msgid "Status Text:"
 msgid "Clear Status After:"

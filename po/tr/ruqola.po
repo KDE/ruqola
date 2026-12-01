@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:09+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"PO-Revision-Date: 2026-11-30 21:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2590,11 +2590,9 @@ msgid "Bot"
 msgstr "Bot"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Başarısız: %1"
+msgstr "Şu zamana kadar: %1"
 
 #: core/utils.cpp:94 core/utils.cpp:369
 #, kde-format
@@ -3708,7 +3706,7 @@ msgstr "Kullanıcı Durumunu Düzenle"
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
 #: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
 #: widgets/dialogs/directchannelinfowidget.cpp:117
-#: widgets/misc/modifystatuswidget.cpp:36
+#: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
 msgstr "Durum:"
@@ -10522,28 +10520,25 @@ msgctxt "@action"
 msgid "Decrease Font"
 msgstr "Yazı Tipi Puntosunu Azalt"
 
-#: widgets/misc/clearaftercombobox.cpp:23
-#, kde-format
-msgid "Do Not Clear"
-msgstr ""
-
-#: widgets/misc/clearaftercombobox.cpp:24
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
-msgid "30 Minutes"
-msgstr "%1 dakika"
-
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
-msgid "1 Hour"
-msgstr ""
+msgid "Do Not Clear"
+msgstr "Temizleme"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
+msgid "30 Minutes"
+msgstr "30 dakika"
+
+#: widgets/misc/clearaftercombobox.cpp:27
+#, kde-format
+msgid "1 Hour"
+msgstr "1 saat"
+
+#: widgets/misc/clearaftercombobox.cpp:28
+#, kde-format
 msgid "Custom…"
-msgstr "Özel"
+msgstr "Özel…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10611,16 +10606,15 @@ msgctxt "Message Style"
 msgid "Compact"
 msgstr "Sıkışık"
 
-#: widgets/misc/modifystatuswidget.cpp:37
+#: widgets/misc/modifystatuswidget.cpp:48
 #, kde-format
 msgid "Message Status:"
 msgstr "İleti durumu:"
 
-#: widgets/misc/modifystatuswidget.cpp:38
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#: widgets/misc/modifystatuswidget.cpp:49
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Durum metni:"
+msgstr "Durumu şundan sonra temizle:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format
