@@ -1382,6 +1382,7 @@
           <li xml:lang="pt-BR">Mostrar texto personalizado de status</li>
           <li xml:lang="ru">Показ пользовательского текста статуса</li>
           <li xml:lang="sl">Prikaži besedilo po meri za stanje</li>
+          <li xml:lang="tr">Durum özel metnini göster</li>
           <li xml:lang="uk">Реалізовано показ нетипового тексту стану</li>
           <li>Minimum RC server support 7.0.</li>
           <li xml:lang="ar">الحد الأدنى لإصدار خادم RC هو 7.0.</li>
