@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"POT-Creation-Date: 2026-12-02 01:06+0000\n"
 "PO-Revision-Date: 2024-12-24 20:22+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -3719,7 +3719,7 @@ msgstr "कस्टम् इमोजी नाम तेषां उपन�
 #: widgets/dialogs/createnewchannelwidget.cpp:36
 #: widgets/dialogs/directchannelinfowidget.cpp:101
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:65
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:66
 #: widgets/webdav/webdavaddserverwidget.cpp:34
 #, kde-format
 msgid "Name:"
@@ -4254,7 +4254,7 @@ msgstr "मॉडरेशन उपयोक्तारः दर्शयत�
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #: widgets/dialogs/directchannelinfowidget.cpp:208
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:77
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:78
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
 msgid "Email:"
@@ -4844,7 +4844,7 @@ msgstr "ईमेलं सत्यापितं इति चिह्नं
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
 #: widgets/dialogs/directchannelinfowidget.cpp:110
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:70
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:71
 #: widgets/registeruser/registeruserwidget.cpp:33
 #, kde-format
 msgid "Username:"
@@ -4870,7 +4870,7 @@ msgid "Bio:"
 msgstr "आसीत्‌:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:68
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:85
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:86
 #, kde-format
 msgid "Nickname:"
 msgstr "उपनाम :"
@@ -9625,7 +9625,7 @@ msgstr "भवतः आमन्त्रणलिङ्क् %1 दिना�
 msgid "No Limit"
 msgstr "No Limit इति"
 
-#: widgets/dialogs/modifystatusdialog.cpp:19
+#: widgets/dialogs/modifystatusdialog.cpp:18
 #, kde-format
 msgctxt "@title:window"
 msgid "Modify Status"
@@ -11440,13 +11440,13 @@ msgctxt "@action"
 msgid "Change URL for avatar…"
 msgstr "अवतारस्य कृते URL परिवर्तयन्तु..."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:37
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of email."
 msgstr "भवतः प्रशासकेन ईमेलस्य परिवर्तनं निष्क्रियं कृतम् अस्ति ।"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of usernames."
@@ -11470,11 +11470,6 @@ msgctxt "@action:button"
 msgid "Logout From Other Logged In Locations"
 msgstr "अन्येभ्यः प्रवेशस्थानेभ्यः लॉगआउट् कुर्वन्तु"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:90
-#, kde-format
-msgid "Status text:"
-msgstr "स्थितिपाठः :"
-
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:131
 #, kde-format
 msgid "Do you really want to delete your account?"
@@ -11487,7 +11482,7 @@ msgid "Delete my Account"
 msgstr "मम खातं विलोपयतु"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:137
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:212
 #, kde-format
 msgid "Current Password"
 msgstr "वर्तमान गुप्तशब्द"
@@ -12880,7 +12875,7 @@ msgctxt "@title:window"
 msgid "Show Channel Log"
 msgstr "Channel Log दर्शयतु"
 
-#: widgets/ruqolamainwindow.cpp:1303
+#: widgets/ruqolamainwindow.cpp:1306
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -12888,20 +12883,20 @@ msgid ""
 msgstr ""
 "<qt>एतेन मेनू-पट्टिका पूर्णतया गोप्यते । %1.</qt> इति टङ्कयित्वा पुनः दर्शयितुं शक्नुवन्ति"
 
-#: widgets/ruqolamainwindow.cpp:1306
+#: widgets/ruqolamainwindow.cpp:1309
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "मेनू-पट्टिकां गोपयन्तु"
 
-#: widgets/ruqolamainwindow.cpp:1490
+#: widgets/ruqolamainwindow.cpp:1493
 #, fuzzy, kde-format
 #| msgid "Offline"
 msgctxt "@action"
 msgid "Work Online"
 msgstr "अफलाइन"
 
-#: widgets/ruqolamainwindow.cpp:1493
+#: widgets/ruqolamainwindow.cpp:1496
 #, fuzzy, kde-format
 #| msgid "Offline"
 msgctxt "@action"
@@ -13699,6 +13694,9 @@ msgstr "उपयोक्तृनाम"
 msgctxt "@action:button"
 msgid "Add Account…"
 msgstr "खाता योजयतु..."
+
+#~ msgid "Status text:"
+#~ msgstr "स्थितिपाठः :"
 
 #~ msgid "Uses left"
 #~ msgstr "वामस्य उपयोगं करोति"

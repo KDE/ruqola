@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:59+0000\n"
+"POT-Creation-Date: 2026-12-02 01:06+0000\n"
 "PO-Revision-Date: 2026-11-28 13:20+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -3593,7 +3593,7 @@ msgstr ""
 #: widgets/dialogs/createnewchannelwidget.cpp:36
 #: widgets/dialogs/directchannelinfowidget.cpp:101
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:65
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:66
 #: widgets/webdav/webdavaddserverwidget.cpp:34
 #, kde-format
 msgid "Name:"
@@ -4121,7 +4121,7 @@ msgstr "Mostra utenti moderati"
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #: widgets/dialogs/directchannelinfowidget.cpp:208
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:77
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:78
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
 msgid "Email:"
@@ -4710,7 +4710,7 @@ msgstr "Contrassegna il messaggio di posta come verificato"
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
 #: widgets/dialogs/directchannelinfowidget.cpp:110
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:70
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:71
 #: widgets/registeruser/registeruserwidget.cpp:33
 #, kde-format
 msgid "Username:"
@@ -4736,7 +4736,7 @@ msgid "Bio:"
 msgstr "Biografia:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:68
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:85
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:86
 #, kde-format
 msgid "Nickname:"
 msgstr "Soprannome:"
@@ -9476,7 +9476,7 @@ msgstr "Il tuo collegamento d'invito scadrà %1."
 msgid "No Limit"
 msgstr "Nessun limite"
 
-#: widgets/dialogs/modifystatusdialog.cpp:19
+#: widgets/dialogs/modifystatusdialog.cpp:18
 #, kde-format
 msgctxt "@title:window"
 msgid "Modify Status"
@@ -11254,7 +11254,7 @@ msgctxt "@action"
 msgid "Change URL for avatar…"
 msgstr "Modifica URL dell'avatar…"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:37
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of email."
@@ -11262,7 +11262,7 @@ msgstr ""
 "L'amministratore ha disabilitato la modifica dei messaggi di posta "
 "elettronica."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of usernames."
@@ -11286,11 +11286,6 @@ msgctxt "@action:button"
 msgid "Logout From Other Logged In Locations"
 msgstr "Disconnettiti da ogni altra posizione connessa"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:90
-#, kde-format
-msgid "Status text:"
-msgstr "Testo di stato:"
-
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:131
 #, kde-format
 msgid "Do you really want to delete your account?"
@@ -11303,7 +11298,7 @@ msgid "Delete my Account"
 msgstr "Elimina il mio account"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:137
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:212
 #, kde-format
 msgid "Current Password"
 msgstr "Password attuale"
@@ -12662,7 +12657,7 @@ msgctxt "@title:window"
 msgid "Show Channel Log"
 msgstr "Mostra il registro del canale"
 
-#: widgets/ruqolamainwindow.cpp:1303
+#: widgets/ruqolamainwindow.cpp:1306
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -12671,19 +12666,19 @@ msgstr ""
 "<qt>Questo nasconderà completamente la barra dei menu. Potrai mostrarla "
 "nuovamente digitando %1.</qt>"
 
-#: widgets/ruqolamainwindow.cpp:1306
+#: widgets/ruqolamainwindow.cpp:1309
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Nascondi la barra dei menu"
 
-#: widgets/ruqolamainwindow.cpp:1490
+#: widgets/ruqolamainwindow.cpp:1493
 #, kde-format
 msgctxt "@action"
 msgid "Work Online"
 msgstr "Lavora in modalità in linea"
 
-#: widgets/ruqolamainwindow.cpp:1493
+#: widgets/ruqolamainwindow.cpp:1496
 #, kde-format
 msgctxt "@action"
 msgid "Work Offline"
@@ -13407,6 +13402,9 @@ msgstr "Nome utente:"
 msgctxt "@action:button"
 msgid "Add Account…"
 msgstr "Aggiungi account…"
+
+#~ msgid "Status text:"
+#~ msgstr "Testo di stato:"
 
 #~ msgid "Uses left"
 #~ msgstr "Usi rimasti"
