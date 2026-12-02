@@ -46,6 +46,10 @@ QString RuqolaCommandLineParser::commandLineFromEnum(CommandLineName e)
     case CommandLineName::ListTools:
         return u"list-tools"_s;
 #endif
+#if WITH_DBUS
+    case CommandLineName::Replace:
+        return u"replace"_s;
+#endif
     }
     return {};
 }
@@ -68,6 +72,9 @@ void RuqolaCommandLineParser::initializeCommandLine(QCommandLineParser *parser)
 #if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     parser->addOption(
         QCommandLineOption(QStringList() << commandLineFromEnum(CommandLineName::ListTools), i18nc("@info:shell", "List supported MCP tools and exit.")));
+#endif
+#if WITH_DBUS
+    parser->addOption(QCommandLineOption(commandLineFromEnum(CommandLineName::Replace), i18nc("@info:shell", "Replace an existing instance.")));
 #endif
 }
 

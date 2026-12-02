@@ -35,6 +35,9 @@ public:
 #if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
         ListTools,
 #endif
+#if WITH_DBUS
+        Replace,
+#endif
     };
 
     explicit RuqolaCommandLineParser(QCommandLineParser *parser);

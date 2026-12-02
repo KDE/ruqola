@@ -152,7 +152,8 @@ int main(int argc, char *argv[])
 #endif
     }
 #if WITH_DBUS
-    const KDBusService service(KDBusService::Unique);
+    const bool replace = parser.isSet(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::Replace));
+    const KDBusService service(KDBusService::Unique | (replace ? KDBusService::Replace : KDBusService::StartupOptions{}));
 #else
     if (!sapp.isPrimaryInstance()) {
         QJsonDocument doc;
