@@ -22,6 +22,7 @@ public:
         User::PresenceStatus status = User::PresenceStatus::Unknown;
         QString messageStatus;
         qint64 messageStatusExpireAt = -1;
+        [[nodiscard]] bool isValid() const;
     };
 
     explicit ModifyStatusWidget(QWidget *parent = nullptr);
@@ -30,7 +31,10 @@ public:
     [[nodiscard]] StatusInfo statusInfo() const;
     void setStatusInfo(const StatusInfo &info);
 
+    [[nodiscard]] StatusInfo originalStatusInfo() const;
+
 private:
+    StatusInfo mOriginalStatusInfo;
     StatusCombobox *const mStatusCombobox;
     QLineEdit *const mStatusLineEdit;
     ClearAfterCombobox *const mClearAfterCombobox;

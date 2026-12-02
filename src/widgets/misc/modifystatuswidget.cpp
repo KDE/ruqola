@@ -64,11 +64,22 @@ ModifyStatusWidget::StatusInfo ModifyStatusWidget::statusInfo() const
 
 void ModifyStatusWidget::setStatusInfo(const StatusInfo &info)
 {
+    mOriginalStatusInfo = info;
     mStatusCombobox->setStatus(info.status);
     mStatusLineEdit->setText(info.messageStatus);
     if (info.messageStatusExpireAt >= 0) {
         mDateTimeEdit->setDateTime(QDateTime::fromMSecsSinceEpoch(info.messageStatusExpireAt, QTimeZone::utc()));
     }
+}
+
+ModifyStatusWidget::StatusInfo ModifyStatusWidget::originalStatusInfo() const
+{
+    return mOriginalStatusInfo;
+}
+
+bool ModifyStatusWidget::StatusInfo::isValid() const
+{
+    return status != User::PresenceStatus::Unknown;
 }
 
 #include "moc_modifystatuswidget.cpp"
