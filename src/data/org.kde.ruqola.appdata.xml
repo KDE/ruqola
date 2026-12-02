@@ -1374,6 +1374,7 @@
     <release version="3.0.0" type="snapshot">
       <description>
         <ul>
+          <li>Add --replace option</li>
           <li>Show status custom text</li>
           <li xml:lang="ca">Mostra el text d'estat personalitzat</li>
           <li xml:lang="it">Mostra il testo di stato personalizzato</li>
