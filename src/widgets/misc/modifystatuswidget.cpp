@@ -32,8 +32,8 @@ ModifyStatusWidget::ModifyStatusWidget(QWidget *parent)
 
     mDateTimeEdit->setObjectName(u"mDateTimeEdit"_s);
     mDateTimeEdit->setVisible(false);
-    // TODO verify
-    mDateTimeEdit->setDateTime(QDateTime::currentDateTime());
+    constexpr int minutes = 60 * 60;
+    mDateTimeEdit->setDateTime(QDateTime::currentDateTime().addSecs(minutes));
 
     mStatusCombobox->setUseOnlyStandardStatus();
 
