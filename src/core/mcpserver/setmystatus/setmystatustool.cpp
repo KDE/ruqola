@@ -53,7 +53,8 @@ void SetMyStatusTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolSer
         return;
     }
     const QString statusText = call->arguments().value(u"statusText"_s).toString();
-    account->setDefaultStatus(status, statusText);
+    // TODO add expireAt
+    account->setDefaultStatus(status, statusText, -1);
 
     QStringList entries;
     entries.append(u"account: %1"_s.arg(account->accountName()));

@@ -1050,7 +1050,7 @@ void RocketChatAccount::listEmojiCustom()
     }
 }
 
-void RocketChatAccount::setDefaultStatus(User::PresenceStatus status, const QString &messageStatus)
+void RocketChatAccount::setDefaultStatus(User::PresenceStatus status, const QString &messageStatus, qint64 messageStatusExpireAt)
 {
     RocketChatRestApi::SetStatusJob::StatusType type = RocketChatRestApi::SetStatusJob::StatusType::Unknown;
     switch (status) {
@@ -1072,7 +1072,7 @@ void RocketChatAccount::setDefaultStatus(User::PresenceStatus status, const QStr
     }
     mPresenceStatus = status;
     // qDebug() << "RocketChatAccount::setDefaultStatus  " << messageStatus;
-    restApi()->setUserStatus(QString::fromLatin1(userId()), type, messageStatus);
+    restApi()->setUserStatus(QString::fromLatin1(userId()), type, messageStatus, messageStatusExpireAt);
 }
 
 QList<TextEmoticonsCore::CustomEmoji> RocketChatAccount::customEmojies() const

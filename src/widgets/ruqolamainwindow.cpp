@@ -1221,6 +1221,7 @@ void RuqolaMainWindow::slotStatusChanged()
     // const auto currentStatusInfo = mCurrentRocketChatAccount->statusModel()->currentStatusInfo();
     User::PresenceStatus status = mStatusComboBox->status();
     QString messageStatus; // = currentStatusInfo.statusStr;
+    qint64 messageStatusExpireAt = -1;
     if (status == User::PresenceStatus::Unknown) {
         QPointer<ModifyStatusDialog> dlg = new ModifyStatusDialog(this);
         const auto currentStatusInfo = mCurrentRocketChatAccount->statusModel()->currentStatusInfo();
@@ -1232,6 +1233,7 @@ void RuqolaMainWindow::slotStatusChanged()
             const ModifyStatusWidget::StatusInfo info = dlg->statusInfo();
             messageStatus = info.messageStatus;
             status = info.status;
+            messageStatusExpireAt = info.messageStatusExpireAt;
             delete dlg;
         } else {
             mStatusComboBox->setStatus(mCurrentRocketChatAccount->statusModel()->currentUserStatus());
@@ -1239,7 +1241,7 @@ void RuqolaMainWindow::slotStatusChanged()
             return;
         }
     }
-    mCurrentRocketChatAccount->setDefaultStatus(status, messageStatus);
+    mCurrentRocketChatAccount->setDefaultStatus(status, messageStatus, messageStatusExpireAt);
 }
 
 void RuqolaMainWindow::slotUpdateStatusMenu()

@@ -1123,13 +1123,14 @@ void Connection::sendMessage(const QByteArray &roomId,
     }
 }
 
-void Connection::setUserStatus(const QString &userId, SetStatusJob::StatusType status, const QString &message)
+void Connection::setUserStatus(const QString &userId, SetStatusJob::StatusType status, const QString &message, qint64 messageStatusExpireAt)
 {
     auto job = new SetStatusJob(this);
     initializeRestApiJob(job);
     job->setStatusUserId(userId);
     job->setStatus(status);
     job->setStatusMessage(message);
+    job->setExpireAt(messageStatusExpireAt);
     if (!job->start()) {
         qCDebug(RUQOLA_LOG) << "Impossible to start SetStatusJob";
     }

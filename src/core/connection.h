@@ -123,7 +123,10 @@ public:
                      const QString &messageId = QString(),
                      const QByteArray &threadMessageId = QByteArray(),
                      const RocketChatRestApi::EncryptedInfo &encryptedInfo = {});
-    void setUserStatus(const QString &userId, RocketChatRestApi::SetStatusJob::StatusType status, const QString &message = QString());
+    void setUserStatus(const QString &userId,
+                       RocketChatRestApi::SetStatusJob::StatusType status,
+                       const QString &message = QString(),
+                       qint64 messageStatusExpireAt = -1);
     void usersPresence();
     void usersAutocomplete(const RocketChatRestApi::UsersAutocompleteJob::UsersAutocompleterInfo &info);
     void registerNewUser(const RocketChatRestApi::RegisterUserJob::RegisterUserInfo &userInfo);
