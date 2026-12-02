@@ -14,6 +14,7 @@
 #include "rocketchataccount.h"
 #include "ruqolawidgets_debug.h"
 #include "users/deleteownaccountjob.h"
+#include "users/setstatusjob.h"
 #include "users/userslogoutotherclientsjob.h"
 #include "users/usersupdateownbasicinfojob.h"
 #include <KAuthorized>
@@ -171,6 +172,8 @@ void MyAccountProfileConfigureWidget::load()
     mNickName->setText(mOwnUser.nickName());
     auto statusInfo = mStatusWidget->statusInfo();
     statusInfo.messageStatus = mOwnUser.statusText();
+    // statusInfo.status = mOwnUser.status();
+    statusInfo.messageStatusExpireAt = mOwnUser.statusExpiresAt();
     mStatusWidget->setStatusInfo(statusInfo);
     Utils::AvatarInfo info;
     info.avatarType = Utils::AvatarType::User;
