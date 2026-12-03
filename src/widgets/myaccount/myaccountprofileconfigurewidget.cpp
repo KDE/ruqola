@@ -200,10 +200,6 @@ void MyAccountProfileConfigureWidget::save()
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::UserName;
         updateInfo.userName = mUserName->text();
     }
-    if (const QString messageStatus = mStatusWidget->statusInfo().messageStatus; mStatusWidget->isEnabled() && (mOwnUser.statusText() != messageStatus)) {
-        updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::StatusText;
-        updateInfo.statusText = messageStatus;
-    }
     if (!mName->isReadOnly() && (mOwnUser.name() != mName->text())) {
         updateInfo.type |= RocketChatRestApi::UsersUpdateOwnBasicInfoJob::UpdateOwnBasicInfo::BasicInfoType::Name;
         updateInfo.name = mName->text();
@@ -243,6 +239,17 @@ void MyAccountProfileConfigureWidget::save()
 
         if (!job->start()) {
             qCDebug(RUQOLAWIDGETS_LOG) << "Impossible to start UsersUpdateOwnBasicInfoJob";
+        }
+    }
+    if (mStatusWidget->wasChanged()) {
+        auto job = new RocketChatRestApi::SetStatusJob(this);
+        const ModifyStatusWidget::StatusInfo info = mStatusWidget->statusInfo();
+        // TODO job->setStatus(info.status);
+        job->setStatusMessage(info.messageStatus);
+        job->setExpireAt(info.messageStatusExpireAt);
+        mRocketChatAccount->restApi()->initializeRestApiJob(job);
+        if (!job->start()) {
+            qCDebug(RUQOLAWIDGETS_LOG) << "Impossible to start SetStatusJob";
         }
     }
 }

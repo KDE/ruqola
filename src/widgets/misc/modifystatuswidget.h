@@ -22,6 +22,7 @@ public:
         User::PresenceStatus status = User::PresenceStatus::Unknown;
         QString messageStatus;
         qint64 messageStatusExpireAt = -1;
+        [[nodiscard]] bool operator==(const StatusInfo &info) const;
         [[nodiscard]] bool isValid() const;
     };
 
@@ -32,6 +33,8 @@ public:
     void setStatusInfo(const StatusInfo &info);
 
     [[nodiscard]] StatusInfo originalStatusInfo() const;
+
+    [[nodiscard]] bool wasChanged() const;
 
 private:
     StatusInfo mOriginalStatusInfo;

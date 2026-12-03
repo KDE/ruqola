@@ -77,9 +77,16 @@ ModifyStatusWidget::StatusInfo ModifyStatusWidget::originalStatusInfo() const
     return mOriginalStatusInfo;
 }
 
+bool ModifyStatusWidget::StatusInfo::operator==(const StatusInfo &info) const = default;
+
 bool ModifyStatusWidget::StatusInfo::isValid() const
 {
     return status != User::PresenceStatus::Unknown;
+}
+
+bool ModifyStatusWidget::wasChanged() const
+{
+    return statusInfo() != mOriginalStatusInfo;
 }
 
 #include "moc_modifystatuswidget.cpp"
