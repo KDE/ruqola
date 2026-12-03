@@ -312,4 +312,23 @@ void UtilsTest::shouldParseIsoDate_data()
     QTest::newRow("null") << QByteArray(R"({"createdAt":null})") << qint64(-1);
 }
 
+void UtilsTest::shouldConvertPresenceStatusToStatusType_data()
+{
+    QTest::addColumn<User::PresenceStatus>("presenceStatus");
+    QTest::addColumn<RocketChatRestApi::SetStatusJob::StatusType>("statusType");
+    QTest::newRow("online") << User::PresenceStatus::Online << RocketChatRestApi::SetStatusJob::StatusType::OnLine;
+    QTest::newRow("busy") << User::PresenceStatus::Busy << RocketChatRestApi::SetStatusJob::StatusType::Busy;
+    QTest::newRow("away") << User::PresenceStatus::Away << RocketChatRestApi::SetStatusJob::StatusType::Away;
+    QTest::newRow("offline") << User::PresenceStatus::Offline << RocketChatRestApi::SetStatusJob::StatusType::Offline;
+    QTest::newRow("unknown") << User::PresenceStatus::Unknown << RocketChatRestApi::SetStatusJob::StatusType::Unknown;
+}
+
+void UtilsTest::shouldConvertPresenceStatusToStatusType()
+{
+    QFETCH(User::PresenceStatus, presenceStatus);
+    QFETCH(RocketChatRestApi::SetStatusJob::StatusType, statusType);
+    QCOMPARE(Utils::presenceStatusToStatusType(presenceStatus), statusType);
+    QCOMPARE(Utils::statusTypeToPresenceStatus(statusType), presenceStatus);
+}
+
 #include "moc_utilstest.cpp"

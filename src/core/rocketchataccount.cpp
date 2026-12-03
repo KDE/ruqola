@@ -1052,27 +1052,9 @@ void RocketChatAccount::listEmojiCustom()
 
 void RocketChatAccount::setDefaultStatus(User::PresenceStatus status, const QString &messageStatus, qint64 messageStatusExpireAt)
 {
-    RocketChatRestApi::SetStatusJob::StatusType type = RocketChatRestApi::SetStatusJob::StatusType::Unknown;
-    switch (status) {
-    case User::PresenceStatus::Online:
-        type = RocketChatRestApi::SetStatusJob::StatusType::OnLine;
-        break;
-    case User::PresenceStatus::Busy:
-        type = RocketChatRestApi::SetStatusJob::StatusType::Busy;
-        break;
-    case User::PresenceStatus::Away:
-        type = RocketChatRestApi::SetStatusJob::StatusType::Away;
-        break;
-    case User::PresenceStatus::Offline:
-        type = RocketChatRestApi::SetStatusJob::StatusType::Offline;
-        break;
-    case User::PresenceStatus::Unknown:
-        type = RocketChatRestApi::SetStatusJob::StatusType::Unknown;
-        break;
-    }
     mPresenceStatus = status;
     // qDebug() << "RocketChatAccount::setDefaultStatus  " << messageStatus;
-    restApi()->setUserStatus(QString::fromLatin1(userId()), type, messageStatus, messageStatusExpireAt);
+    restApi()->setUserStatus(QString::fromLatin1(userId()), Utils::presenceStatusToStatusType(status), messageStatus, messageStatusExpireAt);
 }
 
 QList<TextEmoticonsCore::CustomEmoji> RocketChatAccount::customEmojies() const

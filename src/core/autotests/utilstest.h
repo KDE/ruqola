@@ -43,4 +43,7 @@ private Q_SLOTS:
 
     void shouldParseIsoDate();
     void shouldParseIsoDate_data();
+
+    void shouldConvertPresenceStatusToStatusType_data();
+    void shouldConvertPresenceStatusToStatusType();
 };

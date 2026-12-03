@@ -87,6 +87,40 @@ QString Utils::presenceStatusToString(User::PresenceStatus status)
     return {};
 }
 
+RocketChatRestApi::SetStatusJob::StatusType Utils::presenceStatusToStatusType(User::PresenceStatus status)
+{
+    switch (status) {
+    case User::PresenceStatus::Online:
+        return RocketChatRestApi::SetStatusJob::StatusType::OnLine;
+    case User::PresenceStatus::Busy:
+        return RocketChatRestApi::SetStatusJob::StatusType::Busy;
+    case User::PresenceStatus::Away:
+        return RocketChatRestApi::SetStatusJob::StatusType::Away;
+    case User::PresenceStatus::Offline:
+        return RocketChatRestApi::SetStatusJob::StatusType::Offline;
+    case User::PresenceStatus::Unknown:
+        return RocketChatRestApi::SetStatusJob::StatusType::Unknown;
+    }
+    return RocketChatRestApi::SetStatusJob::StatusType::Unknown;
+}
+
+User::PresenceStatus Utils::statusTypeToPresenceStatus(RocketChatRestApi::SetStatusJob::StatusType type)
+{
+    switch (type) {
+    case RocketChatRestApi::SetStatusJob::StatusType::OnLine:
+        return User::PresenceStatus::Online;
+    case RocketChatRestApi::SetStatusJob::StatusType::Busy:
+        return User::PresenceStatus::Busy;
+    case RocketChatRestApi::SetStatusJob::StatusType::Away:
+        return User::PresenceStatus::Away;
+    case RocketChatRestApi::SetStatusJob::StatusType::Offline:
+        return User::PresenceStatus::Offline;
+    case RocketChatRestApi::SetStatusJob::StatusType::Unknown:
+        return User::PresenceStatus::Unknown;
+    }
+    return User::PresenceStatus::Unknown;
+}
+
 QString Utils::i18nFromPresenceStatus(User::PresenceStatus status)
 {
     switch (status) {

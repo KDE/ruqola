@@ -172,7 +172,7 @@ void MyAccountProfileConfigureWidget::load()
     mNickName->setText(mOwnUser.nickName());
     auto statusInfo = mStatusWidget->statusInfo();
     statusInfo.messageStatus = mOwnUser.statusText();
-    // statusInfo.status = mOwnUser.status();
+    statusInfo.status = Utils::presenceStatusFromString(mOwnUser.status());
     statusInfo.messageStatusExpireAt = mOwnUser.statusExpiresAt();
     mStatusWidget->setStatusInfo(statusInfo);
     Utils::AvatarInfo info;
@@ -244,9 +244,10 @@ void MyAccountProfileConfigureWidget::save()
     if (mStatusWidget->wasChanged()) {
         auto job = new RocketChatRestApi::SetStatusJob(this);
         const ModifyStatusWidget::StatusInfo info = mStatusWidget->statusInfo();
-        // TODO job->setStatus(info.status);
+        job->setStatus(Utils::presenceStatusToStatusType(info.status));
         job->setStatusMessage(info.messageStatus);
         job->setExpireAt(info.messageStatusExpireAt);
+        job->setStatusUserId(QString::fromLatin1(mRocketChatAccount->userId()));
         mRocketChatAccount->restApi()->initializeRestApiJob(job);
         if (!job->start()) {
             qCDebug(RUQOLAWIDGETS_LOG) << "Impossible to start SetStatusJob";

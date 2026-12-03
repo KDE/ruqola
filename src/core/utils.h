@@ -8,6 +8,7 @@
 #include "chat/getthreadsjob.h"
 #include "libruqola_private_export.h"
 #include "user.h"
+#include "users/setstatusjob.h"
 
 class QJsonArray;
 class QJsonObject;
@@ -36,6 +37,8 @@ struct LIBRUQOLACORE_EXPORT QuotedRichTextInfo {
 [[nodiscard]] LIBRUQOLACORE_EXPORT QString presenceStatusToString(User::PresenceStatus status);
 [[nodiscard]] LIBRUQOLACORE_TESTS_EXPORT User::PresenceStatus presenceStatusFromString(const QString &status);
 [[nodiscard]] LIBRUQOLACORE_EXPORT QString i18nFromPresenceStatus(User::PresenceStatus status);
+[[nodiscard]] LIBRUQOLACORE_EXPORT RocketChatRestApi::SetStatusJob::StatusType presenceStatusToStatusType(User::PresenceStatus status);
+[[nodiscard]] LIBRUQOLACORE_EXPORT User::PresenceStatus statusTypeToPresenceStatus(RocketChatRestApi::SetStatusJob::StatusType type);
 [[nodiscard]] LIBRUQOLACORE_EXPORT QString formatQuotedRichText(const QuotedRichTextInfo &info);
 [[nodiscard]] LIBRUQOLACORE_TESTS_EXPORT QString extractRoomUserFromUrl(QString url);
 [[nodiscard]] LIBRUQOLACORE_TESTS_EXPORT QString userIdFromDirectChannel(const QString &rid, const QString &userId);
