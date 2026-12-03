@@ -21,3 +21,5 @@ ViewHistoryMessageWidget::ViewHistoryMessageWidget(RocketChatAccount *account, Q
 }
 
 ViewHistoryMessageWidget::~ViewHistoryMessageWidget() = default;
+
+#include "moc_viewhistorymessagewidget.cpp"
