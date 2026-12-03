@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:01+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -841,7 +841,7 @@ msgstr "Odmietnuť"
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:48
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:49
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:60
-#: core/mcpserver/setmystatus/setmystatustool.cpp:47
+#: core/mcpserver/setmystatus/setmystatustool.cpp:51
 #: core/mcpserver/starmessage/starmessagetool.cpp:48
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:54
 #, kde-format
@@ -923,7 +923,7 @@ msgstr "Vytvoriť priame správy…"
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:56
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
 #: core/mcpserver/searchusers/searchuserstool.cpp:42
-#: core/mcpserver/setmystatus/setmystatustool.cpp:43
+#: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
 #, kde-format
@@ -1266,15 +1266,21 @@ msgstr "Hľadať používateľov"
 msgid "No users found"
 msgstr "Nenašli sa žiadni používatelia"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:26
+#: core/mcpserver/setmystatus/setmystatustool.cpp:27
 #, kde-format
 msgid "Set My Status"
 msgstr "Nastaviť môj stav"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:52
+#: core/mcpserver/setmystatus/setmystatustool.cpp:56
 #, kde-format
 msgid "Invalid status"
 msgstr "Neplatný stav"
+
+#: core/mcpserver/setmystatus/setmystatustool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Invalid integration"
+msgid "Invalid expiration date"
+msgstr "Invalid integration"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2473,65 +2479,71 @@ msgstr "Priama správa"
 msgid "Omnichannel"
 msgstr "Opustiť kanál"
 
-#: core/ruqolacommandlineparser.cpp:55
+#: core/ruqolacommandlineparser.cpp:59
 #, kde-format
 msgctxt "@info:shell"
 msgid "Return lists of accounts"
 msgstr "Odstrániť účet"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start with specific account"
 msgstr "Spustiť s konkrétnym účtom"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, kde-format
 msgid "Account Name"
 msgstr "Meno účtu"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show Message"
 msgstr "Všetky správy"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, kde-format
 msgid "Message Url"
 msgstr "Správa"
 
-#: core/ruqolacommandlineparser.cpp:61
+#: core/ruqolacommandlineparser.cpp:65
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Uvádza dostupné možnosti spätnej väzby od používateľov"
 
-#: core/ruqolacommandlineparser.cpp:64
+#: core/ruqolacommandlineparser.cpp:68
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
 msgstr "Spustiť ako nepripojený"
 
-#: core/ruqolacommandlineparser.cpp:66
+#: core/ruqolacommandlineparser.cpp:70
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Aktivovať režim ladenia"
 
-#: core/ruqolacommandlineparser.cpp:67
+#: core/ruqolacommandlineparser.cpp:71
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
 msgstr "Vyčistiť databázu (Používajte opatrne)"
 
-#: core/ruqolacommandlineparser.cpp:70
+#: core/ruqolacommandlineparser.cpp:74
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr ""
 
-#: core/ruqolacommandlineparser.cpp:85
+#: core/ruqolacommandlineparser.cpp:77
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: core/ruqolacommandlineparser.cpp:92
 #, fuzzy, kde-format
 #| msgid "List Rooms"
 msgid "List of Tools:"
@@ -3607,7 +3619,7 @@ msgstr "Názov vlastného emoji a jeho aliasy by mali byť odlišné."
 #: widgets/dialogs/createnewchannelwidget.cpp:36
 #: widgets/dialogs/directchannelinfowidget.cpp:101
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:66
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
 #, kde-format
 msgid "Name:"
@@ -4137,7 +4149,7 @@ msgstr "Súkromné adresy"
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #: widgets/dialogs/directchannelinfowidget.cpp:208
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:78
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
 msgid "Email:"
@@ -4728,7 +4740,7 @@ msgstr "Označiť e-mail ako overený"
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
 #: widgets/dialogs/directchannelinfowidget.cpp:110
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:71
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
 #, kde-format
 msgid "Username:"
@@ -4754,7 +4766,7 @@ msgid "Bio:"
 msgstr "Bio:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:68
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:86
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
 msgstr "Prezývka:"
@@ -11238,49 +11250,49 @@ msgctxt "@action"
 msgid "Change URL for avatar…"
 msgstr "Zmeniť URL avatara…"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of email."
 msgstr "Váš správca zakázal zmenu e-mailovej adresy."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of usernames."
 msgstr "Váš správca zakázal zmenu mien používateľov."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:41
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of status messages."
 msgstr "Váš správca zakázal zmenu stavových správ."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete my Account"
 msgstr "Vymazať môj účet"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Logout From Other Logged In Locations"
 msgstr "Odhlásiť sa z ostatných prihlásených miest"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:131
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
 #, kde-format
 msgid "Do you really want to delete your account?"
 msgstr "Naozaj chcete vymazať svoj účet?"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:133
 #, kde-format
 msgctxt "@title"
 msgid "Delete my Account"
 msgstr "Odstrániť účet"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:137
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:212
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
 #, kde-format
 msgid "Current Password"
 msgstr "Heslo:"
@@ -12643,7 +12655,7 @@ msgctxt "@title:window"
 msgid "Show Channel Log"
 msgstr "Opustiť kanál"
 
-#: widgets/ruqolamainwindow.cpp:1306
+#: widgets/ruqolamainwindow.cpp:1308
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -12652,19 +12664,19 @@ msgstr ""
 "<qt>Toto úplne skryje panel ponuky. Môžete ho znova zobraziť stlačením %1.</"
 "qt>"
 
-#: widgets/ruqolamainwindow.cpp:1309
+#: widgets/ruqolamainwindow.cpp:1311
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Hide menu bar"
 
-#: widgets/ruqolamainwindow.cpp:1493
+#: widgets/ruqolamainwindow.cpp:1495
 #, kde-format
 msgctxt "@action"
 msgid "Work Online"
 msgstr "Pripojený"
 
-#: widgets/ruqolamainwindow.cpp:1496
+#: widgets/ruqolamainwindow.cpp:1498
 #, kde-format
 msgctxt "@action"
 msgid "Work Offline"

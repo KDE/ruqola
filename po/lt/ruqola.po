@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:01+0000\n"
 "PO-Revision-Date: 2026-09-08 14:50+0300\n"
 "Last-Translator: Moo\n"
 "Language-Team: none\n"
@@ -869,7 +869,7 @@ msgstr ""
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:48
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:49
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:60
-#: core/mcpserver/setmystatus/setmystatustool.cpp:47
+#: core/mcpserver/setmystatus/setmystatustool.cpp:51
 #: core/mcpserver/starmessage/starmessagetool.cpp:48
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:54
 #, fuzzy, kde-format
@@ -958,7 +958,7 @@ msgstr "Ištrinti žinutę"
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:56
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
 #: core/mcpserver/searchusers/searchuserstool.cpp:42
-#: core/mcpserver/setmystatus/setmystatustool.cpp:43
+#: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
 #, fuzzy, kde-format
@@ -1347,16 +1347,22 @@ msgstr "Ieškoti naudotojų…"
 msgid "No users found"
 msgstr "Nerasta jokių žinučių"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:26
+#: core/mcpserver/setmystatus/setmystatustool.cpp:27
 #, fuzzy, kde-format
 #| msgid "Custom User Status"
 msgid "Set My Status"
 msgstr "Tinkinta naudotojo būsena"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:52
+#: core/mcpserver/setmystatus/setmystatustool.cpp:56
 #, fuzzy, kde-format
 #| msgid "Invalid Parameters"
 msgid "Invalid status"
+msgstr "Neteisingi parametrai"
+
+#: core/mcpserver/setmystatus/setmystatustool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Invalid parameters"
+msgid "Invalid expiration date"
 msgstr "Neteisingi parametrai"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
@@ -2621,70 +2627,76 @@ msgstr "Tiesioginė žinutė"
 msgid "Omnichannel"
 msgstr "Slėpti kanalą"
 
-#: core/ruqolacommandlineparser.cpp:55
+#: core/ruqolacommandlineparser.cpp:59
 #, fuzzy, kde-format
 #| msgid "Return lists of accounts"
 msgctxt "@info:shell"
 msgid "Return lists of accounts"
 msgstr "Grąžinti paskyrų sąrašus"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, fuzzy, kde-format
 #| msgid "Start with specific account"
 msgctxt "@info:shell"
 msgid "Start with specific account"
 msgstr "Pradėti naudojant tam tikrą paskyrą"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, fuzzy, kde-format
 #| msgid "Account"
 msgid "Account Name"
 msgstr "Paskyra"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show Message"
 msgstr "Rodyti žinutę"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, fuzzy, kde-format
 #| msgid "Encrypted Message"
 msgid "Message Url"
 msgstr "Šifruota žinutė"
 
-#: core/ruqolacommandlineparser.cpp:61
+#: core/ruqolacommandlineparser.cpp:65
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr ""
 
-#: core/ruqolacommandlineparser.cpp:64
+#: core/ruqolacommandlineparser.cpp:68
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
 msgstr ""
 
-#: core/ruqolacommandlineparser.cpp:66
+#: core/ruqolacommandlineparser.cpp:70
 #, fuzzy, kde-format
 #| msgid "User is not activated"
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Naudotojas nėra aktyvuotas"
 
-#: core/ruqolacommandlineparser.cpp:67
+#: core/ruqolacommandlineparser.cpp:71
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
 msgstr ""
 
-#: core/ruqolacommandlineparser.cpp:70
+#: core/ruqolacommandlineparser.cpp:74
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr ""
 
-#: core/ruqolacommandlineparser.cpp:85
+#: core/ruqolacommandlineparser.cpp:77
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: core/ruqolacommandlineparser.cpp:92
 #, fuzzy, kde-format
 #| msgid "Custom User Status"
 msgid "List of Tools:"
@@ -3785,7 +3797,7 @@ msgstr ""
 #: widgets/dialogs/createnewchannelwidget.cpp:36
 #: widgets/dialogs/directchannelinfowidget.cpp:101
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:66
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
 #, kde-format
 msgid "Name:"
@@ -4344,7 +4356,7 @@ msgstr "Rodyti diskusijas..."
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #: widgets/dialogs/directchannelinfowidget.cpp:208
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:78
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
 msgid "Email:"
@@ -4987,7 +4999,7 @@ msgstr ""
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
 #: widgets/dialogs/directchannelinfowidget.cpp:110
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:71
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
 #, kde-format
 msgid "Username:"
@@ -5015,7 +5027,7 @@ msgid "Bio:"
 msgstr ""
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:68
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:86
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
 msgstr "Slapyvardis:"
@@ -11680,49 +11692,49 @@ msgctxt "@action"
 msgid "Change URL for avatar…"
 msgstr ""
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of email."
 msgstr ""
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of usernames."
 msgstr ""
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:41
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of status messages."
 msgstr ""
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete my Account"
 msgstr "Ištrinti mano paskyrą"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Logout From Other Logged In Locations"
 msgstr ""
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:131
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
 #, kde-format
 msgid "Do you really want to delete your account?"
 msgstr "Ar tikrai norite ištrinti savo paskyrą?"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:133
 #, kde-format
 msgctxt "@title"
 msgid "Delete my Account"
 msgstr "Ištrinti mano paskyrą"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:137
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:212
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
 #, kde-format
 msgid "Current Password"
 msgstr "Dabartinis slaptažodis"
@@ -13237,26 +13249,26 @@ msgctxt "@title:window"
 msgid "Show Channel Log"
 msgstr "Ieškoti naudotojo..."
 
-#: widgets/ruqolamainwindow.cpp:1306
+#: widgets/ruqolamainwindow.cpp:1308
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
 "%1.</qt>"
 msgstr ""
 
-#: widgets/ruqolamainwindow.cpp:1309
+#: widgets/ruqolamainwindow.cpp:1311
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Slėpti meniu juosta"
 
-#: widgets/ruqolamainwindow.cpp:1493
+#: widgets/ruqolamainwindow.cpp:1495
 #, kde-format
 msgctxt "@action"
 msgid "Work Online"
 msgstr ""
 
-#: widgets/ruqolamainwindow.cpp:1496
+#: widgets/ruqolamainwindow.cpp:1498
 #, kde-format
 msgctxt "@action"
 msgid "Work Offline"

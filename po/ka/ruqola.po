@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:06+0000\n"
+"POT-Creation-Date: 2026-12-03 01:01+0000\n"
 "PO-Revision-Date: 2026-11-29 06:33+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -844,7 +844,7 @@ msgstr "უარყოფა"
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:48
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:49
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:60
-#: core/mcpserver/setmystatus/setmystatustool.cpp:47
+#: core/mcpserver/setmystatus/setmystatustool.cpp:51
 #: core/mcpserver/starmessage/starmessagetool.cpp:48
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:54
 #, kde-format
@@ -925,7 +925,7 @@ msgstr "პირდაპირი შეტყობინების შე�
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:56
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
 #: core/mcpserver/searchusers/searchuserstool.cpp:42
-#: core/mcpserver/setmystatus/setmystatustool.cpp:43
+#: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
 #, kde-format
@@ -1243,15 +1243,21 @@ msgstr "მომხმარებლების ძებნა"
 msgid "No users found"
 msgstr "მომხმარებლები ვერ მოიძებნა"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:26
+#: core/mcpserver/setmystatus/setmystatustool.cpp:27
 #, kde-format
 msgid "Set My Status"
 msgstr "ჩემი სტატუსის დაყენება"
 
-#: core/mcpserver/setmystatus/setmystatustool.cpp:52
+#: core/mcpserver/setmystatus/setmystatustool.cpp:56
 #, kde-format
 msgid "Invalid status"
 msgstr "არასწორი სტატუსი"
+
+#: core/mcpserver/setmystatus/setmystatustool.cpp:64
+#, fuzzy, kde-format
+#| msgid "Invalid integration"
+msgid "Invalid expiration date"
+msgstr "არასწორი ინტეგრაცია"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2446,65 +2452,71 @@ msgstr "პირადი შეტყობინება"
 msgid "Omnichannel"
 msgstr "ომნიარხი"
 
-#: core/ruqolacommandlineparser.cpp:55
+#: core/ruqolacommandlineparser.cpp:59
 #, kde-format
 msgctxt "@info:shell"
 msgid "Return lists of accounts"
 msgstr "ანგარიშების სიის დაბრუნება"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start with specific account"
 msgstr "მითითებული ანგარიშით გაშვება"
 
-#: core/ruqolacommandlineparser.cpp:57
+#: core/ruqolacommandlineparser.cpp:61
 #, kde-format
 msgid "Account Name"
 msgstr "ანგარიშის სახელი"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show Message"
 msgstr "შეტყობინების ჩვენება"
 
-#: core/ruqolacommandlineparser.cpp:58
+#: core/ruqolacommandlineparser.cpp:62
 #, kde-format
 msgid "Message Url"
 msgstr "შეტყობინების URL"
 
-#: core/ruqolacommandlineparser.cpp:61
+#: core/ruqolacommandlineparser.cpp:65
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "მომხმარებლის უკუკავშირის ხელმისაწვდომი ვარიანტები"
 
-#: core/ruqolacommandlineparser.cpp:64
+#: core/ruqolacommandlineparser.cpp:68
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
 msgstr "გაშვება ინტერნეტგარეშე რეჟიმში"
 
-#: core/ruqolacommandlineparser.cpp:66
+#: core/ruqolacommandlineparser.cpp:70
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "გამართვის რეჟიმის გააქტიურება"
 
-#: core/ruqolacommandlineparser.cpp:67
+#: core/ruqolacommandlineparser.cpp:71
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
 msgstr "მონაცემთა ბაზის გასუფთავება (გამოიყენეთ სიფრთხილით)"
 
-#: core/ruqolacommandlineparser.cpp:70
+#: core/ruqolacommandlineparser.cpp:74
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "მხარდაჭერილი MCP-ის ხელსაწყოების ჩამოთვალ და გასვლა."
 
-#: core/ruqolacommandlineparser.cpp:85
+#: core/ruqolacommandlineparser.cpp:77
+#, kde-format
+msgctxt "@info:shell"
+msgid "Replace an existing instance."
+msgstr ""
+
+#: core/ruqolacommandlineparser.cpp:92
 #, kde-format
 msgid "List of Tools:"
 msgstr "ხელსაწყოების ჩამონათვალი:"
@@ -3576,7 +3588,7 @@ msgstr "ემოჯის სახელი და მისი მეტს�
 #: widgets/dialogs/createnewchannelwidget.cpp:36
 #: widgets/dialogs/directchannelinfowidget.cpp:101
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:66
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
 #, kde-format
 msgid "Name:"
@@ -4102,7 +4114,7 @@ msgstr "მოდერაციის მომხმარებლები�
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #: widgets/dialogs/directchannelinfowidget.cpp:208
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:78
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
 msgid "Email:"
@@ -4691,7 +4703,7 @@ msgstr "ელფოსტის გადამოწმებულად მ�
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
 #: widgets/dialogs/directchannelinfowidget.cpp:110
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:71
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
 #, kde-format
 msgid "Username:"
@@ -4717,7 +4729,7 @@ msgid "Bio:"
 msgstr "ბიოგრაფია:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:68
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:86
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
 msgstr "მეტსახელი:"
@@ -11186,49 +11198,49 @@ msgctxt "@action"
 msgid "Change URL for avatar…"
 msgstr "ავატარის ბმულის შეცვლა…"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:38
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of email."
 msgstr "ელფოსტის შეცვლა გათიშულია თქვენი ადმინისტრატორის მიერ."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:39
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of usernames."
 msgstr "ელფოსტის შეცვლა გათიშულია თქვენი ადმინისტრატორის მიერ."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:41
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Your administrator has disabled the changing of status messages."
 msgstr "ელფოსტის შეცვლა გათიშულია თქვენი ადმინისტრატორის მიერ."
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:42
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete my Account"
 msgstr "ჩემი ანგარიშის წაშლა"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:43
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Logout From Other Logged In Locations"
 msgstr "სხვა ადგილებზე შესვლების გაუქმება"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:131
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
 #, kde-format
 msgid "Do you really want to delete your account?"
 msgstr "მართლა გნებავთ თქვენი ანგარიშის წაშლა?"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:132
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:133
 #, kde-format
 msgctxt "@title"
 msgid "Delete my Account"
 msgstr "ჩემი ანგარიშის წაშლა"
 
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:137
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:212
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
 #, kde-format
 msgid "Current Password"
 msgstr "მიმდინარე პაროლი"
@@ -12587,7 +12599,7 @@ msgctxt "@title:window"
 msgid "Show Channel Log"
 msgstr "არხის ჟურნალის ჩვენება"
 
-#: widgets/ruqolamainwindow.cpp:1306
+#: widgets/ruqolamainwindow.cpp:1308
 #, kde-format
 msgid ""
 "<qt>This will hide the menu bar completely. You can show it again by typing "
@@ -12596,19 +12608,19 @@ msgstr ""
 "<qt>მენიუს ზოლი მთლიანად დაიმალება. მისი თავიდან საჩვენებლად დააწექით: %1.</"
 "qt>"
 
-#: widgets/ruqolamainwindow.cpp:1309
+#: widgets/ruqolamainwindow.cpp:1311
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "მენიუს ზოლის დამალვა"
 
-#: widgets/ruqolamainwindow.cpp:1493
+#: widgets/ruqolamainwindow.cpp:1495
 #, kde-format
 msgctxt "@action"
 msgid "Work Online"
 msgstr "ონლაინ-მუშაობა"
 
-#: widgets/ruqolamainwindow.cpp:1496
+#: widgets/ruqolamainwindow.cpp:1498
 #, kde-format
 msgctxt "@action"
 msgid "Work Offline"
