@@ -4,6 +4,8 @@ add_library(
     libruqolawidgets
     misc/clearaftercombobox.h
     misc/clearaftercombobox.cpp
+    dialogs/viewhistorymessagewidget.h
+    dialogs/viewhistorymessagewidget.cpp
 )
 
 if(TARGET KF6::UserFeedbackWidgets)
