@@ -61,9 +61,10 @@ void GetUnreadSummaryTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtoc
         totalUnread += unread;
         totalUserMentions += userMentions;
         totalGroupMentions += groupMentions;
-        QString entry = u"%1 (id: %2, type: %3) [unread: %4]"_s
-                            .arg(room->displayRoomName(), QString::fromLatin1(room->roomId()), Room::roomFromRoomType(room->channelType()))
-                            .arg(unread);
+        QString entry = u"%1 (id: %2, type: %3) [unread: %4]"_s.arg(room->displayRoomName(),
+                                                                    QString::fromLatin1(room->roomId()),
+                                                                    Room::roomFromRoomType(room->channelType()),
+                                                                    QString::number(unread));
         if (userMentions > 0) {
             entry += u" [user mentions: %1]"_s.arg(userMentions);
         }
