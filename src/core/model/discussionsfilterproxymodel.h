@@ -17,7 +17,6 @@ public:
     ~DiscussionsFilterProxyModel() override;
 
     void setFilterString(const QString &string);
-    void clearFilter();
     [[nodiscard]] int total() const;
 
     [[nodiscard]] bool hasFullList() const;

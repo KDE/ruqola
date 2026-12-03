@@ -27,11 +27,6 @@ void DiscussionsFilterProxyModel::setFilterString(const QString &string)
     setFilterFixedString(string);
 }
 
-void DiscussionsFilterProxyModel::clearFilter()
-{
-    setFilterFixedString(QString());
-}
-
 int DiscussionsFilterProxyModel::total() const
 {
     return mDiscussionsModel->total();
