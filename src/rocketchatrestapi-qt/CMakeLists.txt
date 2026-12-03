@@ -273,7 +273,6 @@ target_sources(
         invite/validateinvitetokenjob.cpp
         invite/useinvitetokenjob.cpp
         invite/useinvitetokenjob.h
-        librestapi_private_export.h
         license/licensesmaxactiveusersjob.cpp
         license/licensesmaxactiveusersjob.h
         license/licensesinfojob.cpp
