@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
-"PO-Revision-Date: 2026-11-29 06:33+0100\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-03 05:40+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1112,7 +1112,7 @@ msgstr "სერვერის ინფორმაციის მიღე�
 msgid "Get Unread Summary"
 msgstr "წაუკითხავის შეჯამების მიღება"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, kde-format
 msgid "No unread messages"
 msgstr "წაუკითხავი შეტყობინებების გარეშე"
@@ -1254,10 +1254,9 @@ msgid "Invalid status"
 msgstr "არასწორი სტატუსი"
 
 #: core/mcpserver/setmystatus/setmystatustool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Invalid integration"
+#, kde-format
 msgid "Invalid expiration date"
-msgstr "არასწორი ინტეგრაცია"
+msgstr "არასწორი ვადა"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2307,7 +2306,7 @@ msgstr "(ავტომატური შეერთება)"
 msgid "Owner"
 msgstr "მფლობელი"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "გათიშული"
@@ -2370,12 +2369,12 @@ msgstr "არაა დაკავშირებული"
 msgid "Not connected yet"
 msgstr "არაა დაკავშირებული"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, kde-format
 msgid "Room Added"
 msgstr "დაემატა ოთახი"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "'%1'-ში დაემატა ახალი ოთახი."
@@ -2514,7 +2513,7 @@ msgstr "მხარდაჭერილი MCP-ის ხელსაწყო
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "არსებული გაშვებული ასლის ჩანაცვლება."
 
 #: core/ruqolacommandlineparser.cpp:92
 #, kde-format
@@ -2604,17 +2603,19 @@ msgstr "ბოტი"
 msgid "Until: %1"
 msgstr "სანამ: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "ონლაინ"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "დაკავებული"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "გასული"
@@ -11240,7 +11241,7 @@ msgid "Delete my Account"
 msgstr "ჩემი ანგარიშის წაშლა"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "მიმდინარე პაროლი"

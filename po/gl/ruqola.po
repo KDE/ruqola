@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2025-06-21 12:55+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -1173,7 +1173,7 @@ msgstr "Información do servidor"
 msgid "Get Unread Summary"
 msgstr "Resumo de privacidade"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, fuzzy, kde-format
 #| msgid "%1 Unread Message"
 #| msgid_plural "%1 Unread Messages"
@@ -2426,7 +2426,7 @@ msgstr "(unión automática)"
 msgid "Owner"
 msgstr "Pertenza"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "Sen conexión"
@@ -2489,13 +2489,13 @@ msgstr "Sen conexión"
 msgid "Not connected yet"
 msgstr "Aínda sen conexión"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, fuzzy, kde-format
 #| msgid "Account Added"
 msgid "Room Added"
 msgstr "Engadiuse unha conta"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, fuzzy, kde-format
 #| msgid "A new account was added."
 msgid "A new room was added in '%1'."
@@ -2737,17 +2737,19 @@ msgstr "Robot"
 msgid "Until: %1"
 msgstr "Vídeo: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "En liña"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "Ocupada"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "Ausente"
@@ -11581,7 +11583,7 @@ msgid "Delete my Account"
 msgstr "Eliminar a miña conta"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "Contrasinal actual"

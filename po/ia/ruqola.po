@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
 "PO-Revision-Date: 2026-09-23 11:14+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -1160,7 +1160,7 @@ msgstr "Info de servitor"
 msgid "Get Unread Summary"
 msgstr "Summarion de Confidentialitate"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, fuzzy, kde-format
 #| msgid "%1 Unread Message"
 #| msgid_plural "%1 Unread Messages"
@@ -2401,7 +2401,7 @@ msgstr "(Autouni)"
 msgid "Owner"
 msgstr "Proprietario"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "Foras de linea"
@@ -2462,12 +2462,12 @@ msgstr "Non connectite"
 msgid "Not connected yet"
 msgstr "Ancora non connectite"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, kde-format
 msgid "Room Added"
 msgstr "Sala addite"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr ""
@@ -2700,17 +2700,19 @@ msgstr "Bot(Robot)"
 msgid "Until: %1"
 msgstr "Fallite: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "In linea"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "Occupate"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "Absente"
@@ -11188,7 +11190,7 @@ msgid "Delete my Account"
 msgstr "Dele mi conto"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "Contrasigno currente"

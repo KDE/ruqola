@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
-"PO-Revision-Date: 2026-11-28 15:10+0200\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-03 07:53+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1120,7 +1120,7 @@ msgstr "Сведения о сервере"
 msgid "Get Unread Summary"
 msgstr "Сводка по непрочитанным"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, kde-format
 msgid "No unread messages"
 msgstr "Нет непрочитанных сообщений"
@@ -1262,10 +1262,9 @@ msgid "Invalid status"
 msgstr "Некорректный статус"
 
 #: core/mcpserver/setmystatus/setmystatustool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Invalid integration"
+#, kde-format
 msgid "Invalid expiration date"
-msgstr "Некорректная интеграция"
+msgstr "Некорректная дата окончания срока действия"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2329,7 +2328,7 @@ msgstr "(Автоприсоединение)"
 msgid "Owner"
 msgstr "Владелец"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "Не в сети"
@@ -2392,12 +2391,12 @@ msgstr "Не подключено"
 msgid "Not connected yet"
 msgstr "Ещё не подключено"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, kde-format
 msgid "Room Added"
 msgstr "Добавлена комната"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "В «%1» добавлена новая комната."
@@ -2536,7 +2535,7 @@ msgstr "Показать список поддерживаемых инстру�
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Заменить существующий запущенный процесс."
 
 #: core/ruqolacommandlineparser.cpp:92
 #, kde-format
@@ -2638,17 +2637,19 @@ msgstr "Бот"
 msgid "Until: %1"
 msgstr "До: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "В сети"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "Занят"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "Отсутствует"
@@ -11379,7 +11380,7 @@ msgid "Delete my Account"
 msgstr "Удаление учётной записи"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "Текущий пароль"

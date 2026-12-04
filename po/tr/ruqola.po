@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
-"PO-Revision-Date: 2026-11-30 21:25+0300\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-03 21:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1114,7 +1114,7 @@ msgstr "Sunucu Bilgisini Al"
 msgid "Get Unread Summary"
 msgstr "Okunmamış Özetini Al"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, kde-format
 msgid "No unread messages"
 msgstr "Okunmamış ileti yok"
@@ -1256,10 +1256,9 @@ msgid "Invalid status"
 msgstr "Geçersiz durum"
 
 #: core/mcpserver/setmystatus/setmystatustool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Invalid integration"
+#, kde-format
 msgid "Invalid expiration date"
-msgstr "Geçersiz tümleştirme"
+msgstr "Geçersiz son kullanma tarihi"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2309,7 +2308,7 @@ msgstr "(Otomatik Katılma)"
 msgid "Owner"
 msgstr "Sahip"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "Çevrim dışı"
@@ -2372,12 +2371,12 @@ msgstr "Bağlı değil"
 msgid "Not connected yet"
 msgstr "Henüz bağlı değil"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, kde-format
 msgid "Room Added"
 msgstr "Oda Eklendi"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "“%1” içine yeni bir oda eklendi."
@@ -2516,7 +2515,7 @@ msgstr "Desteklenen MCP araçlarını listele ve çık."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Var olan bir örneği başkasıyla değiştir."
 
 #: core/ruqolacommandlineparser.cpp:92
 #, kde-format
@@ -2606,17 +2605,19 @@ msgstr "Bot"
 msgid "Until: %1"
 msgstr "Şu zamana kadar: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "Çevrim içi"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "Meşgûl"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "Uzakta"
@@ -5540,7 +5541,7 @@ msgid ""
 msgstr ""
 "Dış özniteliklerden iç öznitelikler (anahtarlar) oluşturmak için bu JSON "
 "girdisini kullanın (değer).\n"
-"“%” ile çevrelenen dış öznitelik adları, değer dizilerinde "
+"“%” ile çevrelenen dış öznitelik adları, değer dizgelerinde "
 "aradeğerleneceklerdir.<br/>Örnek, {\"email\":\"%email%\", \"name\":"
 "\"%firstname%, %lastname%\"}\n"
 "Öznitelik haritası her zaman aradeğerlendirilir. CAS 1.0'da yalnızca "
@@ -11236,7 +11237,7 @@ msgid "Delete my Account"
 msgstr "Hesabımı Sil"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "Geçerli Parola"

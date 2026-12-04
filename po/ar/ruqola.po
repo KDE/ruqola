@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:01+0000\n"
-"PO-Revision-Date: 2026-11-19 16:35+0400\n"
+"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"PO-Revision-Date: 2026-12-03 14:42+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -901,10 +901,9 @@ msgid "Misc"
 msgstr "متفرقات"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Direct Messages…"
+#, kde-format
 msgid "Create Direct Message"
-msgstr "أنشئ رسائل مباشرة…"
+msgstr "أنشئ رسالة مباشرة"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:46
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:54
@@ -934,35 +933,29 @@ msgid "No account found"
 msgstr "لم يُعثر على حساب"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:55
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing user names"
-msgstr "اسم المستخدم مفقود"
+msgstr "أسماء المستخدمين مفقودة"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Direct Messages - %1"
+#, kde-format
 msgid "Create direct message failed: %1"
-msgstr "أنشئ رسائل مباشرة - %1"
+msgstr "فشل إنشاء الرسالة المباشرة: %1"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create direct message job"
-msgstr "تعذّر بدء مهمة تمييز الرسالة بنجمة"
+msgstr "تعذّر بدء مهمة إنشاء الرسالة المباشرة"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:30
-#, fuzzy, kde-format
-#| msgid "Create Discussion…"
+#, kde-format
 msgid "Create Discussion"
-msgstr "أنشئ مناقشة…"
+msgstr "أنشئ نقاشًا"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Missing room identifier"
+#, kde-format
 msgid "Missing parent room identifier"
-msgstr "معرّف الغرفة مفقود"
+msgstr "معرّف الغرفة الأم مفقود"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
@@ -975,81 +968,65 @@ msgid "No room found with identifier \"%1\""
 msgstr "لم تُعثر على غرفة بالمعرّف \"%1\""
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:74
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing discussion name"
-msgstr "اسم المستخدم مفقود"
+msgstr "اسم النقاش مفقود"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:108
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Discussion - %1"
+#, kde-format
 msgid "Create discussion failed: %1"
-msgstr "إنشاء مناقشة - %1"
+msgstr "فشل إنشاء النقاش: %1"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:111
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create discussion job"
-msgstr "تعذّر بدء مهمة تحديث إعدادات الغرفة"
+msgstr "تعذّر بدء مهمة إنشاء النقاش"
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
 msgstr "أنشئ غرفة"
 
 #: core/mcpserver/createroom/createroomtool.cpp:63
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing room name"
-msgstr "اسم المستخدم مفقود"
+msgstr "اسم الغرفة مفقود"
 
 #: core/mcpserver/createroom/createroomtool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Create room failed: %1"
-msgstr "فشل البحث: %1"
+msgstr "فشل إنشاء الغرفة: %1"
 
 #: core/mcpserver/createroom/createroomtool.cpp:92
 #: core/mcpserver/createroom/createroomtool.cpp:103
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create room job"
-msgstr "تعذّر بدء مهمة تحديث إعدادات الغرفة"
+msgstr "تعذّر بدء مهمة إنشاء الغرفة"
 
 #: core/mcpserver/createteam/createteamtool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Team"
+#, kde-format
 msgid "Create Team"
 msgstr "أنشئ فريقًا"
 
 #: core/mcpserver/createteam/createteamtool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing team name"
-msgstr "اسم المستخدم مفقود"
+msgstr "اسم الفريق مفقود"
 
 #: core/mcpserver/createteam/createteamtool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Create team failed: %1"
-msgstr "فشل تمييز الرسالة بنجمة: %1"
+msgstr "فشل إنشاء الفريق: %1"
 
 #: core/mcpserver/createteam/createteamtool.cpp:87
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create team job"
-msgstr "تعذّر بدء مهمة تمييز الرسالة بنجمة"
+msgstr "تعذّر بدء مهمة إنشاء الفريق"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Go to Message"
+#, kde-format
 msgid "Get Message"
-msgstr "انتقل إلى الرسالة"
+msgstr "أحضر الرسالة"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:54
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:53
@@ -1060,22 +1037,19 @@ msgid "Missing message identifier"
 msgstr "معرّف الرسالة مفقود"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:66
-#, fuzzy, kde-format
-#| msgid "Message not found."
+#, kde-format
 msgid "Message not found"
-msgstr "لم يُعثر على الرّسالة."
+msgstr "الرسالة غير موجودة"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Get message failed: %1"
-msgstr "فشل تمييز الرسالة بنجمة: %1"
+msgstr "فشل إحضار الرسالة: %1"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:95
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to get message"
-msgstr "تعذّر بدء مهمة تثبيت الرسالة"
+msgstr "تعذّر إحضار الرسالة"
 
 #: core/mcpserver/getmystatus/getmystatustool.cpp:27
 #, kde-format
@@ -1138,7 +1112,7 @@ msgstr "جلب معلومات الخادم"
 msgid "Get Unread Summary"
 msgstr "احصل على ملخص غير المقروء"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
 #, kde-format
 msgid "No unread messages"
 msgstr "لا رسائل غير مقروءة"
@@ -1225,29 +1199,24 @@ msgid "Impossible to start pin message job"
 msgstr "تعذّر بدء مهمة تثبيت الرسالة"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Sound Message"
+#, kde-format
 msgid "React on Message"
-msgstr "أنشئ رسالة صوتية"
+msgstr "تفاعل مع الرسالة"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:65
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing emoji"
-msgstr "اسم المستخدم مفقود"
+msgstr "الرمز التعبيري مفقود"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:82
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "React on message failed: %1"
-msgstr "فشل تمييز الرسالة بنجمة: %1"
+msgstr "فشل التفاعل مع الرسالة: %1"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to start react on message job"
-msgstr "تعذّر بدء مهمة تثبيت الرسالة"
+msgstr "تعذّر بدء مهمة التفاعل مع الرسالة"
 
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:35
 #, kde-format
@@ -2361,7 +2330,7 @@ msgstr "(انضمام آليّ)"
 msgid "Owner"
 msgstr "مالك"
 
-#: core/model/usersmodel.cpp:78 core/utils.cpp:100 core/utils.cpp:375
+#: core/model/usersmodel.cpp:78 core/utils.cpp:134 core/utils.cpp:409
 #, kde-format
 msgid "Offline"
 msgstr "غير متّصل"
@@ -2424,12 +2393,12 @@ msgstr "غير متّصل"
 msgid "Not connected yet"
 msgstr "غير متّصل حتى الآن"
 
-#: core/rocketchataccount.cpp:3336
+#: core/rocketchataccount.cpp:3318
 #, kde-format
 msgid "Room Added"
 msgstr "أُضيفت الغرفة"
 
-#: core/rocketchataccount.cpp:3337
+#: core/rocketchataccount.cpp:3319
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "أضيف غرفة جديدة في '%1'."
@@ -2562,7 +2531,7 @@ msgstr "نظّف قاعدة البيانات (استخدم بحذر)"
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "اسرد أدوات MCP المدعومة ثم اخرج."
 
 #: core/ruqolacommandlineparser.cpp:77
 #, kde-format
@@ -2571,10 +2540,9 @@ msgid "Replace an existing instance."
 msgstr ""
 
 #: core/ruqolacommandlineparser.cpp:92
-#, fuzzy, kde-format
-#| msgid "List Rooms"
+#, kde-format
 msgid "List of Tools:"
-msgstr "سرد الغرف"
+msgstr "قائمة الأدوات:"
 
 #: core/timestamp/timestampinmessagesconverter.cpp:57
 #, kde-format
@@ -2679,23 +2647,23 @@ msgid "Bot"
 msgstr "آليّ"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "فشل: %1"
+msgstr "حتى: %1"
 
-#: core/utils.cpp:94 core/utils.cpp:369
+#: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
 msgid "Online"
 msgstr "متصل"
 
-#: core/utils.cpp:96 core/utils.cpp:371 widgets/room/usersinroomcombobox.cpp:28
+#: core/utils.cpp:130 core/utils.cpp:405
+#: widgets/room/usersinroomcombobox.cpp:28
 #, kde-format
 msgid "Busy"
 msgstr "مشغول"
 
-#: core/utils.cpp:98 core/utils.cpp:373 widgets/room/usersinroomcombobox.cpp:27
+#: core/utils.cpp:132 core/utils.cpp:407
+#: widgets/room/usersinroomcombobox.cpp:27
 #, kde-format
 msgid "Away"
 msgstr "بالخارج"
@@ -8267,16 +8235,13 @@ msgstr "أزل الفئة"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgid "Team already exists."
+#, kde-format
 msgid "This name %1 already exists."
-msgstr "الفريق موجود مسبقًا."
+msgstr "هذا الاسم %1 موجود بالفعل."
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Category"
+#, kde-format
 msgctxt "@title:window"
 msgid "Category"
 msgstr "الفئة"
@@ -10656,25 +10621,22 @@ msgstr "انقص حجم الخط"
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "لا تمسح"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 دقيقة"
+msgstr "30 دقيقة"
 
 #: widgets/misc/clearaftercombobox.cpp:27
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "ساعة واحدة"
 
 #: widgets/misc/clearaftercombobox.cpp:28
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "مخصّص"
+msgstr "مخصص…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10748,10 +10710,9 @@ msgid "Message Status:"
 msgstr "حالة الرسالة:"
 
 #: widgets/misc/modifystatuswidget.cpp:49
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "نص الحالة:"
+msgstr "امسح الحالة بعد:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format
@@ -11360,7 +11321,7 @@ msgid "Delete my Account"
 msgstr "احذف حسابي"
 
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:138
-#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:215
+#: widgets/myaccount/myaccountprofileconfigurewidget.cpp:211
 #, kde-format
 msgid "Current Password"
 msgstr "كلمة السرّ الحاليّة"
