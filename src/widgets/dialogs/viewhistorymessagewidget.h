@@ -9,14 +9,16 @@
 #include <QWidget>
 class RocketChatAccount;
 class MessageListView;
+class MessagesModel;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ViewHistoryMessageWidget : public QWidget
 {
     Q_OBJECT
 public:
-    explicit ViewHistoryMessageWidget(RocketChatAccount *account, QWidget *parent = nullptr);
+    explicit ViewHistoryMessageWidget(const QByteArray &roomId, RocketChatAccount *account, QWidget *parent = nullptr);
     ~ViewHistoryMessageWidget() override;
 
 private:
     RocketChatAccount *const mCurrentRocketChatAccount;
     MessageListView *const mHistoryListWidget;
+    MessagesModel *const mMessagesModel;
 };
