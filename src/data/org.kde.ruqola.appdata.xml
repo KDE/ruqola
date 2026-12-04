@@ -1375,7 +1375,16 @@
       <description>
         <ul>
           <li>Add --replace option</li>
+          <li xml:lang="ca">Afegeix l'opció «--replace»</li>
+          <li xml:lang="ka">დაემატა პარამეტრი --replace</li>
+          <li xml:lang="nl">Optie --replace toevoegen</li>
+          <li xml:lang="pt-BR">Adicionada a opção --replace</li>
+          <li xml:lang="ru">Добавлен параметр --replace</li>
+          <li xml:lang="sl">Možnost Add --replace</li>
+          <li xml:lang="tr">--replace seçeneğini ekle</li>
+          <li xml:lang="uk">Додано параметр --replace</li>
           <li>Show status custom text</li>
+          <li xml:lang="ar">أظهر نص الحالة المخصص</li>
           <li xml:lang="ca">Mostra el text d'estat personalitzat</li>
           <li xml:lang="it">Mostra il testo di stato personalizzato</li>
           <li xml:lang="ka">სტატუსის მორგებული ტექსტის ჩვენება</li>
