@@ -74,7 +74,7 @@ public:
     void filesInRoom(const QByteArray &roomId, const QString &type, int offset = 0, int count = 50);
     void addUserInChannel(const QByteArray &roomId, const QByteArray &userId);
 
-    void markRoomAsRead(const QByteArray &roomId);
+    void markRoomAsRead(const QByteArray &roomId, bool readThreads = false);
     void markAsFavorite(const QByteArray &roomId, bool favorite);
     void addUserInGroup(const QByteArray &roomId, const QByteArray &userId);
     void disableNotifications(const QByteArray &roomId, bool value);

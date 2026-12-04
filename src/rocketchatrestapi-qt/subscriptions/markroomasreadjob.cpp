@@ -51,6 +51,16 @@ void MarkRoomAsReadJob::setRoomId(const QByteArray &roomId)
     mRoomId = roomId;
 }
 
+bool MarkRoomAsReadJob::readThreads() const
+{
+    return mReadThreads;
+}
+
+void MarkRoomAsReadJob::setReadThreads(bool readThreads)
+{
+    mReadThreads = readThreads;
+}
+
 bool MarkRoomAsReadJob::requireHttpAuthentication() const
 {
     return true;
@@ -81,6 +91,9 @@ QJsonDocument MarkRoomAsReadJob::json() const
 {
     QJsonObject jsonObj;
     jsonObj["rid"_L1] = QLatin1StringView(mRoomId);
+    if (mReadThreads) {
+        jsonObj["readThreads"_L1] = true;
+    }
 
     const QJsonDocument postData = QJsonDocument(jsonObj);
     return postData;

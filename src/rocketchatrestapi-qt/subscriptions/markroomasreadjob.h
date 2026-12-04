@@ -27,11 +27,15 @@ public:
     [[nodiscard]] QByteArray roomId() const;
     void setRoomId(const QByteArray &roomId);
 
+    [[nodiscard]] bool readThreads() const;
+    void setReadThreads(bool readThreads);
+
 Q_SIGNALS:
     void markAsReadDone(const QByteArray &roomId);
 
 private:
     LIBROCKETCHATRESTAPI_QT_NO_EXPORT void onPostRequestResponse(const QString &replyErrorString, const QJsonDocument &replyJson) override;
     QByteArray mRoomId;
+    bool mReadThreads = false;
 };
 }

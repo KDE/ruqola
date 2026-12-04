@@ -522,10 +522,11 @@ void Connection::addUserInGroup(const QByteArray &roomId, const QByteArray &user
     }
 }
 
-void Connection::markRoomAsRead(const QByteArray &roomId)
+void Connection::markRoomAsRead(const QByteArray &roomId, bool readThreads)
 {
     auto job = new MarkRoomAsReadJob(this);
     job->setRoomId(roomId);
+    job->setReadThreads(readThreads);
     initializeRestApiJob(job);
     connect(job, &MarkRoomAsReadJob::markAsReadDone, this, &Connection::markAsReadDone);
     if (!job->start()) {

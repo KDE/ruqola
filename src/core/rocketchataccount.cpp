@@ -898,13 +898,18 @@ void RocketChatAccount::clearAllUnreadMessages()
 void RocketChatAccount::markRoomAsRead(const QByteArray &roomId)
 {
     if (!offlineMode()) {
-        restApi()->markRoomAsRead(roomId);
+        // RC 9.0.0 removed the getThreadMessages DDP method: let subscriptions.read mark threads as read
+        restApi()->markRoomAsRead(roomId, hasAtLeastVersion(9, 0, 0));
         markRoomThreadsAsRead(roomId);
     }
 }
 
 void RocketChatAccount::markRoomThreadsAsRead(const QByteArray &roomId)
 {
+    if (hasAtLeastVersion(9, 0, 0)) {
+        // Threads are marked as read by subscriptions.read (readThreads) since RC 9.0.0
+        return;
+    }
     if (mRuqolaServerConfig->threadsEnabled()) {
         mMarkUnreadThreadsAsReadOnNextReply = true;
         getListMessages(roomId, ListMessagesModel::UnreadThreadsMessages);

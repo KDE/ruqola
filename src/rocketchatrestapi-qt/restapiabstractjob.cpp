@@ -231,6 +231,13 @@ QString RestApiAbstractJob::errorStr(const QJsonObject &replyObject)
 {
     // JSon-level error
     const QString errorType = replyObject["errorType"_L1].toString();
+    if (errorType == "error-forbidden"_L1) {
+        // RC 9.0.0: 403 replies use a generic errorType, the real reason is in "error"
+        const QString error = replyObject["error"_L1].toString();
+        qCWarning(ROCKETCHATQTRESTAPI_LOG) << "forbidden error" << error;
+        const QString trStr = errorMessage(error, replyObject["details"_L1].toObject());
+        return trStr.isEmpty() ? generateErrorMessage(error) : trStr;
+    }
     if (!errorType.isEmpty()) {
         qCWarning(ROCKETCHATQTRESTAPI_LOG) << "errorType" << errorType;
         QString trStr = errorMessage(errorType, replyObject["details"_L1].toObject());

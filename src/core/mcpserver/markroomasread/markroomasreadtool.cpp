@@ -64,6 +64,8 @@ void MarkRoomAsReadTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocol
     auto job = new RocketChatRestApi::MarkRoomAsReadJob(call);
     account->restApi()->initializeRestApiJob(job);
     job->setRoomId(roomId.toLatin1());
+    // RC 9.0.0: subscriptions.read marks threads as read, markRoomThreadsAsRead() is a no-op there
+    job->setReadThreads(account->hasAtLeastVersion(9, 0, 0));
     // Forward to Connection so that the account resets the room unread counters
     QObject::connect(job, &RocketChatRestApi::MarkRoomAsReadJob::markAsReadDone, account->restApi(), &Connection::markAsReadDone);
     QObject::connect(job, &RocketChatRestApi::MarkRoomAsReadJob::markAsReadDone, account, &RocketChatAccount::markRoomThreadsAsRead);
