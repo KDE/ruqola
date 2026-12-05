@@ -1375,6 +1375,7 @@
       <description>
         <ul>
           <li>Add --replace option</li>
+          <li xml:lang="ar">إضافة خيار --replace</li>
           <li xml:lang="ca">Afegeix l'opció «--replace»</li>
           <li xml:lang="ka">დაემატა პარამეტრი --replace</li>
           <li xml:lang="nl">Optie --replace toevoegen</li>
