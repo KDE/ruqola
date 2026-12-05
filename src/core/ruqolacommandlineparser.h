@@ -38,6 +38,9 @@ public:
 #if WITH_DBUS
         Replace,
 #endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+        ListToolsWithArguments,
+#endif
     };
 
     explicit RuqolaCommandLineParser(QCommandLineParser *parser);
@@ -45,6 +48,9 @@ public:
     [[nodiscard]] static QString commandLineFromEnum(CommandLineName e);
 #if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
     static void printTools(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst);
+#endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+    static void printToolsWithArguments(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst);
 #endif
 
 private:

@@ -50,6 +50,10 @@ QString RuqolaCommandLineParser::commandLineFromEnum(CommandLineName e)
     case CommandLineName::Replace:
         return u"replace"_s;
 #endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+    case CommandLineName::ListToolsWithArguments:
+        return u"list-tools-with-arguments"_s;
+#endif
     }
     return {};
 }
@@ -73,6 +77,10 @@ void RuqolaCommandLineParser::initializeCommandLine(QCommandLineParser *parser)
     parser->addOption(
         QCommandLineOption(QStringList() << commandLineFromEnum(CommandLineName::ListTools), i18nc("@info:shell", "List supported MCP tools and exit.")));
 #endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+    parser->addOption(QCommandLineOption(QStringList() << commandLineFromEnum(CommandLineName::ListToolsWithArguments),
+                                         i18nc("@info:shell", "List supported MCP tools with their arguments and exit.")));
+#endif
 #if WITH_DBUS
     parser->addOption(QCommandLineOption(commandLineFromEnum(CommandLineName::Replace), i18nc("@info:shell", "Replace an existing instance.")));
 #endif
@@ -94,5 +102,12 @@ void RuqolaCommandLineParser::printTools(const QList<TextAutoGenerateTextMcpProt
         out << "   " << tool.name().leftJustified(nameWidth) << "   " << tool.description().value_or(tool.title().value_or(QString())) << '\n';
     }
 #endif
+}
+#endif
+
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+void RuqolaCommandLineParser::printToolsWithArguments(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst)
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::printToolsWithArguments(lst);
 }
 #endif

@@ -33,6 +33,9 @@ void RuqolaCommandLineParserTest::shouldVerifyCommandLineFromEnumValues()
 #if WITH_DBUS
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::Replace), u"replace"_s);
 #endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+    QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListToolsWithArguments), u"list-tools-with-arguments"_s);
+#endif
 }
 
 #include "moc_ruqolacommandlineparsertest.cpp"

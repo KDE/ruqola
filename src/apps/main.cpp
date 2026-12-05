@@ -136,6 +136,13 @@ int main(int argc, char *argv[])
         return 0;
     }
 #endif
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+    if (parser.isSet(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListToolsWithArguments))) {
+        const McpServerManager manager(nullptr);
+        RuqolaCommandLineParser::printToolsWithArguments(manager.tools());
+        return 0;
+    }
+#endif
     (void)Ruqola::self();
 
 #if ADD_OFFLINE_SUPPORT
