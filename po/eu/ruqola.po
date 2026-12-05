@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-05 01:04+0000\n"
 "PO-Revision-Date: 2026-02-12 07:57+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -1255,14 +1255,14 @@ msgstr "Ez da gelarik aurkitu"
 msgid "Mark Room as Read"
 msgstr "Markatu Irakurrita gisa"
 
-#: core/mcpserver/markroomasread/markroomasreadtool.cpp:76
+#: core/mcpserver/markroomasread/markroomasreadtool.cpp:78
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Download Image"
 msgid "Mark room as read failed: %1"
 msgstr "Zama-jaitsi irudia"
 
-#: core/mcpserver/markroomasread/markroomasreadtool.cpp:79
+#: core/mcpserver/markroomasread/markroomasreadtool.cpp:81
 #, fuzzy, kde-format
 #| msgid "Impossible to export data."
 msgid "Impossible to start mark room as read job"
@@ -2496,13 +2496,13 @@ msgstr "Konektatu gabe"
 msgid "Not connected yet"
 msgstr "Oraindik konektatu gabe"
 
-#: core/rocketchataccount.cpp:3318
+#: core/rocketchataccount.cpp:3323
 #, fuzzy, kde-format
 #| msgid "Account Added"
 msgid "Room Added"
 msgstr "Kontua gehitu da"
 
-#: core/rocketchataccount.cpp:3319
+#: core/rocketchataccount.cpp:3324
 #, fuzzy, kde-format
 #| msgid "A new account was added."
 msgid "A new room was added in '%1'."
@@ -2949,13 +2949,13 @@ msgid "User is not an owner."
 msgstr "Erabiltzailea ez da jabea."
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:56
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:385
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
 #, kde-format
 msgid "A channel with name '%1' exists"
 msgstr "'%1' izeneko kanal bat dago"
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:58
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:390
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:397
 #: rocketchatrestapi-qt/rooms/saveroomsettingsjob.cpp:60
 #, kde-format
 msgid "'%1' is not a valid room name"
@@ -3045,7 +3045,7 @@ msgstr ""
 "Neurrira ipinitako emojia edo haren ezizenetako bat dagoneko erabilita dago."
 
 #: rocketchatrestapi-qt/groups/groupremoveownerjob.cpp:48
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
 #, kde-format
 msgid ""
 "This is the last owner. Please set a new owner before removing this one."
@@ -3056,108 +3056,108 @@ msgstr "Hau da azken jabea. Mesedez, ezarri jabe berri bat hau kendu aurretik."
 msgid "Generate link is not authorized in this channel."
 msgstr "Esteka sortzea ez dago baimenduta kanal honetan."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:259
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:266
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:268
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:275
 msgid "Application not found"
 msgstr "Aplikazioa ez da aurkitu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:269
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:276
 msgid "Can't invite user to direct rooms"
 msgstr "Ezin erabiltzaile bat zuzeneko geletara gonbidatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:270
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
 msgid "The channel default setting is the same as what it would be changed to."
 msgstr "Kanalaren ezarpen lehenetsia, aldaketarekin izango zenaren berdina da."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:271
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
 msgid "The bodyParam 'default' is required"
 msgstr "«bodyParam 'default' beharrezkoa da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:272
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
 msgid "Could not change email"
 msgstr "Ezin izan du e-posta aldatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:273
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
 msgid "Could not change name"
 msgstr "Ezin izan du izena aldatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:274
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
 msgid "Could not change username"
 msgstr "Ezin izan du erabiltzaile-izena aldatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:275
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
 msgid "Cannot delete a protected role"
 msgstr "Ezin da ezabatu babestutako eginkizun bat"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:276
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
 msgid "Department not found"
 msgstr "Departamentua ez da aurkitu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
 msgid "File sharing not allowed in direct messages"
 msgstr "Fitxategi partekatzea ez dago baimenduta zuzeneko mezuetan"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
 msgid "Editing permissions is not allowed"
 msgstr "Baimenak editatzea ez dago baimenduta"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
 msgid "The email domain is blacklisted"
 msgstr "E-postaren domeinua zerrenda beltzean dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
 msgid "File is too large"
 msgstr "Fitxategia luzeegia da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
 msgid "The importer was not defined correctly, it is missing the Import class."
 msgstr "Inportatzailea ez da zuzen definitu, «Import» klasea falta du."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
 msgid "Failed to extract import file."
 msgstr "Inportatutako fitxategi erauztea huts egin du."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
 msgid "Imported file seems to be empty."
 msgstr "Inportatutako fitxategia hutsik dagoela dirudi."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
 msgid "The file to be imported was not found on the specified path."
 msgstr "Inportatu beharreko fitxategia ez da aurkitu zehaztutako bide-izenean."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
 msgid "Invalid action link"
 msgstr "Ekintza esteka baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
 msgid "Invalid Account"
 msgstr "Kontu baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
 msgid "Invalid arguments"
 msgstr "Argumentu baliogabeak"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
 msgid "Invalid asset"
 msgstr "Aktibo baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
 msgid "Invalid channel."
 msgstr "Kanal baliogabea."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
 msgid "Invalid channel. Start with @ or #"
 msgstr "Kanal baliogabea. Hasi @ edo # erabiliz"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
 msgid "Invalid custom field"
 msgstr "Neurrira ipinitako eremu baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
 msgid ""
 "Invalid custom field name. Use only letters, numbers, hyphens and "
 "underscores."
@@ -3165,142 +3165,142 @@ msgstr ""
 "Neurrira ipinitako eremu baliogabea. Erabili bakarrik letrak, zenbakiak, "
 "marratxoak eta azpimarrak."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
 msgid "Invalid date provided."
 msgstr "Data baliogabea eman da."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
 msgid "Invalid description"
 msgstr "Deskribapen baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
 msgid "Invalid domain"
 msgstr "Domeinu baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
 msgid "Invalid email address"
 msgstr "E-posta helbide baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
 msgid "Invalid file height"
 msgstr "Fitxategi altuera baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
 msgid "Invalid file type"
 msgstr "Fitxategi-mota baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
 msgid "Invalid file width"
 msgstr "Fitxategi-zabalera baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
 msgid "You informed an invalid FROM address."
 msgstr "NORK helbide baliogabe baten berri eman duzu."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
 msgid "Invalid integration"
 msgstr "Bateratze baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
 msgid "Invalid message"
 msgstr "Mezu baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
 msgid "Invalid method"
 msgstr "Metodo baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
 msgid "Invalid name"
 msgstr "Izen baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
 msgid "Invalid password"
 msgstr "Pasahitz baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
 msgid "Invalid permission"
 msgstr "Baimen baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
 msgid "Invalid redirectUri"
 msgstr "«redirectUri» baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
 msgid "Invalid role"
 msgstr "Eginkizun baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
 #: rocketchatrestapi-qt/rooms/roomstartdiscussionjob.cpp:181
 #, kde-format
 msgid "Invalid room"
 msgstr "Gela baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
 msgid "Invalid settings provided"
 msgstr "Ezarpen baliogabeak eman dira"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
 msgid "Invalid subscription"
 msgstr "Harpidetza baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
 msgid "Invalid token"
 msgstr "Token baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
 msgid "Invalid triggerWords"
 msgstr "«triggerWords» baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
 msgid "Invalid URLs"
 msgstr "URL baliogabeak"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
 msgid "Invalid user"
 msgstr "Erabiltzaile baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
 msgid "Invalid username"
 msgstr "Erabiltzaile-izen baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
 msgid "The webhook URL responded with a status other than 200"
 msgstr "«webhook» URLak 200 ez den beste egoera bat erantzun du"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
 msgid "Message deleting is blocked"
 msgstr "Mezuak ezabatzea oztopatuta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
 msgid "Message editing is blocked"
 msgstr "Mezuak editatzea blokeatuta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
 msgid "Message size exceeds Message_MaxAllowedSize"
 msgstr "Mezuaren neurriak Message_MaxAllowedSize gainditzen du"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
 msgid "You must provide the [unsubscribe] link."
 msgstr "[unsubscribe] esteka eman behar duzu."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
 msgid "There are no tokens for this user"
 msgstr "Ez dago erabiltzaile honen tokenik"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
 msgid "Not allowed"
 msgstr "Ez da onartzen"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
 msgid "Not authorized"
 msgstr "Baimenik gabe"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:333
 msgid "Password does not meet the server's policy"
 msgstr "Pasahitzak ez du betetzen zerbitzariaren gidalerroa"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
 msgid ""
 "Password does not meet the server's policy of maximum length (password too "
 "long)"
@@ -3308,7 +3308,7 @@ msgstr ""
 "Pasahitzak ez du betetzen, gehieneko luzera, zerbitzariaren gidalerroa "
 "(pasahitz luzeegia)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
 msgid ""
 "Password does not meet the server's policy of minimum length (password too "
 "short)"
@@ -3316,7 +3316,7 @@ msgstr ""
 "Pasahitzak ez du betetzen, gutxieneko luzera, zerbitzariaren gidalerroa "
 "(pasahitz laburregia)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
 msgid ""
 "Password does not meet the server's policy of at least one lowercase "
 "character"
@@ -3324,7 +3324,7 @@ msgstr ""
 "Pasahitzak ez du betetzen, gutxienez karaktere xehe bat, zerbitzariaren "
 "gidalerroa"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
 msgid ""
 "Password does not meet the server's policy of at least one numerical "
 "character"
@@ -3332,14 +3332,14 @@ msgstr ""
 "Pasahitzak ez du betetzen, gutxienez zenbaki karaktere bat, zerbitzariaren "
 "gidalerroa"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
 msgid ""
 "Password does not meet the server's policy of at least one special character"
 msgstr ""
 "Pasahitzak ez du betetzen, gutxienez karaktere berezi bat, zerbitzariaren "
 "gidalerroa"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
 msgid ""
 "Password does not meet the server's policy of at least one uppercase "
 "character"
@@ -3347,7 +3347,7 @@ msgstr ""
 "Pasahitzak ez du betetzen, gutxienez karaktere larri bat, zerbitzariaren "
 "gidalerroa"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
 msgid ""
 "Password does not meet the server's policy of forbidden repeating characters "
 "(you have too many of the same characters next to each other)"
@@ -3355,51 +3355,51 @@ msgstr ""
 "Pasahitzak ez du betetzen zerbitzariaren karaktere errepikapen debeku "
 "gidalerroa (karaktere berdin gehiegi dituzu elkarren ondoan)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:342
 msgid "Push is disabled"
 msgstr "Bultza egitea ezgaituta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
 msgid "Cannot delete role because it's in use"
 msgstr "Ezin da eginkizuna ezabatu erabilita dagoelako"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
 msgid "Role name is required"
 msgstr "Eginkizunaren izena beharrezkoa da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
 msgid "Room is not closed"
 msgstr "Gela ez dago itxita"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:340
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
 msgid "The room already has an end-to-end encryption key ID"
 msgstr ""
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
 msgid "This is not a Livechat room"
 msgstr "Gela hau ez da «Livechat» bat"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:342
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
 msgid "Personal Access Tokens are currently disabled"
 msgstr "Sarbide pertsonaleko tokenak, egun, ezgaituta daude"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
 msgid "A token with this name already exists"
 msgstr "Izen hori duen token bat existitzen da dagoeneko"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
 msgid "Token does not exists"
 msgstr "Tokena ez da existitzen"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
 msgid "User has no roles"
 msgstr "Erabiltzaileak ez dauka eginkizunik"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
 msgid "User is not activated"
 msgstr "Erabiltzailea ez dago aktibatuta"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
 msgid ""
 "The number of users you are trying to invite to #channel_name exceeds the "
 "limit set by the administrator"
@@ -3407,74 +3407,74 @@ msgstr ""
 "#channel_name kanalera gonbidatzen saiatzen ari zaren erabiltzaile kopuruak "
 "administratzaileak ezarritako muga gainditzen du"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
 msgid "User is not in this room"
 msgstr "Erabiltzailea ez dago gela honetan"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
 #, fuzzy
 #| msgid "You are not in the room `%s`"
 msgid "You are not in the room"
 msgstr "Ez zaude `%s` gelan"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
 msgid "User registration is disabled"
 msgstr "Erabiltzaileen izen-ematea ezgaituta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
 msgid "User registration is only allowed via Secret URL"
 msgstr "Erabiltzaileen izen-ematea URL sekretu bidez bakarrik baimenduta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
 msgid "You are the last owner. Please set new owner before leaving the room."
 msgstr ""
 "Zu zara azken jabea. Mesedez, ezarri jabe berria gelatik alde egin aurretik."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
 msgid "The private group is archived"
 msgstr "Talde pribatua artxibatuta dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
 msgid "User is already an owner"
 msgstr "Erabiltzailea dagoeneko jabe bat da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
 msgid "User is already a leader"
 msgstr "Erabiltzailea dagoeneko buruzagia da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
 msgid "User is already a moderator"
 msgstr "Erabiltzailea dagoeneko moderatzaile bat da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
 msgid "Invalid message id"
 msgstr "Mezu ID baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
 msgid "User is not a leader"
 msgstr "Erabiltzailea ez da buruzagia"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
 msgid "App user is not allowed to login"
 msgstr "Aplikazio-erabiltzailea ez dago saioan sartzeko baimenduta"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
 msgid "Direct Messages can not be archived"
 msgstr "Zuzeneko-mezuak ezin dira artxibatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
 msgid "Message not found."
 msgstr "Mezua ez da aurkitu."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:369
 msgid "Two Authentication Password Required"
 msgstr "Bi autentifikazio pasahitz beharrezko dira"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:370
 msgid "Invalid Password"
 msgstr "Pasahitz baliogabea"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:371
 msgid ""
 "The required \\\"roomId\\\" or \\\"roomName\\\" param provided does not "
 "match any channel"
@@ -3482,63 +3482,63 @@ msgstr ""
 "Emandako beharrezko \\\"roomId\\\" edo \\\"roomName\\\"  parametroa, ez "
 "dator bat inongo kanalekin"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:372
 msgid "A role with this name already exists"
 msgstr "Izen hori duen eginkizun bat jada existitzen da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:373
 msgid "Message could not be pinned"
 msgstr "Ezin izan da mezua iltzatu"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:374
 msgid "Entered password has been previously used"
 msgstr "Sartutako pasahitza aurrez erabili da"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:375
 msgid "The maximum number of rooms per guest has been reached."
 msgstr "Gonbidatuko gehienezko gela kopurura iritsi da."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:383
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:390
 #, kde-format
 msgid "'%1' is not allowed"
 msgstr "'%1' ez dago baimenduta"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:384
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:391
 #, kde-format
 msgid "There's an archived channel with name '%1'"
 msgstr "'%1' izeneko artxibatutako kanal bat dago"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:386
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
 #, kde-format
 msgid "Error trying to send email: %1"
 msgstr "Errorea e-posta bidaltzen saiatzean: %1"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:387
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:394
 #, kde-format
 msgid "'%1' is already in use :("
 msgstr "%1 dagoeneko erabiltzen ari dira :("
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:388
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:395
 #, kde-format
 msgid "%1 is not a valid %2"
 msgstr "%1 ez da %2 balioduna"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:389
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:396
 #, kde-format
 msgid "Invalid email '%1'"
 msgstr "E-posta baliogabea '%1'"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:391
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:398
 #, kde-format
 msgid "'%1' is not a valid room type."
 msgstr "'%1' ez da gela-mota balioduna."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:399
 #, kde-format
 msgid "The field '%1' is required."
 msgstr "'%1' eremua beharrezkoa da."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:400
 #, kde-format
 msgid ""
 "Error, too many requests. Please slow down. You must wait %1 seconds before "

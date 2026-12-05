@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:01+0000\n"
+"POT-Creation-Date: 2026-12-05 01:04+0000\n"
 "PO-Revision-Date: 2026-12-03 07:53+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -1176,12 +1176,12 @@ msgstr "Комнаты не найдены"
 msgid "Mark Room as Read"
 msgstr "Отметить комнату как прочитанную"
 
-#: core/mcpserver/markroomasread/markroomasreadtool.cpp:76
+#: core/mcpserver/markroomasread/markroomasreadtool.cpp:78
 #, kde-format
 msgid "Mark room as read failed: %1"
 msgstr "Не удалось отметить комнату как прочитанную: %1"
 
-#: core/mcpserver/markroomasread/markroomasreadtool.cpp:79
+#: core/mcpserver/markroomasread/markroomasreadtool.cpp:81
 #, kde-format
 msgid "Impossible to start mark room as read job"
 msgstr "Не удалось начать отметку комнаты как прочитанной"
@@ -2391,12 +2391,12 @@ msgstr "Не подключено"
 msgid "Not connected yet"
 msgstr "Ещё не подключено"
 
-#: core/rocketchataccount.cpp:3318
+#: core/rocketchataccount.cpp:3323
 #, kde-format
 msgid "Room Added"
 msgstr "Добавлена комната"
 
-#: core/rocketchataccount.cpp:3319
+#: core/rocketchataccount.cpp:3324
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "В «%1» добавлена новая комната."
@@ -2844,13 +2844,13 @@ msgid "User is not an owner."
 msgstr "Пользователь не является владельцем."
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:56
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:385
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
 #, kde-format
 msgid "A channel with name '%1' exists"
 msgstr "Канал с именем «%1» существует"
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:58
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:390
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:397
 #: rocketchatrestapi-qt/rooms/saveroomsettingsjob.cpp:60
 #, kde-format
 msgid "'%1' is not a valid room name"
@@ -2937,7 +2937,7 @@ msgstr ""
 "используется."
 
 #: rocketchatrestapi-qt/groups/groupremoveownerjob.cpp:48
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
 #, kde-format
 msgid ""
 "This is the last owner. Please set a new owner before removing this one."
@@ -2949,110 +2949,110 @@ msgstr ""
 msgid "Generate link is not authorized in this channel."
 msgstr "На этом канале не разрешается создавать ссылки."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:259
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:266
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:268
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:275
 msgid "Application not found"
 msgstr "Приложение не найдено"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:269
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:276
 msgid "Can't invite user to direct rooms"
 msgstr "Не разрешается приглашать пользователя в личные комнаты"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:270
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
 msgid "The channel default setting is the same as what it would be changed to."
 msgstr ""
 "Параметр канала по умолчанию совпадает с тем, на что его предполагалось "
 "заменить."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:271
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
 msgid "The bodyParam 'default' is required"
 msgstr "Следует указать bodyParam «default»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:272
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
 msgid "Could not change email"
 msgstr "Не удалось изменить адрес эл. почты"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:273
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
 msgid "Could not change name"
 msgstr "Не удалось изменить название"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:274
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
 msgid "Could not change username"
 msgstr "Не удалось изменить имя пользователя"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:275
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
 msgid "Cannot delete a protected role"
 msgstr "Невозможно удалить защищённую роль"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:276
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
 msgid "Department not found"
 msgstr "Отдел не найден"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
 msgid "File sharing not allowed in direct messages"
 msgstr "В личных сообщениях запрещено обмениваться файлами"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
 msgid "Editing permissions is not allowed"
 msgstr "Редактирование прав доступа запрещено"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
 msgid "The email domain is blacklisted"
 msgstr "Домен эл. почты находится в списке блокировок"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
 msgid "File is too large"
 msgstr "Файл является слишком большим"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
 msgid "The importer was not defined correctly, it is missing the Import class."
 msgstr "Средство импорта определено некорректно, отсутствует класс Import."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
 msgid "Failed to extract import file."
 msgstr "Не удалось извлечь файл импорта."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
 msgid "Imported file seems to be empty."
 msgstr "Похоже, импортированный файл пуст."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
 msgid "The file to be imported was not found on the specified path."
 msgstr "Файл, который следует импортировать, не найден по указанному пути."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
 msgid "Invalid action link"
 msgstr "Неверная ссылка на действие"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
 msgid "Invalid Account"
 msgstr "Некорректная учётная запись"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
 msgid "Invalid arguments"
 msgstr "Некорректные аргументы"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
 msgid "Invalid asset"
 msgstr "Некорректный актив"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
 msgid "Invalid channel."
 msgstr "Неверный канал."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
 msgid "Invalid channel. Start with @ or #"
 msgstr "Неверный канал. Запись канала должна начинаться с @ или #"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
 msgid "Invalid custom field"
 msgstr "Некорректное настраиваемое поле"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
 msgid ""
 "Invalid custom field name. Use only letters, numbers, hyphens and "
 "underscores."
@@ -3060,142 +3060,142 @@ msgstr ""
 "Некорректное название настраиваемого поля. Используйте только буквы, цифры, "
 "дефисы и символы подчёркивания."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
 msgid "Invalid date provided."
 msgstr "Указана некорректная дата."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
 msgid "Invalid description"
 msgstr "Некорректное описание"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
 msgid "Invalid domain"
 msgstr "Некорректный домен"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
 msgid "Invalid email address"
 msgstr "Неверный адрес эл. почты"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
 msgid "Invalid file height"
 msgstr "Некорректная высота файла"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
 msgid "Invalid file type"
 msgstr "Недопустимый тип файла"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
 msgid "Invalid file width"
 msgstr "Некорректная ширина файла"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
 msgid "You informed an invalid FROM address."
 msgstr "Указан некорректный адрес отправителя."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
 msgid "Invalid integration"
 msgstr "Некорректная интеграция"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
 msgid "Invalid message"
 msgstr "Некорректное сообщение"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
 msgid "Invalid method"
 msgstr "Некорректный способ"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
 msgid "Invalid name"
 msgstr "Неверное имя"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
 msgid "Invalid password"
 msgstr "Неверный пароль"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
 msgid "Invalid permission"
 msgstr "Некорректные права доступа"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
 msgid "Invalid redirectUri"
 msgstr "Неверный адрес перенаправления"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
 msgid "Invalid role"
 msgstr "Неверная роль"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
 #: rocketchatrestapi-qt/rooms/roomstartdiscussionjob.cpp:181
 #, kde-format
 msgid "Invalid room"
 msgstr "Некорректная комната"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
 msgid "Invalid settings provided"
 msgstr "Указаны неверные параметры"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
 msgid "Invalid subscription"
 msgstr "Некорректная подписка"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
 msgid "Invalid token"
 msgstr "Некорректный маркер"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
 msgid "Invalid triggerWords"
 msgstr "Некорректные слова-переключатели"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
 msgid "Invalid URLs"
 msgstr "Некорректные адреса"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
 msgid "Invalid user"
 msgstr "Некорректный пользователь"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
 msgid "Invalid username"
 msgstr "Некорректное имя пользователя"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
 msgid "The webhook URL responded with a status other than 200"
 msgstr "URL-адрес веб-перехватчика ответил состоянием, отличным от 200"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
 msgid "Message deleting is blocked"
 msgstr "Удаление сообщений заблокировано"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
 msgid "Message editing is blocked"
 msgstr "Редактирование сообщений заблокировано"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
 msgid "Message size exceeds Message_MaxAllowedSize"
 msgstr "Размер сообщения превышает Message_MaxAllowedSize"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
 msgid "You must provide the [unsubscribe] link."
 msgstr "Вам необходимо отправить ссылку [unsubscribe]."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
 msgid "There are no tokens for this user"
 msgstr "Нет маркеров для этого пользователя"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
 msgid "Not allowed"
 msgstr "Запрещено"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
 msgid "Not authorized"
 msgstr "Нет разрешения"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:333
 msgid "Password does not meet the server's policy"
 msgstr "Пароль не соответствует правилам сервера"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
 msgid ""
 "Password does not meet the server's policy of maximum length (password too "
 "long)"
@@ -3203,7 +3203,7 @@ msgstr ""
 "Пароль не соответствует правилу сервера о максимальной длине (пароль "
 "является слишком длинным)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
 msgid ""
 "Password does not meet the server's policy of minimum length (password too "
 "short)"
@@ -3211,7 +3211,7 @@ msgstr ""
 "Пароль не соответствует правилу сервера о минимальной длине (пароль является "
 "слишком коротким)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
 msgid ""
 "Password does not meet the server's policy of at least one lowercase "
 "character"
@@ -3219,20 +3219,20 @@ msgstr ""
 "Пароль не соответствует правилу сервера о наличии хотя бы одной буквы в "
 "нижнем регистре"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
 msgid ""
 "Password does not meet the server's policy of at least one numerical "
 "character"
 msgstr "Пароль не соответствует правилу сервера о наличии хотя бы одной цифры"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
 msgid ""
 "Password does not meet the server's policy of at least one special character"
 msgstr ""
 "Пароль не соответствует правилу сервера о наличии хотя бы одного "
 "специального символа"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
 msgid ""
 "Password does not meet the server's policy of at least one uppercase "
 "character"
@@ -3240,7 +3240,7 @@ msgstr ""
 "Пароль не соответствует правилу сервера о наличии хотя бы одной буквы в "
 "верхнем регистре"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
 msgid ""
 "Password does not meet the server's policy of forbidden repeating characters "
 "(you have too many of the same characters next to each other)"
@@ -3248,51 +3248,51 @@ msgstr ""
 "Пароль не соответствует правилу сервера о запрете повторяющихся символов "
 "(слишком много одинаковых символов, идущих сразу друг за другом)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:342
 msgid "Push is disabled"
 msgstr "Выталкивание запрещено"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
 msgid "Cannot delete role because it's in use"
 msgstr "Не удалось удалить роль, так как она используется"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
 msgid "Role name is required"
 msgstr "Необходимо имя роли"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
 msgid "Room is not closed"
 msgstr "Комната не закрыта"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:340
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
 msgid "The room already has an end-to-end encryption key ID"
 msgstr "В комнате уже есть идентификатор ключа сквозного шифрования"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
 msgid "This is not a Livechat room"
 msgstr "Это не комната Livechat"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:342
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
 msgid "Personal Access Tokens are currently disabled"
 msgstr "Личные маркеры доступа сейчас отключены"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
 msgid "A token with this name already exists"
 msgstr "Маркер с таким именем уже существует"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
 msgid "Token does not exists"
 msgstr "Маркер не существует"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
 msgid "User has no roles"
 msgstr "У пользователя нет ролей"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
 msgid "User is not activated"
 msgstr "Пользователь не активирован"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
 msgid ""
 "The number of users you are trying to invite to #channel_name exceeds the "
 "limit set by the administrator"
@@ -3300,73 +3300,73 @@ msgstr ""
 "Количество пользователей, которых вы пытаетесь пригласить на #channel_name, "
 "превышает установленный администратором предел"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
 msgid "User is not in this room"
 msgstr "Пользователя нет в этой комнате"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
 msgid "You are not in the room"
 msgstr "Вы не в комнате"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
 msgid "User registration is disabled"
 msgstr "Регистрация пользователей отключена"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
 msgid "User registration is only allowed via Secret URL"
 msgstr "Регистрация пользователей возможна только по секретной ссылке"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
 msgid "You are the last owner. Please set new owner before leaving the room."
 msgstr ""
 "Вы являетесь последним владельцем. Укажите нового владельца перед выходом из "
 "комнаты."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
 msgid "The private group is archived"
 msgstr "Закрытая группа добавлена в архив"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
 msgid "User is already an owner"
 msgstr "Пользователь уже является владельцем"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
 msgid "User is already a leader"
 msgstr "Пользователь уже является лидером"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
 msgid "User is already a moderator"
 msgstr "Пользователь уже является модератором"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
 msgid "Invalid message id"
 msgstr "Некорректный идентификатор сообщения"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
 msgid "User is not a leader"
 msgstr "Пользователь не является лидером"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
 msgid "App user is not allowed to login"
 msgstr "Пользователю приложения запрещён вход"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
 msgid "Direct Messages can not be archived"
 msgstr "Личные сообщения нельзя добавить в архив"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
 msgid "Message not found."
 msgstr "Сообщение не найдено."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:369
 msgid "Two Authentication Password Required"
 msgstr "Требуется пароль двухфакторной аутентификации"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:370
 msgid "Invalid Password"
 msgstr "Неверный пароль"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:371
 msgid ""
 "The required \\\"roomId\\\" or \\\"roomName\\\" param provided does not "
 "match any channel"
@@ -3374,63 +3374,63 @@ msgstr ""
 "Указанный обязательный параметр «roomId» или «roomName» не соответствует ни "
 "одному каналу"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:372
 msgid "A role with this name already exists"
 msgstr "Роль с таким именем уже существует"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:373
 msgid "Message could not be pinned"
 msgstr "Сообщение нельзя закрепить"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:374
 msgid "Entered password has been previously used"
 msgstr "Введённый пароль уже использовался"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:375
 msgid "The maximum number of rooms per guest has been reached."
 msgstr "Достигнуто максимальное количество комнат на гостя."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:383
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:390
 #, kde-format
 msgid "'%1' is not allowed"
 msgstr "«%1» запрещено"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:384
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:391
 #, kde-format
 msgid "There's an archived channel with name '%1'"
 msgstr "Уже существует добавленный в архив канал с названием «%1»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:386
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
 #, kde-format
 msgid "Error trying to send email: %1"
 msgstr "Ошибка при попытке отправить письмо: %1"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:387
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:394
 #, kde-format
 msgid "'%1' is already in use :("
 msgstr "«%1» уже используется"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:388
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:395
 #, kde-format
 msgid "%1 is not a valid %2"
 msgstr "«%1» недопустимо использовать как %2"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:389
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:396
 #, kde-format
 msgid "Invalid email '%1'"
 msgstr "Неверный адрес эл. почты «%1»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:391
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:398
 #, kde-format
 msgid "'%1' is not a valid room type."
 msgstr "«%1» не является допустимым типом комнаты"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:399
 #, kde-format
 msgid "The field '%1' is required."
 msgstr "Требуется поле «%1»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:400
 #, kde-format
 msgid ""
 "Error, too many requests. Please slow down. You must wait %1 seconds before "
