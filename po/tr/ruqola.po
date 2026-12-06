@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:04+0000\n"
+"POT-Creation-Date: 2026-12-06 01:06+0000\n"
 "PO-Revision-Date: 2026-12-03 21:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -2453,71 +2453,79 @@ msgstr "Doğrudan ileti"
 msgid "Omnichannel"
 msgstr "Tek Kanal"
 
-#: core/ruqolacommandlineparser.cpp:59
+#: core/ruqolacommandlineparser.cpp:63
 #, kde-format
 msgctxt "@info:shell"
 msgid "Return lists of accounts"
 msgstr "Hesaplar listesini döndür"
 
-#: core/ruqolacommandlineparser.cpp:61
+#: core/ruqolacommandlineparser.cpp:65
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start with specific account"
 msgstr "Belirli bir hesapla başlat"
 
-#: core/ruqolacommandlineparser.cpp:61
+#: core/ruqolacommandlineparser.cpp:65
 #, kde-format
 msgid "Account Name"
 msgstr "Hesap Adı"
 
-#: core/ruqolacommandlineparser.cpp:62
+#: core/ruqolacommandlineparser.cpp:66
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show Message"
 msgstr "İletiyi göster"
 
-#: core/ruqolacommandlineparser.cpp:62
+#: core/ruqolacommandlineparser.cpp:66
 #, kde-format
 msgid "Message Url"
 msgstr "İleti URL’si"
 
-#: core/ruqolacommandlineparser.cpp:65
+#: core/ruqolacommandlineparser.cpp:69
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "Kullanıcı bildirimi için kullanılabilir seçenekleri liste"
 
-#: core/ruqolacommandlineparser.cpp:68
+#: core/ruqolacommandlineparser.cpp:72
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
 msgstr "Çevrim dışı olarak başla"
 
-#: core/ruqolacommandlineparser.cpp:70
+#: core/ruqolacommandlineparser.cpp:74
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "Hata ayıklama kipini etkinleştir"
 
-#: core/ruqolacommandlineparser.cpp:71
+#: core/ruqolacommandlineparser.cpp:75
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
 msgstr "Veritabanını temizle (Dikkatli kullanın)"
 
-#: core/ruqolacommandlineparser.cpp:74
+#: core/ruqolacommandlineparser.cpp:78
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "Desteklenen MCP araçlarını listele ve çık."
 
-#: core/ruqolacommandlineparser.cpp:77
+#: core/ruqolacommandlineparser.cpp:82
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "List supported MCP tools and exit."
+msgctxt "@info:shell"
+msgid "List supported MCP tools with their arguments and exit."
+msgstr "Desteklenen MCP araçlarını listele ve çık."
+
+#: core/ruqolacommandlineparser.cpp:85
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "Var olan bir örneği başkasıyla değiştir."
 
-#: core/ruqolacommandlineparser.cpp:92
+#: core/ruqolacommandlineparser.cpp:100
 #, kde-format
 msgid "List of Tools:"
 msgstr "Araçlar listesi:"
