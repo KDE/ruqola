@@ -1377,6 +1377,7 @@
           <li>Add --replace option</li>
           <li xml:lang="ar">إضافة خيار --replace</li>
           <li xml:lang="ca">Afegeix l'opció «--replace»</li>
+          <li xml:lang="es">Añadir opción --replace</li>
           <li xml:lang="ka">დაემატა პარამეტრი --replace</li>
           <li xml:lang="nl">Optie --replace toevoegen</li>
           <li xml:lang="pt-BR">Adicionada a opção --replace</li>
@@ -1387,6 +1388,7 @@
           <li>Show status custom text</li>
           <li xml:lang="ar">أظهر نص الحالة المخصص</li>
           <li xml:lang="ca">Mostra el text d'estat personalitzat</li>
+          <li xml:lang="es">Mostrar texto personalizado de estado</li>
           <li xml:lang="it">Mostra il testo di stato personalizzato</li>
           <li xml:lang="ka">სტატუსის მორგებული ტექსტის ჩვენება</li>
           <li xml:lang="nl">Aangepaste tekst voor statusweergave</li>
@@ -1399,6 +1401,7 @@
           <li xml:lang="ar">الحد الأدنى لإصدار خادم RC هو 7.0.</li>
           <li xml:lang="ca">Implementació mínima de servidor RC 7.0.</li>
           <li xml:lang="ca-valencia">Implementació mínima de servidor RC 7.0.</li>
+          <li xml:lang="es">Mínimo servidor RC soportado 7.0.</li>
           <li xml:lang="it">Supporto minimo per server RC 7.0.</li>
           <li xml:lang="ka">RC სერვერის მინიმალური მხარდაჭერილი ვერსიაა 7.0.</li>
           <li xml:lang="nl">Minimale RC-serverondersteuning 7.0.</li>
@@ -1412,6 +1415,7 @@
           <li xml:lang="ar">إضافة دعم الإصدار RC 9.0.0.</li>
           <li xml:lang="ca">Afegeix la implementació del RC 9.0.0.</li>
           <li xml:lang="ca-valencia">Afig la implementació del RC 9.0.0.</li>
+          <li xml:lang="es">Añadido soporte para RC 9.0.0.</li>
           <li xml:lang="it">Aggiunge il supporto RC 9.0.0.</li>
           <li xml:lang="ka">დაემატა RC 9.0.0-ის მხარდაჭერა.</li>
           <li xml:lang="nl">Ondersteuning voor RC 9.0.0 toevoegen.</li>
