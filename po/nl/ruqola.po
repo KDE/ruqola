@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 17:45+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-06 14:27+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: apps/main.cpp:63
 #, kde-format
@@ -2515,12 +2515,12 @@ msgid "List supported MCP tools and exit."
 msgstr "Maak een lijst met ondersteunde MCP-hulpmiddelen en exit-types."
 
 #: core/ruqolacommandlineparser.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Maak een lijst met ondersteunde MCP-hulpmiddelen en exit-types."
+msgstr ""
+"Maak een lijst met ondersteunde MCP-hulpmiddelen met hum argumenten en typen "
+"exit."
 
 #: core/ruqolacommandlineparser.cpp:85
 #, kde-format

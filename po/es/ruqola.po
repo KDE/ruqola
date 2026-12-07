@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:06+0000\n"
-"PO-Revision-Date: 2026-11-07 22:58+0100\n"
+"PO-Revision-Date: 2026-12-06 09:57+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -907,10 +907,9 @@ msgid "Misc"
 msgstr "Misceláneo"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Direct Messages…"
+#, kde-format
 msgid "Create Direct Message"
-msgstr "Crear mensajes directos…"
+msgstr "Crear mensaje directo"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:46
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:54
@@ -2543,19 +2542,21 @@ msgstr "Limpiar base de datos (Usar con cuidado)"
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Listar herramientas MCP soportadas y salir."
 
 #: core/ruqolacommandlineparser.cpp:82
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:shell"
+#| msgid "List supported MCP tools and exit."
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr ""
+msgstr "Listar herramientas MCP soportadas y salir."
 
 #: core/ruqolacommandlineparser.cpp:85
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Remplazar una instancia existente."
 
 #: core/ruqolacommandlineparser.cpp:100
 #, fuzzy, kde-format
@@ -3470,12 +3471,12 @@ msgstr "Suscripción no válida"
 #: rocketchatrestapi-qt/rooms/roomstartdiscussionjob.cpp:183
 #, kde-format
 msgid "You are not allowed to create a discussion"
-msgstr ""
+msgstr "No tiene permisos para crear una discusión"
 
 #: rocketchatrestapi-qt/rooms/roomstartdiscussionjob.cpp:191
 #, kde-format
 msgid "You are not allowed to create a discussion."
-msgstr ""
+msgstr "No tiene permisos para crear una discusión."
 
 #: rocketchatrestapi-qt/rooms/saveroomsettingsjob.cpp:65
 #, kde-format
@@ -10651,7 +10652,7 @@ msgstr "Disminuir tipo de letra"
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "No limpiar"
 
 #: widgets/misc/clearaftercombobox.cpp:26
 #, fuzzy, kde-format
@@ -10663,7 +10664,7 @@ msgstr "%1 minuto"
 #: widgets/misc/clearaftercombobox.cpp:27
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 hora"
 
 #: widgets/misc/clearaftercombobox.cpp:28
 #, fuzzy, kde-format
@@ -13459,6 +13460,3 @@ msgstr "Nombre del usuario:"
 msgctxt "@action:button"
 msgid "Add Account…"
 msgstr "Añadir cuenta…"
-
-#~ msgid "Status text:"
-#~ msgstr "Texto de estado:"

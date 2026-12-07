@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 09:06+0200\n"
+"PO-Revision-Date: 2026-12-06 11:16+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -2528,12 +2528,12 @@ msgid "List supported MCP tools and exit."
 msgstr "Вивести список підтримуваних інструментів MCP і завершити роботу."
 
 #: core/ruqolacommandlineparser.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Вивести список підтримуваних інструментів MCP і завершити роботу."
+msgstr ""
+"Вивести список підтримуваних інструментів MCP з їхніми аргументами і "
+"завершити роботу."
 
 #: core/ruqolacommandlineparser.cpp:85
 #, kde-format

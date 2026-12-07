@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:06+0000\n"
-"PO-Revision-Date: 2026-12-03 09:27-0300\n"
+"PO-Revision-Date: 2026-12-06 06:37-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -2492,33 +2492,31 @@ msgstr "Lista as opções disponíveis para o feedback do usuário"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
-msgstr "Iniciar desconectado"
+msgstr "Inicia desconectado"
 
 #: core/ruqolacommandlineparser.cpp:74
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
-msgstr "Ativar modo de depuração"
+msgstr "Ativa modo de depuração"
 
 #: core/ruqolacommandlineparser.cpp:75
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
-msgstr "Limpar o banco de dados (Use com cautela)"
+msgstr "Limpa o banco de dados (Use com cautela)"
 
 #: core/ruqolacommandlineparser.cpp:78
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr "Liste as ferramentas MCP suportadas e saia."
+msgstr "Lista as ferramentas MCP suportadas e sai."
 
 #: core/ruqolacommandlineparser.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Liste as ferramentas MCP suportadas e saia."
+msgstr "Lista as ferramentas MCP suportadas com seus argumentos e sai."
 
 #: core/ruqolacommandlineparser.cpp:85
 #, kde-format
