@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:06+0000\n"
-"PO-Revision-Date: 2026-12-06 10:35+0300\n"
+"PO-Revision-Date: 2026-12-07 17:42+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1479,7 +1479,7 @@ msgstr "Bu odanın şifrelemesi, %1 tarafından devre dışı bırakıldı"
 #: core/messages/message.cpp:874
 #, kde-format
 msgid "Room set as Read Only by  %1"
-msgstr "Oda, %1 tarafından saltokunur yapıldı"
+msgstr "Oda, %1 tarafından salt okunur yapıldı"
 
 #: core/messages/message.cpp:876
 #, kde-format
@@ -1717,7 +1717,7 @@ msgstr "Konu"
 #: core/model/adminroomsmodel.cpp:42 core/model/directoryroomsmodel.cpp:127
 #, kde-format
 msgid "Read-only"
-msgstr "Saltokunur"
+msgstr "Salt Okunur"
 
 #: core/model/adminroomsmodel.cpp:44 core/model/directoryroomsmodel.cpp:129
 #, kde-format
@@ -2231,7 +2231,7 @@ msgstr "“Oda, yazma izni ekledi” iletilerini gizle"
 #: core/model/systemmessagesmodel.cpp:58
 #, kde-format
 msgid "Hide \"Room set read-only\" messages"
-msgstr "“Oda, saltokunur yapıldı” iletilerini gizle"
+msgstr "“Oda, salt okunur yapıldı” iletilerini gizle"
 
 #: core/model/systemmessagesmodel.cpp:59
 #, kde-format
@@ -2404,7 +2404,7 @@ msgstr "Moderatör"
 #: core/room.cpp:1731
 #, kde-format
 msgid "Channel is read only."
-msgstr "Kanal, saltokunur."
+msgstr "Kanal, salt okunur."
 
 #: core/room.cpp:1734
 #, kde-format
@@ -4359,7 +4359,7 @@ msgstr "Özel"
 #, kde-format
 msgctxt "@option:check"
 msgid "Read-Only"
-msgstr "Saltokunur"
+msgstr "Salt okunur"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:28
 #, kde-format
@@ -8838,7 +8838,7 @@ msgstr "Sil"
 #: widgets/dialogs/channelinfoeditablewidget.cpp:82
 #, kde-format
 msgid "ReadOnly:"
-msgstr "Saltokunur:"
+msgstr "Salt okunur:"
 
 #: widgets/dialogs/channelinfoeditablewidget.cpp:83
 #: widgets/dialogs/createnewchannelwidget.cpp:53
@@ -9176,7 +9176,7 @@ msgstr "Herkes yeni iletiler gönderebilir"
 #: widgets/dialogs/createnewchannelwidget.cpp:50
 #, kde-format
 msgid "Read-Only:"
-msgstr "Saltokunur:"
+msgstr "Salt okunur:"
 
 #: widgets/dialogs/createnewchannelwidget.cpp:51
 #: widgets/dialogs/createnewchannelwidget.cpp:54
