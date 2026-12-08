@@ -18,7 +18,6 @@ public:
     enum BannerInfosRoles {
         Title = Qt::UserRole + 1,
         Text,
-        Link,
         Read,
         Identifier,
     };
