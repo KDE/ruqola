@@ -17,11 +17,6 @@ UserCompleterFilterProxyModel::UserCompleterFilterProxyModel(QObject *parent)
 
 UserCompleterFilterProxyModel::~UserCompleterFilterProxyModel() = default;
 
-void UserCompleterFilterProxyModel::clear()
-{
-    static_cast<UserCompleterModel *>(sourceModel())->clear();
-}
-
 bool UserCompleterFilterProxyModel::lessThan(const QModelIndex &left, const QModelIndex &right) const
 {
     if (!sourceModel()) {

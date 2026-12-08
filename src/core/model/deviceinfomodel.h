@@ -47,7 +47,6 @@ public:
     void setDeviceInfos(DeviceInfos newDeviceInfos);
 
 private:
-    LIBRUQOLACORE_NO_EXPORT void clear();
     LIBRUQOLACORE_NO_EXPORT void checkFullList() override;
     DeviceInfos mDeviceInfos;
 };

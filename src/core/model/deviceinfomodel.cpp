@@ -93,15 +93,6 @@ int DeviceInfoModel::total() const
     return mDeviceInfos.count();
 }
 
-void DeviceInfoModel::clear()
-{
-    if (!mDeviceInfos.isEmpty()) {
-        beginResetModel();
-        mDeviceInfos.clear();
-        endResetModel();
-    }
-}
-
 void DeviceInfoModel::parseElements(const QJsonObject &obj)
 {
     beginResetModel();

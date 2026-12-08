@@ -16,8 +16,6 @@ public:
     explicit UserCompleterFilterProxyModel(QObject *parent = nullptr);
     ~UserCompleterFilterProxyModel() override;
 
-    void clear();
-
 protected:
     [[nodiscard]] bool lessThan(const QModelIndex &left, const QModelIndex &right) const override;
 };
