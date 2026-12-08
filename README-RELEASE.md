@@ -1,10 +1,10 @@
 # Release method
 
 - change set(RUQOLA_STABLE_VERSION false) in toplevel CMakeLists.txt to true
-- change set(RUQOLA_RELEASE_VERSION "24.12.16") in toplevel CMakeLists.txt
-  (used for show when version is too old)
-- change src/widgets/needupdateversion/needupdateversionutils.cpp
-  [https://cdn.kde.org/ci-builds/network/ruqola/](https://cdn.kde.org/ci-builds/network/ruqola/)
+- change set(RUQOLA_RELEASE_VERSION "yy.MM.dd") in toplevel CMakeLists.txt
+  (used by TextAddonsWidgets::NeedUpdateVersionUtils in
+  src/widgets/ruqolamainwidget.cpp to show when version is too old)
+- CI builds: [https://cdn.kde.org/ci-builds/network/ruqola/](https://cdn.kde.org/ci-builds/network/ruqola/)
 
 ## Update generate binaire
 
