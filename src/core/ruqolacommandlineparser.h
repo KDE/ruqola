@@ -69,6 +69,9 @@ public:
     [[nodiscard]] bool toolsOptionRequested() const;
     void printRequestedTools(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst) const;
 #endif
+#if HAVE_MCP_NO_STATELESS
+    [[nodiscard]] bool noStateless() const;
+#endif
 
 private:
     static LIBRUQOLACORE_NO_EXPORT void initializeCommandLine(QCommandLineParser *parser);

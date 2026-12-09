@@ -128,6 +128,9 @@ public:
     [[nodiscard]] static QStringList databasePathsToRemoved(AccountManager::MigrateDatabaseTypes types);
 
     void updateMcpServerSettings();
+#if HAVE_MCP_NO_STATELESS
+    void setMcpStatelessProtocolEnabled(bool enabled);
+#endif
 
 Q_SIGNALS:
     void logoutAccountDone(const QString &accountName);

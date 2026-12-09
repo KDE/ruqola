@@ -18,9 +18,23 @@
 #endif
 
 using namespace Qt::Literals::StringLiterals;
+#if HAVE_MCP_COMMAND_LINE_PARSER
+namespace
+{
+TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser::Options mcpCommandLineOptions()
+{
+#if HAVE_MCP_NO_STATELESS
+    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser::Option::NoStateless;
+#else
+    return TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser::Option::None;
+#endif
+}
+}
+#endif
+
 RuqolaCommandLineParser::RuqolaCommandLineParser(QCommandLineParser *parser)
 #if HAVE_MCP_COMMAND_LINE_PARSER
-    : mMcpCommandLineParser(std::make_unique<TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser>(parser))
+    : mMcpCommandLineParser(std::make_unique<TextAutoGenerateTextMcpProtocolCore::McpProtocolServerCommandLineParser>(parser, mcpCommandLineOptions()))
 #endif
 {
     initializeCommandLine(parser);
@@ -144,5 +158,12 @@ bool RuqolaCommandLineParser::toolsOptionRequested() const
 void RuqolaCommandLineParser::printRequestedTools(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst) const
 {
     mMcpCommandLineParser->printRequestedTools(lst);
+}
+#endif
+
+#if HAVE_MCP_NO_STATELESS
+bool RuqolaCommandLineParser::noStateless() const
+{
+    return mMcpCommandLineParser->noStateless();
 }
 #endif

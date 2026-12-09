@@ -97,6 +97,13 @@ void AccountManager::updateMcpServerSettings()
 #endif
 }
 
+#if HAVE_MCP_NO_STATELESS
+void AccountManager::setMcpStatelessProtocolEnabled(bool enabled)
+{
+    mMcpServerManager->setStatelessProtocolEnabled(enabled);
+}
+#endif
+
 bool AccountManager::showMessage(const ParseRocketChatUrlUtils::ParsingInfo &parseInfo)
 {
     auto rocketChatAccount = mRocketChatAccountModel->accountFromServerUrl(parseInfo.serverHost);

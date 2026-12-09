@@ -159,6 +159,11 @@ int main(int argc, char *argv[])
     }
 #endif
     (void)Ruqola::self();
+#if HAVE_MCP_NO_STATELESS
+    if (commandLineParser.noStateless()) {
+        Ruqola::self()->accountManager()->setMcpStatelessProtocolEnabled(false);
+    }
+#endif
 
 #if ADD_OFFLINE_SUPPORT
     if (parser.isSet(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::Offline))) {
