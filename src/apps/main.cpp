@@ -143,6 +143,14 @@ int main(int argc, char *argv[])
         return 0;
     }
 #endif
+#if HAVE_MCP_TOOL_INFO
+    if (const QString toolInfoOption = RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ToolInfo);
+        parser.isSet(toolInfoOption)) {
+        const McpServerManager manager(nullptr);
+        RuqolaCommandLineParser::printToolWithArguments(manager.tools(), parser.value(toolInfoOption));
+        return 0;
+    }
+#endif
     (void)Ruqola::self();
 
 #if ADD_OFFLINE_SUPPORT

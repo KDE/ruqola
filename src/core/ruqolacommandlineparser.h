@@ -41,6 +41,9 @@ public:
 #if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
         ListToolsWithArguments,
 #endif
+#if HAVE_MCP_TOOL_INFO
+        ToolInfo,
+#endif
     };
 
     explicit RuqolaCommandLineParser(QCommandLineParser *parser);
@@ -51,6 +54,9 @@ public:
 #endif
 #if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
     static void printToolsWithArguments(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst);
+#endif
+#if HAVE_MCP_TOOL_INFO
+    static void printToolWithArguments(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolTool> &lst, const QString &toolName);
 #endif
 
 private:
