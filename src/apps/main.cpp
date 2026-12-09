@@ -129,21 +129,28 @@ int main(int argc, char *argv[])
         qWarning() << " Delete database was deleted. Quit";
         return 0;
     }
-#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#if HAVE_MCP_COMMAND_LINE_PARSER
+    if (commandLineParser.toolsOptionRequested()) {
+        const McpServerManager manager(nullptr);
+        commandLineParser.printRequestedTools(manager.tools());
+        return 0;
+    }
+#endif
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL && !HAVE_MCP_COMMAND_LINE_PARSER
     if (parser.isSet(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListTools))) {
         const McpServerManager manager(nullptr);
         RuqolaCommandLineParser::printTools(manager.tools());
         return 0;
     }
 #endif
-#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS && !HAVE_MCP_COMMAND_LINE_PARSER
     if (parser.isSet(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListToolsWithArguments))) {
         const McpServerManager manager(nullptr);
         RuqolaCommandLineParser::printToolsWithArguments(manager.tools());
         return 0;
     }
 #endif
-#if HAVE_MCP_TOOL_INFO
+#if HAVE_MCP_TOOL_INFO && !HAVE_MCP_COMMAND_LINE_PARSER
     if (const QString toolInfoOption = RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ToolInfo);
         parser.isSet(toolInfoOption)) {
         const McpServerManager manager(nullptr);

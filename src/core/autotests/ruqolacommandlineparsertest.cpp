@@ -27,16 +27,16 @@ void RuqolaCommandLineParserTest::shouldVerifyCommandLineFromEnumValues()
 #endif
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::Debug), u"debug"_s);
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::CleanDatabase), u"clean-database"_s);
-#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
+#if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL && !HAVE_MCP_COMMAND_LINE_PARSER
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListTools), u"list-tools"_s);
 #endif
 #if WITH_DBUS
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::Replace), u"replace"_s);
 #endif
-#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS
+#if HAVE_MCP_TOOL_LIST_WITH_ARGUMENTS && !HAVE_MCP_COMMAND_LINE_PARSER
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ListToolsWithArguments), u"list-tools-with-arguments"_s);
 #endif
-#if HAVE_MCP_TOOL_INFO
+#if HAVE_MCP_TOOL_INFO && !HAVE_MCP_COMMAND_LINE_PARSER
     QCOMPARE(RuqolaCommandLineParser::commandLineFromEnum(RuqolaCommandLineParser::CommandLineName::ToolInfo), u"tool-info"_s);
 #endif
 }
