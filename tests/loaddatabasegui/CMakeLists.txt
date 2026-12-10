@@ -11,7 +11,6 @@ target_sources(
 target_link_libraries(
     loaddatabasegui
     Qt::Widgets
-    KF6::ItemViews
     libruqolawidgets
 )
 set_target_properties(

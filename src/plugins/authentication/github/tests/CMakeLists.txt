@@ -21,7 +21,6 @@ ecm_qt_declare_logging_category(githubtestapps HEADER githubauthenticationplugin
 target_link_libraries(
     githubtestapps
     Qt::Gui
-    Qt::Network
     Qt::NetworkAuth
 )
 set_target_properties(

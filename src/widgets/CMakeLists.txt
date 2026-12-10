@@ -1262,7 +1262,6 @@ target_link_libraries(
     KF6::NotifyConfig
     KF6::ItemViews
     KF6::Prison
-    KF6::KIOFileWidgets
     KF6::Archive
     KF6::Codecs
     KF6::IconThemes

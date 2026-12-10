@@ -903,7 +903,6 @@ target_link_libraries(
         Qt::Gui
         Qt::WebSockets
         Qt::Network
-        Qt::NetworkAuth
         KF6::CoreAddons
         KF6::I18n
         KF6::Notifications

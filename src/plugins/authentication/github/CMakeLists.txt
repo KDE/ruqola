@@ -24,6 +24,7 @@ kcoreaddons_add_plugin(ruqola_githubauthenticationplugin SOURCES
 target_link_libraries(
     ruqola_githubauthenticationplugin
     libruqolacore
+    Qt::NetworkAuth
     qt6keychain
 )
 

@@ -19,7 +19,6 @@ ecm_qt_declare_logging_category(gitlabtestapps HEADER gitlabauthenticationplugin
 target_link_libraries(
     gitlabtestapps
     Qt::Gui
-    Qt::Network
     Qt::NetworkAuth
 )
 set_target_properties(

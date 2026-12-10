@@ -592,7 +592,6 @@ target_link_libraries(
     librocketchatrestapi-qt
     Qt::Core
     Qt::Network
-    Qt::NetworkAuth
     KF6::I18n
 )
 

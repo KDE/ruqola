@@ -46,7 +46,6 @@ target_link_libraries(
     encryptiontestcli
     librocketchatrestapi-qt
     libruqolawidgets
-    KF6::Crash
     Qt::Network
     OpenSSL::Crypto
 )
