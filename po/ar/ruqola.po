@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:06+0000\n"
+"POT-Creation-Date: 2026-12-10 01:02+0000\n"
 "PO-Revision-Date: 2026-12-04 14:48+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -163,12 +163,12 @@ msgstr "ميزة جديدة"
 msgid "The following accounts are available:"
 msgstr "الحسابات التالية متاحة:"
 
-#: core/accountmanager.cpp:354
+#: core/accountmanager.cpp:361
 #, kde-format
 msgid "Invalid invite token"
 msgstr "رمز الدعوة غير صالح"
 
-#: core/accountmanager.cpp:355
+#: core/accountmanager.cpp:362
 #, kde-format
 msgid "Invite Token is invalid. Creating account canceled."
 msgstr "رمز الدعوة غير صالح. ألغي إنشاء الحساب."
@@ -2474,65 +2474,65 @@ msgstr "رسالة مباشرة"
 msgid "Omnichannel"
 msgstr "متعدد القنوات"
 
-#: core/ruqolacommandlineparser.cpp:63
+#: core/ruqolacommandlineparser.cpp:88
 #, kde-format
 msgctxt "@info:shell"
 msgid "Return lists of accounts"
 msgstr "أرجع قوائم الحسابات"
 
-#: core/ruqolacommandlineparser.cpp:65
+#: core/ruqolacommandlineparser.cpp:90
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start with specific account"
 msgstr "ابدأ بحساب محدد"
 
-#: core/ruqolacommandlineparser.cpp:65
+#: core/ruqolacommandlineparser.cpp:90
 #, kde-format
 msgid "Account Name"
 msgstr "اسم الحساب"
 
-#: core/ruqolacommandlineparser.cpp:66
+#: core/ruqolacommandlineparser.cpp:91
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show Message"
 msgstr "اعرض الرسالة"
 
-#: core/ruqolacommandlineparser.cpp:66
+#: core/ruqolacommandlineparser.cpp:91
 #, kde-format
 msgid "Message Url"
 msgstr "رابط الرّسالة"
 
-#: core/ruqolacommandlineparser.cpp:69
+#: core/ruqolacommandlineparser.cpp:94
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
 msgstr "يسرد الخيارات المتاحة لمشاركة بياناتك"
 
-#: core/ruqolacommandlineparser.cpp:72
+#: core/ruqolacommandlineparser.cpp:97
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start as Offline"
 msgstr "ابدأ غير متّصل"
 
-#: core/ruqolacommandlineparser.cpp:74
+#: core/ruqolacommandlineparser.cpp:99
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
 msgstr "نشّط وضع التنقيح"
 
-#: core/ruqolacommandlineparser.cpp:75
+#: core/ruqolacommandlineparser.cpp:100
 #, kde-format
 msgctxt "@info:shell"
 msgid "Clean Database (Use with caution)"
 msgstr "نظّف قاعدة البيانات (استخدم بحذر)"
 
-#: core/ruqolacommandlineparser.cpp:78
+#: core/ruqolacommandlineparser.cpp:103
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
 msgstr "اسرد أدوات MCP المدعومة ثم اخرج."
 
-#: core/ruqolacommandlineparser.cpp:82
+#: core/ruqolacommandlineparser.cpp:107
 #, fuzzy, kde-format
 #| msgctxt "@info:shell"
 #| msgid "List supported MCP tools and exit."
@@ -2540,13 +2540,25 @@ msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
 msgstr "اسرد أدوات MCP المدعومة ثم اخرج."
 
-#: core/ruqolacommandlineparser.cpp:85
+#: core/ruqolacommandlineparser.cpp:111
+#, kde-format
+msgctxt "@info:shell"
+msgid "Show the description and arguments of the given MCP tool and exit."
+msgstr ""
+
+#: core/ruqolacommandlineparser.cpp:112
+#, fuzzy, kde-format
+#| msgid "File Name:"
+msgid "Tool Name"
+msgstr "اسم الملف:"
+
+#: core/ruqolacommandlineparser.cpp:115
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
 msgstr "استبدل نسخة موجودة."
 
-#: core/ruqolacommandlineparser.cpp:100
+#: core/ruqolacommandlineparser.cpp:130
 #, kde-format
 msgid "List of Tools:"
 msgstr "قائمة الأدوات:"
