@@ -9,6 +9,8 @@
 #include "rocketchataccount.h"
 #include "utils.h"
 #include <KLocalizedString>
+#include <QDateTime>
+#include <QTimeZone>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolTool>
 
@@ -63,6 +65,9 @@ void GetUserStatusTool::doCall(TextAutoGenerateTextMcpProtocolCore::McpProtocolS
         entries.append(u"status: %1"_s.arg(Utils::presenceStatusToString(user.status())));
         if (const QString statusText = user.statusText(); !statusText.isEmpty()) {
             entries.append(u"status text: %1"_s.arg(statusText));
+        }
+        if (const auto expireAt = user.statusExpiresAt(); expireAt > -1) {
+            entries.append(u"expires at: %1"_s.arg(QDateTime::fromMSecsSinceEpoch(expireAt, QTimeZone::utc()).toString(Qt::ISODate)));
         }
     } else {
         entries.append(u"status: %1"_s.arg(Utils::presenceStatusToString(User::PresenceStatus::Offline)));
