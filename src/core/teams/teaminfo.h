@@ -6,6 +6,7 @@
 
 #pragma once
 #include "libruqolacore_export.h"
+#include <QByteArray>
 #include <QMetaType>
 class QDebug;
 class QJsonObject;

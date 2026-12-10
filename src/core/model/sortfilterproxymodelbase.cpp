@@ -6,7 +6,6 @@
 
 #include "sortfilterproxymodelbase.h"
 
-#include "config-ruqola.h"
 #include <TextUtils/ConvertText>
 
 SortFilterProxyModelBase::SortFilterProxyModelBase(QObject *parent)

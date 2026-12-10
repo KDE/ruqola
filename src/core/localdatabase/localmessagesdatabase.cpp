@@ -6,6 +6,7 @@
 
 #include "localmessagesdatabase.h"
 
+#include "abstractlogger.h"
 #include "localdatabaseutils.h"
 #include "messages/message.h"
 #include "rocketchataccount.h"

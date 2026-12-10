@@ -5,9 +5,10 @@
 */
 
 #pragma once
-#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "libruqolawidgets_private_export.h"
+#include <QMap>
 #include <QWidget>
+class DownloadAppsLanguagesInfo;
 class QTreeWidget;
 class KTreeWidgetSearchLine;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExploreAppsTranslationWidget : public QWidget

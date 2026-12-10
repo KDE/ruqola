@@ -14,7 +14,9 @@
 #include "ruqolawidgets_debug.h"
 
 #include <QAbstractItemView>
+#include <QHelpEvent>
 #include <QListView>
+#include <QMouseEvent>
 #include <QPainter>
 #include <QToolTip>
 

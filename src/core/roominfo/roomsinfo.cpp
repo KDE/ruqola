@@ -5,6 +5,7 @@
 */
 
 #include "roomsinfo.h"
+#include <QDebug>
 QT_IMPL_METATYPE_EXTERN_TAGGED(RoomsInfo, Ruqola_RoomsInfo)
 
 using namespace Qt::Literals::StringLiterals;

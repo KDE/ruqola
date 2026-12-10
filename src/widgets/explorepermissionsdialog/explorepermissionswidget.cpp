@@ -8,6 +8,7 @@
 
 #include "explorepermissionswidgetfilterproxymodel.h"
 #include "model/permissionsmodel.h"
+#include "permissions/permission.h"
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
 #include <QHeaderView>

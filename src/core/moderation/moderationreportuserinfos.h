@@ -7,7 +7,6 @@
 #include "libruqolacore_export.h"
 #include "moderationreportuserinfo.h"
 #include "paginatedinfolist.h"
-#include "user.h"
 class QDebug;
 
 class LIBRUQOLACORE_EXPORT ModerationReportUserInfos

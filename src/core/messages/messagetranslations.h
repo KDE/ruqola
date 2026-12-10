@@ -8,6 +8,8 @@
 
 #include "libruqolacore_export.h"
 #include <QMap>
+#include <QSharedData>
+#include <QString>
 #include <memory>
 class QDebug;
 class QJsonArray;

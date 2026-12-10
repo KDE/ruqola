@@ -8,6 +8,7 @@
 
 #include "ruqola_authentication_debug.h"
 #include "ruqola_debug.h"
+#include <QCborValue>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>

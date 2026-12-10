@@ -8,6 +8,7 @@
 
 #include "libruqolacore_export.h"
 #include <QObject>
+class QWidget;
 class RocketChatAccount;
 class PluginAuthenticationConfigureWidget;
 class LIBRUQOLACORE_EXPORT PluginAuthenticationInterface : public QObject

@@ -12,7 +12,6 @@
 #include "ruqolaglobalconfig.h"
 #include "utils.h"
 
-#include "ruqola.h"
 #include <QAbstractItemView>
 #include <QHelpEvent>
 #include <QMouseEvent>

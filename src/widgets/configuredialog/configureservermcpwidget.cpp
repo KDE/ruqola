@@ -6,7 +6,6 @@
 
 #include "configureservermcpwidget.h"
 #include "ruqolaglobalconfig.h"
-#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
 #include <QCheckBox>

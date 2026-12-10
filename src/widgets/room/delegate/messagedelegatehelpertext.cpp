@@ -19,7 +19,6 @@
 
 #include <KStringHandler>
 
-#include <QAbstractItemView>
 #include <QAbstractTextDocumentLayout>
 #include <QDrag>
 #include <QListView>

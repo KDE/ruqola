@@ -5,9 +5,11 @@
 */
 
 #pragma once
-#include "forwardmessage/forwardmessageaddchannelcompletionlineedit.h"
 #include "libruqolawidgets_private_export.h"
+#include "misc/joinedchannelcompletionlineeditbase.h"
+#include <QMap>
 #include <QWidget>
+class ForwardMessageAddChannelCompletionLineEdit;
 class RocketChatAccount;
 namespace TextAddonsWidgets
 {

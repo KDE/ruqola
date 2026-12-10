@@ -9,6 +9,7 @@
 #include <QToolButton>
 class RocketChatAccount;
 class ActionButtonsGenerator;
+class QJsonObject;
 class QMenu;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT MessageLineExtraToolButton : public QToolButton
 {

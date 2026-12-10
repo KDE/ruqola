@@ -6,7 +6,6 @@
 
 #include "emoticons/emojimanager.h"
 
-#include "config-ruqola.h"
 #include "rocketchataccount.h"
 #include "ruqola_debug.h"
 #include <TextEmoticonsCore/UnicodeEmoticonManager>

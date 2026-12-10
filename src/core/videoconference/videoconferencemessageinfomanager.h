@@ -6,6 +6,7 @@
 #pragma once
 #include "libruqolacore_export.h"
 #include <QObject>
+#include <QStringList>
 class RocketChatAccount;
 class QTimer;
 class LIBRUQOLACORE_EXPORT VideoConferenceMessageInfoManager : public QObject

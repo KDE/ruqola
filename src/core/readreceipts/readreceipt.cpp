@@ -5,7 +5,9 @@
 */
 #include "readreceipt.h"
 #include "utils.h"
+#include <QDateTime>
 #include <QJsonObject>
+#include <QLocale>
 QT_IMPL_METATYPE_EXTERN_TAGGED(ReadReceipt, Ruqola_ReadReceipt)
 using namespace Qt::Literals::StringLiterals;
 

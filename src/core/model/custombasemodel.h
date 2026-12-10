@@ -8,6 +8,7 @@
 
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+class QJsonObject;
 class LIBRUQOLACORE_EXPORT CustomBaseModel : public QAbstractListModel
 {
     Q_OBJECT

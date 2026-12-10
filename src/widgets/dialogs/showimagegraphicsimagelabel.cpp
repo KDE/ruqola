@@ -7,9 +7,11 @@
 #include "showimagegraphicsimagelabel.h"
 
 #include <QApplication>
+#include <QDataStream>
 #include <QDrag>
 #include <QMimeData>
 #include <QMouseEvent>
+#include <QUrl>
 
 using namespace Qt::Literals::StringLiterals;
 ShowImageGraphicsImageLabel::ShowImageGraphicsImageLabel(QWidget *parent)

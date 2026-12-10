@@ -12,6 +12,7 @@
 #include <QString>
 #include <QStringList>
 class QDebug;
+class QJsonObject;
 
 class LIBRUQOLACORE_EXPORT User
 {

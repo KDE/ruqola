@@ -7,6 +7,7 @@
 #include "gitlabauthenticationjob.h"
 
 #include "gitlabauthenticationplugin_debug.h"
+#include <QDateTime>
 #include <QDesktopServices>
 #include <QOAuth2AuthorizationCodeFlow>
 #include <QOAuthHttpServerReplyHandler>

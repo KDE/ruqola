@@ -8,7 +8,6 @@
 
 #include "autogenerateinteractionuiviewelement.h"
 #include "libruqolawidgets_private_export.h"
-#include <QMetaType>
 #include <QString>
 class QJsonObject;
 class QDebug;

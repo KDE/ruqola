@@ -6,14 +6,16 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include <QSqlTableModel>
 #include <QWidget>
 #include <memory>
+class QAbstractItemModel;
+class QModelIndex;
 class QTableView;
 class RocketChatAccount;
 class JsonPlainTextEditWidget;
 class QLineEdit;
 class QSortFilterProxyModel;
+class QSqlTableModel;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExploreDatabaseBaseStorageWidget : public QWidget
 {
     Q_OBJECT

@@ -7,8 +7,10 @@
 #pragma once
 
 #include "libruqolacore_export.h"
+#include <QByteArray>
 #include <QList>
 #include <QMetaType>
+#include <QString>
 class QDebug;
 class QJsonObject;
 

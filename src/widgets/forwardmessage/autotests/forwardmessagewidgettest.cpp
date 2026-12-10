@@ -6,6 +6,7 @@
 
 #include "forwardmessagewidgettest.h"
 
+#include "forwardmessage/forwardmessageaddchannelcompletionlineedit.h"
 #include "forwardmessage/forwardmessagewidget.h"
 #include "misc/clickablewidget.h"
 #include <QLabel>

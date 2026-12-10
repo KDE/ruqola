@@ -5,6 +5,7 @@
 */
 
 #include "administratormoderationreportedmessageconsoletreewidget.h"
+#include "administratormoderationrangewidget.h"
 #include "moderationreportedmessageconsoletreewidget.h"
 #include <QVBoxLayout>
 

@@ -7,6 +7,7 @@
 #include "directoryusersmodel.h"
 #include <KLocalizedString>
 #include <QJsonObject>
+#include <QLocale>
 DirectoryUsersModel::DirectoryUsersModel(QObject *parent)
     : CustomBaseModel(parent)
 {

@@ -10,8 +10,10 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "messages/message.h"
 #include <QObject>
+class Message;
+class QJsonArray;
+class QJsonObject;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT RocketChatBackend : public QObject
 {

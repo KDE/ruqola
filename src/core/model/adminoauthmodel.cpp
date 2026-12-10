@@ -6,6 +6,7 @@
 
 #include "adminoauthmodel.h"
 #include <KLocalizedString>
+#include <QLocale>
 
 AdminOauthModel::AdminOauthModel(QObject *parent)
     : QAbstractListModel(parent)

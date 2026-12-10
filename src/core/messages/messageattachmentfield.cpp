@@ -6,6 +6,7 @@
 
 #include "messageattachmentfield.h"
 
+#include <QDebug>
 #include <QJsonObject>
 
 using namespace Qt::Literals::StringLiterals;

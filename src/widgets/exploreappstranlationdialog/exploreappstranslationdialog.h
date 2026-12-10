@@ -4,9 +4,10 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #pragma once
-#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "libruqolawidgets_private_export.h"
 #include <QDialog>
+#include <QMap>
+class DownloadAppsLanguagesInfo;
 class ExploreAppsTranslationWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExploreAppsTranslationDialog : public QDialog
 {

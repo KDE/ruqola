@@ -5,8 +5,9 @@
 */
 #pragma once
 #include "libruqolawidgets_private_export.h"
-#include "permissions/permission.h"
 #include <QDialog>
+#include <QStringList>
+class Permission;
 class ExplorePermissionsWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExplorePermissionsDialog : public QDialog
 {

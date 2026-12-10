@@ -8,6 +8,7 @@
 
 #include "libruqolawidgets_private_export.h"
 #include "messagedelegatehelperbase.h"
+class Block;
 class QStyleOptionViewItem;
 class QMouseEvent;
 class QHelpEvent;

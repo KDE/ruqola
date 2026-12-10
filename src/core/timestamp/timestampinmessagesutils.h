@@ -9,6 +9,7 @@
 #include <QMetaType>
 #include <QObject>
 #include <QTime>
+#include <cstdint>
 class QDebug;
 class LIBRUQOLACORE_EXPORT TimeStampInMessagesUtils
 {

@@ -6,6 +6,7 @@
 
 #pragma once
 #include <QFont>
+#include <QHash>
 #include <QList>
 #include <QPixmap>
 #include <QPoint>

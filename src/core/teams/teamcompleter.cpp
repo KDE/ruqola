@@ -5,6 +5,7 @@
 */
 
 #include "teamcompleter.h"
+#include <QDebug>
 #include <QJsonObject>
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(TeamCompleter, Ruqola_TeamCompleter)

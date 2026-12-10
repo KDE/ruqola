@@ -7,7 +7,6 @@
 #include "showthreadsdialog.h"
 
 #include "model/listmessagesfilterproxymodel.h"
-#include "rocketchataccount.h"
 #include "showtheadscombobox.h"
 
 #include <KLocalizedString>

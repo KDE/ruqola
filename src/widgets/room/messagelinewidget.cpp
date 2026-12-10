@@ -33,6 +33,7 @@
 #include <KIO/Global>
 #include <QClipboard>
 #include <QDir>
+#include <QFileInfo>
 #include <QGuiApplication>
 #include <QHBoxLayout>
 #include <QImageWriter>
@@ -40,6 +41,7 @@
 #include <QMimeData>
 #include <QMimeType>
 #include <QTemporaryFile>
+#include <QTextStream>
 #include <QToolButton>
 #include <QWidgetAction>
 using namespace Qt::Literals::StringLiterals;

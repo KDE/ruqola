@@ -7,7 +7,9 @@
 #include "accountroomsettings.h"
 #include "localdatabase/localdatabasemanager.h"
 #include "rocketchataccount.h"
+#include <QDebug>
 #include <QJsonArray>
+#include <QJsonObject>
 
 using namespace Qt::Literals::StringLiterals;
 AccountRoomSettings::AccountRoomSettings(RocketChatAccount *account)

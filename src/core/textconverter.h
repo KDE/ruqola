@@ -12,8 +12,6 @@
 #include <QMap>
 #include <QRegularExpression>
 
-#include <QStringList>
-
 class EmojiManager;
 class MessageCache;
 namespace TextConverter

@@ -7,7 +7,6 @@
 #include <QDebug>
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(Category, Ruqola_Category)
-using namespace Qt::Literals::StringLiterals;
 
 Category::Category() = default;
 

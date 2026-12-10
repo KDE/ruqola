@@ -21,7 +21,7 @@
 
 #include <QJsonObject>
 #include <QLabel>
-#include <QLayout>
+#include <QVBoxLayout>
 #include <QWidget>
 using namespace Qt::Literals::StringLiterals;
 AutoGenerateInteractionUiViewInputBlock::AutoGenerateInteractionUiViewInputBlock(QObject *parent)

@@ -15,6 +15,7 @@
 #include "authenticationmanager/ddpauthenticationmanager.h"
 #include "connection.h"
 #include "ddpapi/ddpclient.h"
+#include "messages/message.h"
 #include "model/messagesmodel.h"
 #include "model/roommodel.h"
 #include "model/usersmodel.h"

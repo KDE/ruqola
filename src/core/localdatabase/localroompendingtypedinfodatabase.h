@@ -9,6 +9,7 @@
 #include "libruqolacore_export.h"
 #include "localdatabasebase.h"
 #include <QMap>
+#include <memory>
 class QSqlTableModel;
 class LIBRUQOLACORE_EXPORT LocalRoomPendingTypedInfoDatabase : public LocalDatabaseBase
 {

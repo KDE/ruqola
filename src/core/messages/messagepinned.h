@@ -8,6 +8,7 @@
 
 #include "libruqolacore_export.h"
 #include <QSharedData>
+#include <QString>
 #include <memory>
 class QJsonObject;
 

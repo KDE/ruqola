@@ -10,7 +10,6 @@
 #include "delegateutils/messagedelegateutils.h"
 #include "delegateutils/textselectionimpl.h"
 #include "model/moderationreportinfomodel.h"
-#include "rocketchataccount.h"
 #include <QAbstractItemView>
 #include <QListView>
 #include <QPainter>

@@ -11,6 +11,7 @@
 #include "rocketchataccount.h"
 #include "ruqola_database_widget_debug.h"
 
+#include <QSqlTableModel>
 #include <QTableView>
 
 ExploreDatabaseMessagesStorageWidget::ExploreDatabaseMessagesStorageWidget(RocketChatAccount *account, QWidget *parent)

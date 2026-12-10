@@ -9,6 +9,8 @@
 #include "librocketchatrestapi-qt_export.h"
 #include "restapiabstractjob.h"
 #include <QJsonArray>
+#include <QMap>
+#include <QStringList>
 class QDebug;
 
 namespace RocketChatRestApi

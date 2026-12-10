@@ -6,6 +6,7 @@
 
 #include "exploredatabaseviewmessageswidget.h"
 #include "localdatabase/localdatabasemanager.h"
+#include "localdatabase/localmessagesdatabase.h"
 
 #include "exploredatabaselineedit.h"
 #include "model/messagesmodel.h"

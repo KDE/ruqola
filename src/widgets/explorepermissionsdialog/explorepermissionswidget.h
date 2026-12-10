@@ -5,8 +5,9 @@
 */
 #pragma once
 #include "libruqolawidgets_private_export.h"
-#include "permissions/permission.h"
+#include <QStringList>
 #include <QWidget>
+class Permission;
 class QLineEdit;
 class PermissionsModel;
 class ExplorePermissionsWidgetFilterProxyModel;

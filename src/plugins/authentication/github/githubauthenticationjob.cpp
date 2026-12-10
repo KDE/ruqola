@@ -8,6 +8,7 @@
 
 #include "githubauthenticationplugin_debug.h"
 #include "githubauthenticationsettings.h"
+#include <QDateTime>
 #include <QDesktopServices>
 #include <QOAuth2AuthorizationCodeFlow>
 #include <QOAuthHttpServerReplyHandler>

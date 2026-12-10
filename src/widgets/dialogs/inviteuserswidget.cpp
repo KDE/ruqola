@@ -15,10 +15,10 @@
 
 #include <KCollapsibleGroupBox>
 #include <KLocalizedString>
-#include <QApplication>
 #include <QClipboard>
 #include <QComboBox>
 #include <QFormLayout>
+#include <QGuiApplication>
 #include <QLabel>
 #include <QLineEdit>
 #include <QPushButton>
@@ -101,7 +101,7 @@ void InviteUsersWidget::slotCopyLink()
 {
     const QString link = mInviteUserLineEdit->text();
     if (!link.isEmpty()) {
-        QClipboard *clip = QApplication::clipboard();
+        QClipboard *clip = QGuiApplication::clipboard();
         clip->setText(link, QClipboard::Clipboard);
         clip->setText(link, QClipboard::Selection);
     }

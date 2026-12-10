@@ -11,7 +11,6 @@
 #include "ddpapi/ddpmanager.h"
 #include "libruqolacore_export.h"
 
-class QJsonObject;
 class LIBRUQOLACORE_EXPORT DDPAuthenticationManager : public DDPManager
 {
     Q_OBJECT

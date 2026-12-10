@@ -14,6 +14,8 @@
 #include "ruqolawidgets_debug.h"
 #include <KLocalizedString>
 #include <QHBoxLayout>
+#include <QJsonArray>
+#include <QJsonObject>
 #include <QLabel>
 #include <QPushButton>
 #include <QShowEvent>

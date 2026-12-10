@@ -5,6 +5,7 @@
 */
 
 #include "teaminfo.h"
+#include <QDebug>
 #include <QJsonObject>
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(TeamInfo, Ruqola_TeamInfo)

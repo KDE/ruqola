@@ -22,6 +22,7 @@
 
 #include "rocketchataccount.h"
 #include "ruqolawidgets_debug.h"
+#include "utils.h"
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QLineEdit>

@@ -9,7 +9,6 @@
 #include "restapimethod.h"
 
 #include <QJsonDocument>
-#include <QJsonObject>
 #include <QNetworkRequest>
 
 using namespace Qt::Literals::StringLiterals;

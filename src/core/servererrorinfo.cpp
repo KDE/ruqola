@@ -6,6 +6,7 @@
 
 #include "servererrorinfo.h"
 
+#include <QDebug>
 #include <QLocale>
 
 quint64 ServerErrorInfo::identifierId = 0;

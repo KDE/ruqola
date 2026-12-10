@@ -6,8 +6,6 @@
 
 #include "commonmessagesmodel.h"
 
-#include "rocketchataccount.h"
-
 #include "listmessages.h"
 
 using namespace Qt::Literals::StringLiterals;

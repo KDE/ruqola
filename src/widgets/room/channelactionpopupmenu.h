@@ -15,6 +15,7 @@ class QJsonObject;
 class QAction;
 class Room;
 class ActionButtonsGenerator;
+class RocketChatAccount;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ChannelActionPopupMenu : public QObject
 {
     Q_OBJECT

@@ -7,6 +7,8 @@
 
 #include "moderationmessage.h"
 #include "ruqola_debug.h"
+#include <QJsonArray>
+#include <QJsonObject>
 
 using namespace Qt::Literals::StringLiterals;
 ModerationListMessages::ModerationListMessages() = default;

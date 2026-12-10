@@ -17,6 +17,7 @@
 #include <QJsonObject>
 #include <QPointer>
 #include <QTimer>
+#include <algorithm>
 #include <chrono>
 #include <memory>
 #include <utility>

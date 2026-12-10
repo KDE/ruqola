@@ -6,6 +6,7 @@
 
 #include "localroomsdatabase.h"
 
+#include "abstractlogger.h"
 #include "localdatabaseutils.h"
 #include "room.h"
 #include "ruqola_database_debug.h"

@@ -5,6 +5,7 @@
 */
 
 #include "filesforroommodel.h"
+#include "attachments/fileattachments.h"
 #include "rocketchataccount.h"
 
 FilesForRoomModel::FilesForRoomModel(RocketChatAccount *account, QObject *parent)

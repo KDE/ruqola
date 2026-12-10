@@ -21,7 +21,6 @@
 #include "delegateutils/textselectionimpl.h"
 #include "misc/avatarcachemanager.h"
 #include "model/discussionsmodel.h"
-#include "rocketchataccount.h"
 
 ListDiscussionDelegate::ListDiscussionDelegate(QListView *view, RocketChatAccount *account, QObject *parent)
     : MessageListDelegateBase(view, parent)

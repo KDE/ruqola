@@ -21,6 +21,7 @@
 #include "forwardmessage/forwardmessagedialog.h"
 #include "misc/emoticonmenuwidget.h"
 #include "moderation/moderationdismissreportsjob.h"
+#include "moderation/moderationreportinfos.h"
 
 #include "connection.h"
 #include "delegate/messagelistdelegate.h"

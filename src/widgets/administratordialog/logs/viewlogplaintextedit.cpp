@@ -9,6 +9,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QAction>
+#include <QFile>
 #include <QFileDialog>
 #include <QMenu>
 #include <QPointer>

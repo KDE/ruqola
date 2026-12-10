@@ -6,6 +6,7 @@
 
 #include "servicepassword.h"
 
+#include <QDebug>
 #include <QJsonObject>
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(ServicePassword, Ruqola_ServicePassword)

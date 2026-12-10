@@ -9,7 +9,7 @@
 #include <KActionCollection>
 #include <KLocalizedString>
 #include <KStandardActions>
-#include <QApplication>
+#include <QGuiApplication>
 #include <QMenu>
 
 #include <utility>

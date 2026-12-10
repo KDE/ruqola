@@ -8,9 +8,9 @@
 
 #include "libruqola_private_export.h"
 #include <QAbstractSocket>
-#include <QObject>
 #include <QSslError>
 #include <QWebSocketProtocol>
+class QUrl;
 class LIBRUQOLACORE_TESTS_EXPORT AbstractWebSocket : public QObject
 {
     Q_OBJECT

@@ -6,9 +6,9 @@
 
 #include "rocketchataccountfilterproxymodel.h"
 #include "rocketchataccountmodel.h"
-#include "ruqola_plasma_activities_debug.h"
 #if HAVE_ACTIVITY_SUPPORT
 #include "activities/activitiesmanager.h"
+#include "ruqola_plasma_activities_debug.h"
 #endif
 
 RocketChatAccountFilterProxyModel::RocketChatAccountFilterProxyModel(QObject *parent)

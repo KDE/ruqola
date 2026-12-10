@@ -5,6 +5,7 @@
 */
 
 #include "moderationreportedmessageinfos.h"
+#include <QDebug>
 QT_IMPL_METATYPE_EXTERN_TAGGED(ModerationReportedMessageInfos, Ruqola_ModerationReportedMessageInfos)
 
 using namespace Qt::Literals::StringLiterals;

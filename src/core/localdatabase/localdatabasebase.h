@@ -6,10 +6,13 @@
 
 #pragma once
 
-#include "abstractlogger.h"
 #include "libruqolacore_export.h"
 #include <QString>
 class QSqlDatabase;
+namespace RocketChatRestApi
+{
+class AbstractLogger;
+}
 class LIBRUQOLACORE_EXPORT LocalDatabaseBase
 {
 public:

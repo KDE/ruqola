@@ -6,7 +6,6 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "localdatabase/localmessagesdatabase.h"
 #include <QWidget>
 class RocketChatAccount;
 class MessageListView;
@@ -15,6 +14,8 @@ class MessagesModel;
 class QSpinBox;
 class QDateTimeEdit;
 class QCheckBox;
+class LocalMessagesDatabase;
+class Message;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExploreDatabaseViewMessagesWidget : public QWidget
 {
     Q_OBJECT

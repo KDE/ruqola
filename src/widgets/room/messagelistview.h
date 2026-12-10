@@ -8,13 +8,14 @@
 
 #include "libruqolawidgets_private_export.h"
 #include "misc/messagelistviewbase.h"
-#include "moderation/moderationreportinfos.h"
 #include <QPointer>
 class MessageListDelegate;
 class RocketChatAccount;
 class Room;
 class ActionButtonsGenerator;
 class NewMessageIndicator;
+class ModerationReportInfos;
+class QJsonObject;
 namespace TextTranslator
 {
 class TranslatorMenu;

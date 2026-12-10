@@ -6,8 +6,6 @@
 
 #include "logssettingswidget.h"
 
-#include "rocketchataccount.h"
-
 #include <KLocalizedString>
 #include <QCheckBox>
 #include <QComboBox>

@@ -7,6 +7,7 @@
 #include "admininvitemodel.h"
 #include <KLocalizedString>
 #include <QDateTime>
+#include <QLocale>
 
 AdminInviteModel::AdminInviteModel(QObject *parent)
     : QAbstractListModel(parent)

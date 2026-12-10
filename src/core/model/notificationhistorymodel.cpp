@@ -6,6 +6,7 @@
 
 #include "notificationhistorymodel.h"
 #include <KLocalizedString>
+#include <QLocale>
 
 NotificationHistoryModel::NotificationHistoryModel(QObject *parent)
     : QAbstractListModel{parent}

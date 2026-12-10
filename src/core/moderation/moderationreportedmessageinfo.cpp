@@ -7,8 +7,10 @@
 #include "moderationreportedmessageinfo.h"
 
 #include "utils.h"
+#include <QDateTime>
 #include <QJsonArray>
 #include <QJsonObject>
+#include <QLocale>
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(ModerationReportedMessageInfo, Ruqola_ModerationReportedMessageInfo)
 using namespace Qt::Literals::StringLiterals;

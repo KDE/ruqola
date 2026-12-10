@@ -8,6 +8,7 @@
 #include "localdatabase/localroomsubscriptionsdatabase.h"
 #include "rocketchataccount.h"
 #include "ruqola_database_widget_debug.h"
+#include <QSqlTableModel>
 
 ExploreDatabaseRoomSubscriptionsWidget::ExploreDatabaseRoomSubscriptionsWidget(RocketChatAccount *account, QWidget *parent)
     : ExploreDatabaseBaseStorageWidget{account, parent}

@@ -5,6 +5,7 @@
 */
 
 #include "localroompendingtypedinfodatabase.h"
+#include "abstractlogger.h"
 #include "localdatabaseutils.h"
 #include "ruqola_database_debug.h"
 #include <QFileInfo>

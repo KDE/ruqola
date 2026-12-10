@@ -8,6 +8,7 @@
 
 #include "utils.h"
 
+#include <QDateTime>
 #include <QLocale>
 
 #include <QJsonObject>
