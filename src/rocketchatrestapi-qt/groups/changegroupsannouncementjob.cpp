@@ -72,9 +72,9 @@ QString ChangeGroupsAnnouncementJob::announcement() const
     return mAnnouncement;
 }
 
-void ChangeGroupsAnnouncementJob::setAnnouncement(const QString &t)
+void ChangeGroupsAnnouncementJob::setAnnouncement(const QString &announcement)
 {
-    mAnnouncement = t;
+    mAnnouncement = announcement;
 }
 
 QNetworkRequest ChangeGroupsAnnouncementJob::request() const

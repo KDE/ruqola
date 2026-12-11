@@ -76,9 +76,9 @@ QString ChangeGroupsNameJob::name() const
     return mName;
 }
 
-void ChangeGroupsNameJob::setName(const QString &t)
+void ChangeGroupsNameJob::setName(const QString &name)
 {
-    mName = t;
+    mName = name;
 }
 
 QNetworkRequest ChangeGroupsNameJob::request() const

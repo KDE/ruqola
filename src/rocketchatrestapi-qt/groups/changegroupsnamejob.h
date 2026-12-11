@@ -22,7 +22,7 @@ public:
     [[nodiscard]] bool canStart() const override;
 
     [[nodiscard]] QString name() const;
-    void setName(const QString &topic);
+    void setName(const QString &name);
     [[nodiscard]] QNetworkRequest request() const override;
 
     [[nodiscard]] QJsonDocument json() const;
