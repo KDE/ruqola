@@ -41,7 +41,7 @@ IrcFederationWidget::IrcFederationWidget(RocketChatAccount *account, QWidget *pa
 
     mPort->setObjectName(u"mPort"_s);
     mPort->setToolTip(i18nc("@info:tooltip", "The port to bind to on the IRC host server."));
-    mPort->setMaximum(99999);
+    mPort->setRange(1, 65535);
     addSpinbox(i18n("Port"), mPort, u"IRC_Port"_s);
 
     mName->setObjectName(u"mName"_s);
