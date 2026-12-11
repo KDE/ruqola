@@ -28,11 +28,6 @@ void DelegatePaintUtil::drawLighterText(QPainter *painter, const QString &text, 
     painter->setPen(oldPen);
 }
 
-int DelegatePaintUtil::margin()
-{
-    return 8;
-}
-
 void DelegatePaintUtil::createClipRoundedRectangle(QPainter *painter, const QRectF &rect, const QPixmap &pix, qreal radius)
 {
     QPainterPath path;

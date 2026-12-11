@@ -24,7 +24,10 @@ namespace DelegatePaintUtil
  */
 void setTextPen(QPainter *painter, const QStyleOptionViewItem &option);
 void drawLighterText(QPainter *painter, const QString &text, QPoint pos);
-[[nodiscard]] int margin();
+[[nodiscard]] constexpr int margin()
+{
+    return 8;
+};
 /**
  * Draws @p pix inside @p rect, clipped to a rounded rectangle.
  * @p rect is in logical (device independent) coordinates: use
