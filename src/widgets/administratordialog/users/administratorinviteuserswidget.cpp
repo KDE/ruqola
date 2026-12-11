@@ -29,7 +29,7 @@ AdministratorInviteUsersWidget::AdministratorInviteUsersWidget(QWidget *parent)
 
     mainLayout->addWidget(label);
     mainLayout->addWidget(mListEmails);
-    connect(mListEmails, &QLineEdit::textChanged, this, [this](const QString &text) {
+    connect(mListEmails, &QLineEdit::textChanged, this, [this]() {
         Q_EMIT updateButtonOk(!emails().isEmpty());
     });
 }
