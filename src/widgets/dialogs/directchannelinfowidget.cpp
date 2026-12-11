@@ -129,8 +129,8 @@ void DirectChannelInfoWidget::setUser(const User &user)
         mFormLayout->addRow(customStatuslabel, customStatusLabel);
     }
 
-    if (!user.bio().isEmpty()) {
-        auto bioUserLabel = new QLabel(user.bio(), this);
+    if (const QString bio = user.bio(); !bio.isEmpty()) {
+        auto bioUserLabel = new QLabel(bio, this);
         bioUserLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
         auto bioLabel = new QLabel(i18n("Bio:"), this);
         bioLabel->setFont(f);
