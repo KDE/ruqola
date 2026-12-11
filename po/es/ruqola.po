@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:02+0000\n"
+"POT-Creation-Date: 2026-12-11 01:05+0000\n"
 "PO-Revision-Date: 2026-12-06 09:57+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -20,147 +20,147 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: apps/main.cpp:63
+#: apps/main.cpp:64
 #, kde-format
 msgid "Copyright © 2020-2026 Ruqola authors"
 msgstr "Copyright © 2020-2026 los autores de Ruqola"
 
-#: apps/main.cpp:67
+#: apps/main.cpp:68
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: apps/main.cpp:67
+#: apps/main.cpp:68
 #, kde-format
 msgid "Maintainer"
 msgstr "Encargado"
 
-#: apps/main.cpp:68
+#: apps/main.cpp:69
 #, kde-format
 msgctxt "@info:credit"
 msgid "Riccardo Iaconelli"
 msgstr "Riccardo Iaconelli"
 
-#: apps/main.cpp:68
+#: apps/main.cpp:69
 #, kde-format
 msgid "Original Author"
 msgstr "Autor original"
 
-#: apps/main.cpp:72
+#: apps/main.cpp:73
 #, kde-format
 msgctxt "@info:credit"
 msgid "David Faure"
 msgstr "David Faure"
 
-#: apps/main.cpp:72
+#: apps/main.cpp:73
 #, kde-format
 msgid "Bug fixing, delegates etc."
 msgstr "Solución de errores, etc."
 
-#: apps/main.cpp:73
+#: apps/main.cpp:74
 #, kde-format
 msgctxt "@info:credit"
 msgid "Kevin Funk"
 msgstr "Kevin Funk"
 
-#: apps/main.cpp:73 apps/main.cpp:74 apps/main.cpp:75 apps/main.cpp:77
-#: apps/main.cpp:78
+#: apps/main.cpp:74 apps/main.cpp:75 apps/main.cpp:76 apps/main.cpp:78
+#: apps/main.cpp:79
 #, kde-format
 msgid "Bug fixing"
 msgstr "Corrección de errores"
 
-#: apps/main.cpp:74
+#: apps/main.cpp:75
 #, kde-format
 msgctxt "@info:credit"
 msgid "Olivier JG"
 msgstr "Olivier JG"
 
-#: apps/main.cpp:75
+#: apps/main.cpp:76
 #, kde-format
 msgctxt "@info:credit"
 msgid "Milian Wolff"
 msgstr "Milian Wolff"
 
-#: apps/main.cpp:76
+#: apps/main.cpp:77
 #, kde-format
 msgctxt "@info:credit"
 msgid "Till Adam"
 msgstr "Till Adam"
 
-#: apps/main.cpp:76
+#: apps/main.cpp:77
 #, kde-format
 msgid "Windows compile bug fixing"
 msgstr "Corrección de errores en la compilación de Windows"
 
-#: apps/main.cpp:77
+#: apps/main.cpp:78
 #, kde-format
 msgctxt "@info:credit"
 msgid "Shantanu Tushar"
 msgstr "Shantanu Tushar"
 
-#: apps/main.cpp:78
+#: apps/main.cpp:79
 #, kde-format
 msgctxt "@info:credit"
 msgid "Alessandro Ambrosano"
 msgstr "Alessandro Ambrosano"
 
-#: apps/main.cpp:79
+#: apps/main.cpp:80
 #, kde-format
 msgctxt "@info:credit"
 msgid "Hannah von Reth"
 msgstr "Hannah von Reth"
 
-#: apps/main.cpp:79
+#: apps/main.cpp:80
 #, kde-format
 msgid "Bug fixing for Windows/Mac"
 msgstr "Corrección de errores para Windows/Mac"
 
-#: apps/main.cpp:80
+#: apps/main.cpp:81
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
 msgstr "Allen Winter"
 
-#: apps/main.cpp:80
+#: apps/main.cpp:81
 #, kde-format
 msgid "Packaging"
 msgstr "Empaquetando"
 
-#: apps/main.cpp:81
+#: apps/main.cpp:82
 #, kde-format
 msgctxt "@info:credit"
 msgid "Waqar Ahmed"
 msgstr "Waqar Ahmed"
 
-#: apps/main.cpp:81
+#: apps/main.cpp:82
 #, kde-format
 msgid "Bug fixing (compile, network crash...)"
 msgstr "Corrección de errores (compilación, errores de red, …)"
 
-#: apps/main.cpp:82
+#: apps/main.cpp:83
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nicolas Fella"
 msgstr "Nicolas Fella"
 
-#: apps/main.cpp:82
+#: apps/main.cpp:83
 #, kde-format
 msgid "Optimization, fix windows/mac support"
 msgstr "Optimización, arreglos en windows/mac"
 
-#: apps/main.cpp:83
+#: apps/main.cpp:84
 #, kde-format
 msgctxt "@info:credit"
 msgid "Daniele E. Domenichelli"
 msgstr "Daniele E. Domenichelli"
 
-#: apps/main.cpp:83
+#: apps/main.cpp:84
 #, kde-format
 msgid "New feature"
 msgstr "Nueva funcionalidad"
 
-#: apps/main.cpp:107
+#: apps/main.cpp:108
 #, kde-format
 msgid "The following accounts are available:"
 msgstr "Las siguientes cuentas están disponibles:"
@@ -802,17 +802,17 @@ msgstr "URL del servidor no encontrada."
 msgid "Socket was unexpectedly closed."
 msgstr "Se cerró un socket inesperadamente"
 
-#: core/mcpserver/common/toolbase.cpp:96
+#: core/mcpserver/common/toolbase.cpp:97
 #, kde-format
 msgid "Another confirmation is pending"
 msgstr "Otra confirmación está pendiente"
 
-#: core/mcpserver/common/toolbase.cpp:102
+#: core/mcpserver/common/toolbase.cpp:103
 #, kde-format
 msgid "MCP tool asks confirmation"
 msgstr "Herramienta MCP pide confirmación"
 
-#: core/mcpserver/common/toolbase.cpp:103
+#: core/mcpserver/common/toolbase.cpp:104
 #, kde-format
 msgid ""
 "Run \"%1\"?\n"
@@ -821,35 +821,35 @@ msgstr ""
 "¿Ejecutar \"%1\"?\n"
 "%2"
 
-#: core/mcpserver/common/toolbase.cpp:117
+#: core/mcpserver/common/toolbase.cpp:118
 #, kde-format
 msgid "Action refused by user"
 msgstr "Acción rechazada por el usuario"
 
-#: core/mcpserver/common/toolbase.cpp:120
+#: core/mcpserver/common/toolbase.cpp:121
 #: core/videoconference/videoconferencenotificationjob.cpp:61
 #, kde-format
 msgid "Accept"
 msgstr "Aceptar"
 
-#: core/mcpserver/common/toolbase.cpp:128
+#: core/mcpserver/common/toolbase.cpp:129
 #: core/videoconference/videoconferencenotificationjob.cpp:67
 #, kde-format
 msgid "Reject"
 msgstr "Rechazar"
 
-#: core/mcpserver/common/toolbase.cpp:159
+#: core/mcpserver/common/toolbase.cpp:160
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:50
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:58
 #: core/mcpserver/createroom/createroomtool.cpp:55
 #: core/mcpserver/createteam/createteamtool.cpp:54
 #: core/mcpserver/getmessage/getmessagetool.cpp:49
 #: core/mcpserver/getroomroles/getroomrolestool.cpp:92
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:76
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:77
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:49
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:48
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:49
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:60
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:61
 #: core/mcpserver/setmystatus/setmystatustool.cpp:51
 #: core/mcpserver/starmessage/starmessagetool.cpp:48
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:54
@@ -857,20 +857,20 @@ msgstr "Rechazar"
 msgid "Account is not logged in"
 msgstr "La cuenta no está conectada"
 
-#: core/mcpserver/common/toolbase.cpp:167
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:71
+#: core/mcpserver/common/toolbase.cpp:168
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:72
 #, kde-format
 msgid "Missing search pattern"
 msgstr "Patrón de búsqueda no encontrado"
 
-#: core/mcpserver/common/toolbase.cpp:182
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:101
+#: core/mcpserver/common/toolbase.cpp:183
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:102
 #, kde-format
 msgid "Search failed: %1"
 msgstr "Búsqueda fallida: %1"
 
-#: core/mcpserver/common/toolbase.cpp:185
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:104
+#: core/mcpserver/common/toolbase.cpp:186
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:105
 #, kde-format
 msgid "Impossible to start search"
 msgstr "No se pudo iniciar una búsqueda."
@@ -920,15 +920,15 @@ msgstr "Crear mensaje directo"
 #: core/mcpserver/getroominfo/getroominfotool.cpp:44
 #: core/mcpserver/getroomroles/getroomrolestool.cpp:88
 #: core/mcpserver/getserverinfo/getserverinfotool.cpp:41
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:42
-#: core/mcpserver/getuserstatus/getuserstatustool.cpp:45
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:41
+#: core/mcpserver/getuserstatus/getuserstatustool.cpp:46
 #: core/mcpserver/listaccounts/listaccountstool.cpp:59
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:72
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:73
 #: core/mcpserver/listrooms/listroomstool.cpp:41
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:45
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:44
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:45
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:56
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:57
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
 #: core/mcpserver/searchusers/searchuserstool.cpp:42
 #: core/mcpserver/setmystatus/setmystatustool.cpp:47
@@ -972,7 +972,7 @@ msgstr "Identificador de sala no encontrado."
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
 #: core/mcpserver/getroomroles/getroomrolestool.cpp:102
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:87
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:88
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:59
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:65
 #, kde-format
@@ -1094,9 +1094,9 @@ msgstr "Recuperar información de sala"
 
 #: core/mcpserver/getroominfo/getroominfotool.cpp:49
 #: core/mcpserver/getroomroles/getroomrolestool.cpp:97
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:82
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:83
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:54
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:66
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:67
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:60
 #, kde-format
 msgid "Missing room identifier"
@@ -1118,7 +1118,7 @@ msgid "Direct conversations have no room roles"
 msgstr "Las conversaciones directas no tienen roles de sala"
 
 #: core/mcpserver/getroomroles/getroomrolestool.cpp:134
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:102
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:103
 #, kde-format
 msgid "Unknown room type"
 msgstr "Tipo de sala desconocido"
@@ -1138,22 +1138,22 @@ msgstr "No se pudieron recuperar los roles de la sala."
 msgid "Get Server Info"
 msgstr "Recuperar información del servidor"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:28
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:27
 #, kde-format
 msgid "Get Unread Summary"
 msgstr "Recuperar resumen de no leídos"
 
-#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:81
+#: core/mcpserver/getunreadsummary/getunreadsummarytool.cpp:80
 #, kde-format
 msgid "No unread messages"
 msgstr "No hay mensajes sin leer"
 
-#: core/mcpserver/getuserstatus/getuserstatustool.cpp:28
+#: core/mcpserver/getuserstatus/getuserstatustool.cpp:29
 #, kde-format
 msgid "Get User Status"
 msgstr "Recuperar estado de usuario"
 
-#: core/mcpserver/getuserstatus/getuserstatustool.cpp:53
+#: core/mcpserver/getuserstatus/getuserstatustool.cpp:54
 #, kde-format
 msgid "Missing user name"
 msgstr "Nombre de usuario no encontrada."
@@ -1163,22 +1163,22 @@ msgstr "Nombre de usuario no encontrada."
 msgid "List Accounts"
 msgstr "Listar cuentas"
 
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:53
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:54
 #, kde-format
 msgid "List Room Members"
 msgstr "Listar miembros de la sala"
 
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:126
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:127
 #, kde-format
 msgid "No members found"
 msgstr "No se encontró ningún miembro"
 
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:138
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:139
 #, kde-format
 msgid "Listing members failed: %1"
 msgstr "Listado de miembros fallido: %1"
 
-#: core/mcpserver/listroommembers/listroommemberstool.cpp:141
+#: core/mcpserver/listroommembers/listroommemberstool.cpp:142
 #, kde-format
 msgid "Impossible to start listing members"
 msgstr "No se pudo listar los miembros"
@@ -1254,12 +1254,12 @@ msgstr "Fallo al añadir estrella a mensaje: %1"
 msgid "Impossible to start react on message job"
 msgstr "No se pudo fijar el mensaje"
 
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:35
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:36
 #, kde-format
 msgid "Search Messages"
 msgstr "Buscar mensajes"
 
-#: core/mcpserver/searchmessages/searchmessagestool.cpp:89
+#: core/mcpserver/searchmessages/searchmessagestool.cpp:90
 #, kde-format
 msgid "No messages found"
 msgstr "No se encontró ningún mensaje"
@@ -1343,7 +1343,7 @@ msgid "Impossible to start update room settings job"
 msgstr "No se pudo actualizar las preferencias de la sala"
 
 #: core/messages/block/block.cpp:160 core/messages/message.cpp:900
-#: core/model/notificationhistorymodel.cpp:69
+#: core/model/notificationhistorymodel.cpp:70
 #: widgets/administratorsettingsdialog/administratorsettingswidget.cpp:132
 #, kde-format
 msgid "Conference Call"
@@ -1600,13 +1600,13 @@ msgid "%1 and %2"
 msgstr "%1 y %2"
 
 #: core/model/admincustomemojimodel.cpp:35
-#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:32
+#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:33
 #: core/model/adminrolesmodel.cpp:32 core/model/adminroomsmodel.cpp:32
 #: core/model/adminusersallmodel.cpp:71
 #: core/model/adminuserspendingmodel.cpp:66
 #: core/model/adminusersstatusmodel.cpp:24
 #: core/model/directoryroomsmodel.cpp:119 core/model/directoryteamsmodel.cpp:93
-#: core/model/directoryusersmodel.cpp:103
+#: core/model/directoryusersmodel.cpp:104
 #: core/model/moderationreportedmessagemodel.cpp:31
 #: core/model/moderationreportedusermodel.cpp:39
 #: core/model/permissionsmodel.cpp:31
@@ -1619,10 +1619,10 @@ msgid "Name"
 msgstr "Nombre"
 
 #: core/model/admincustomemojimodel.cpp:37
-#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:30
+#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:31
 #: core/model/adminrolesmodel.cpp:30 core/model/adminroomsmodel.cpp:40
 #: core/model/directoryroomsmodel.cpp:125 core/model/directoryteamsmodel.cpp:97
-#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:40
+#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:41
 #, kde-format
 msgid "Identifier"
 msgstr "Identificador"
@@ -1632,87 +1632,87 @@ msgstr "Identificador"
 msgid "Aliases"
 msgstr "Alias"
 
-#: core/model/admininvitemodel.cpp:35
+#: core/model/admininvitemodel.cpp:36
 #, kde-format
 msgid "Token"
 msgstr "Símbolo"
 
-#: core/model/admininvitemodel.cpp:37
+#: core/model/admininvitemodel.cpp:38
 #, kde-format
 msgid "Created at"
 msgstr "Creado el"
 
-#: core/model/admininvitemodel.cpp:39
+#: core/model/admininvitemodel.cpp:40
 #, kde-format
 msgid "Uses"
 msgstr "Usuarios"
 
-#: core/model/admininvitemodel.cpp:41
+#: core/model/admininvitemodel.cpp:42
 #, kde-format
 msgid "Max uses"
 msgstr "Máximos usos"
 
-#: core/model/admininvitemodel.cpp:43
+#: core/model/admininvitemodel.cpp:44
 #, kde-format
 msgid "Expiration"
 msgstr "Expiración"
 
-#: core/model/admininvitemodel.cpp:104
+#: core/model/admininvitemodel.cpp:105
 #, kde-format
 msgid "Unlimited"
 msgstr "Ilimitado"
 
-#: core/model/admininvitemodel.cpp:113
+#: core/model/admininvitemodel.cpp:114
 #: widgets/dialogs/inviteuserswidget.cpp:152
 #, kde-format
 msgid "Never"
 msgstr "Nunca"
 
-#: core/model/admininvitemodel.cpp:119
+#: core/model/admininvitemodel.cpp:120
 #, kde-format
 msgid "Expires today"
 msgstr "Expira hoy"
 
-#: core/model/admininvitemodel.cpp:121
+#: core/model/admininvitemodel.cpp:122
 #, kde-format
 msgid "Expires in 1 day"
 msgid_plural "Expires in %1 days"
 msgstr[0] "Expira en %1 día"
 msgstr[1] "Expira en %1 días"
 
-#: core/model/admininvitemodel.cpp:123
+#: core/model/admininvitemodel.cpp:124
 #, kde-format
 msgid "Expired"
 msgstr "Expirado"
 
-#: core/model/adminoauthmodel.cpp:34
+#: core/model/adminoauthmodel.cpp:35
 #, kde-format
 msgid "Client Id"
 msgstr "Identificador de cliente"
 
-#: core/model/adminoauthmodel.cpp:36
+#: core/model/adminoauthmodel.cpp:37
 #, kde-format
 msgid "Client Secret"
 msgstr "Secreto del cliente"
 
-#: core/model/adminoauthmodel.cpp:38
+#: core/model/adminoauthmodel.cpp:39
 #, kde-format
 msgid "Redirect Url"
 msgstr "Redirigir URL"
 
-#: core/model/adminoauthmodel.cpp:40 core/model/adminusersallmodel.cpp:59
+#: core/model/adminoauthmodel.cpp:41 core/model/adminusersallmodel.cpp:59
 #: core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:130
 #, kde-format
 msgid "Active"
 msgstr "Activo"
 
-#: core/model/adminoauthmodel.cpp:43
+#: core/model/adminoauthmodel.cpp:44
 #, kde-format
 msgid "Created At"
 msgstr "Creado el"
 
-#: core/model/adminoauthmodel.cpp:45
+#: core/model/adminoauthmodel.cpp:46
 #, kde-format
 msgid "Created By"
 msgstr "Creado por"
@@ -1907,12 +1907,12 @@ msgstr "Tipo de canal"
 msgid "Belongs To"
 msgstr "Pertenece a"
 
-#: core/model/directoryusersmodel.cpp:105 core/model/usersinrolemodel.cpp:91
+#: core/model/directoryusersmodel.cpp:106 core/model/usersinrolemodel.cpp:91
 #, kde-format
 msgid "Emails"
 msgstr "Correos electrónicos"
 
-#: core/model/directoryusersmodel.cpp:107
+#: core/model/directoryusersmodel.cpp:108
 #, kde-format
 msgid "Join At"
 msgstr "Unirse a"
@@ -1988,7 +1988,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 segundo"
 msgstr[1] "%1 segundos"
 
-#: core/model/notificationhistorymodel.cpp:71
+#: core/model/notificationhistorymodel.cpp:72
 #, kde-format
 msgid "Room \"%1\" was added"
 msgstr "Se añadió la sala «%1»"
@@ -2449,38 +2449,38 @@ msgstr "Ha bloqueado este canal."
 msgid "Channel was blocked."
 msgstr "El canal fue bloqueado."
 
-#: core/roominfo/roominfo.cpp:128
+#: core/roominfo/roominfo.cpp:129
 #, kde-format
 msgid "Discussion"
 msgstr "Discusión"
 
-#: core/roominfo/roominfo.cpp:132
+#: core/roominfo/roominfo.cpp:133
 #, kde-format
 msgid "Private Team"
 msgstr "Equipo privado"
 
-#: core/roominfo/roominfo.cpp:134
+#: core/roominfo/roominfo.cpp:135
 #, kde-format
 msgid "Group"
 msgstr "Grupo"
 
-#: core/roominfo/roominfo.cpp:138
+#: core/roominfo/roominfo.cpp:139
 #, kde-format
 msgid "Public Team"
 msgstr "Equipo público"
 
 #. i18n: ectx: Menu (channel)
-#: core/roominfo/roominfo.cpp:140 widgets/ruqolaui.rc:27
+#: core/roominfo/roominfo.cpp:141 widgets/ruqolaui.rc:27
 #, kde-format
 msgid "Channel"
 msgstr "Canal"
 
-#: core/roominfo/roominfo.cpp:143
+#: core/roominfo/roominfo.cpp:144
 #, kde-format
 msgid "Direct message"
 msgstr "Mensaje directo"
 
-#: core/roominfo/roominfo.cpp:145
+#: core/roominfo/roominfo.cpp:146
 #: widgets/administratordialog/serverinfo/administratorserverinfowidget.cpp:113
 #, kde-format
 msgid "Omnichannel"
@@ -2868,13 +2868,13 @@ msgid "User is not an owner."
 msgstr "El usuario no es propietario."
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:56
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:394
 #, kde-format
 msgid "A channel with name '%1' exists"
 msgstr "Ya existe un canal con nombre «%1»"
 
 #: rocketchatrestapi-qt/channels/createchanneljob.cpp:58
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:397
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:399
 #: rocketchatrestapi-qt/rooms/saveroomsettingsjob.cpp:60
 #, kde-format
 msgid "'%1' is not a valid room name"
@@ -2959,7 +2959,7 @@ msgid "The custom emoji or one of its aliases is already in use."
 msgstr "El emoji personalizado o uno de sus alias ya está en uso."
 
 #: rocketchatrestapi-qt/groups/groupremoveownerjob.cpp:48
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
 #, kde-format
 msgid ""
 "This is the last owner. Please set a new owner before removing this one."
@@ -2972,110 +2972,110 @@ msgstr ""
 msgid "Generate link is not authorized in this channel."
 msgstr "No se permite generar enlaces en este canal."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:266
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:268
 #, kde-format
 msgid "%1:%2"
 msgstr "%1:%2"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:275
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
 msgid "Application not found"
 msgstr "Aplicación no encontrada"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:276
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
 msgid "Can't invite user to direct rooms"
 msgstr "No se puede invitar al usuario a habitaciones directas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:277
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
 msgid "The channel default setting is the same as what it would be changed to."
 msgstr ""
 "La preferencia por omisión del canal es la misma a la que se quiere cambiar."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:278
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
 msgid "The bodyParam 'default' is required"
 msgstr "Se necesita el parámetro «default»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:279
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
 msgid "Could not change email"
 msgstr "No se pudo cambiar el email"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:280
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
 msgid "Could not change name"
 msgstr "No se pudo cambiar el nombre"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:281
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
 msgid "Could not change username"
 msgstr "No se pudo cambiar el usuario"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:282
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
 msgid "Cannot delete a protected role"
 msgstr "No se puede borrar un rol protegido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:283
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
 msgid "Department not found"
 msgstr "No se encontró el departamento"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:284
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
 msgid "File sharing not allowed in direct messages"
 msgstr "No se permite compartir archivos en mensajes directos"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:285
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
 msgid "Editing permissions is not allowed"
 msgstr "No se permite editar permisos"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:286
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
 msgid "The email domain is blacklisted"
 msgstr "El dominio del correo electrónico está en la lista negra"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:287
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
 msgid "File is too large"
 msgstr "El archivo es demasiado grande"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:288
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
 msgid "The importer was not defined correctly, it is missing the Import class."
 msgstr ""
 "El importador no está definido correctamente, le falta la clase Import."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:289
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
 msgid "Failed to extract import file."
 msgstr "Fallo al extraer el archivo para importar."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:290
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
 msgid "Imported file seems to be empty."
 msgstr "El archivo importado parece estar vacío."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:291
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
 msgid "The file to be imported was not found on the specified path."
 msgstr "El archivo a importar no se encontró en la ruta especificada"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:292
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
 msgid "Invalid action link"
 msgstr "Enlace de acción inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:293
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
 msgid "Invalid Account"
 msgstr "Cuenta no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:294
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
 msgid "Invalid arguments"
 msgstr "Argumentos no válidos"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:295
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
 msgid "Invalid asset"
 msgstr "Recurso inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:296
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
 msgid "Invalid channel."
 msgstr "Canal no válido."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:297
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
 msgid "Invalid channel. Start with @ or #"
 msgstr "Canal no válido. Comienza con @ o #"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:298
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
 msgid "Invalid custom field"
 msgstr "Campo personalizado inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:299
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
 msgid ""
 "Invalid custom field name. Use only letters, numbers, hyphens and "
 "underscores."
@@ -3083,142 +3083,142 @@ msgstr ""
 "Nombre de campo personalizado inválido. Use solo letras, números, guiones y "
 "guiones bajos."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:300
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
 msgid "Invalid date provided."
 msgstr "Fecha proporcionada no válida."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:301
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
 msgid "Invalid description"
 msgstr "Descripción no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:302
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
 msgid "Invalid domain"
 msgstr "Dominio no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:303
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
 msgid "Invalid email address"
 msgstr "Dirección de correo electrónico no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:304
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
 msgid "Invalid file height"
 msgstr "Altura del archivo no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:305
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
 msgid "Invalid file type"
 msgstr "Tipo de archivo no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:306
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
 msgid "Invalid file width"
 msgstr "Anchura del archivo no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:307
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
 msgid "You informed an invalid FROM address."
 msgstr "Introdujo una dirección de remitente inválida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:308
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
 msgid "Invalid integration"
 msgstr "Integración inválida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:309
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
 msgid "Invalid message"
 msgstr "Mensaje no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:310
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
 msgid "Invalid method"
 msgstr "Método no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:311
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
 msgid "Invalid name"
 msgstr "Nombre no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:312
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
 msgid "Invalid password"
 msgstr "Contraseña no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:313
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
 msgid "Invalid permission"
 msgstr "Permiso inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:314
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
 msgid "Invalid redirectUri"
 msgstr "URI de redirección inválida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:315
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
 msgid "Invalid role"
 msgstr "Rol inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:316
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
 #: rocketchatrestapi-qt/rooms/roomstartdiscussionjob.cpp:181
 #, kde-format
 msgid "Invalid room"
 msgstr "Sala inválida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:317
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
 msgid "Invalid settings provided"
 msgstr "Las preferencias proporcionadas son inválidas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:318
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
 msgid "Invalid subscription"
 msgstr "Suscripción no válida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:319
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
 msgid "Invalid token"
 msgstr "Símbolo inválido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:320
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
 msgid "Invalid triggerWords"
 msgstr "Las palabras detonantes son inválidas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:321
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
 msgid "Invalid URLs"
 msgstr "URL no válidas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:322
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
 msgid "Invalid user"
 msgstr "Usuario no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:323
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
 msgid "Invalid username"
 msgstr "Usuario no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:324
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
 msgid "The webhook URL responded with a status other than 200"
 msgstr "La URL «webhook» respondió con un estado diferente a 200"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:325
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
 msgid "Message deleting is blocked"
 msgstr "El borrado de mensajes está bloqueado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:326
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
 msgid "Message editing is blocked"
 msgstr "La edición de mensajes está bloqueada"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:327
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
 msgid "Message size exceeds Message_MaxAllowedSize"
 msgstr "El tamaño del mensaje excede Message_MaxAllowedSize"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:328
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
 msgid "You must provide the [unsubscribe] link."
 msgstr "Debe proporcionar un enlace para eliminar la suscripción."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:329
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
 msgid "There are no tokens for this user"
 msgstr "No hay símbolos para este usuario"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:330
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
 msgid "Not allowed"
 msgstr "No permitido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:331
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:332
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:333
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
 msgid "Not authorized"
 msgstr "No autorizado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:333
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
 msgid "Password does not meet the server's policy"
 msgstr "La contraseña no cumple con la política del servidor"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:334
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
 msgid ""
 "Password does not meet the server's policy of maximum length (password too "
 "long)"
@@ -3226,7 +3226,7 @@ msgstr ""
 "La contraseña no cumple con la política del servidor de máxima longitud (la "
 "contraseña es muy larga)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:335
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
 msgid ""
 "Password does not meet the server's policy of minimum length (password too "
 "short)"
@@ -3234,7 +3234,7 @@ msgstr ""
 "La contraseña no cumple con la política del servidor de mínima longitud (la "
 "contraseña es muy corta)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:336
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
 msgid ""
 "Password does not meet the server's policy of at least one lowercase "
 "character"
@@ -3242,7 +3242,7 @@ msgstr ""
 "La contraseña no cumple con la política del servidor de al menos un carácter "
 "en minúsculas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:337
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
 msgid ""
 "Password does not meet the server's policy of at least one numerical "
 "character"
@@ -3250,14 +3250,14 @@ msgstr ""
 "La contraseña no cumple con la política del servidor de al menos un carácter "
 "numérico"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:338
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:340
 msgid ""
 "Password does not meet the server's policy of at least one special character"
 msgstr ""
 "La contraseña no cumple con la política del servidor de al menos un carácter "
 "especial"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:339
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
 msgid ""
 "Password does not meet the server's policy of at least one uppercase "
 "character"
@@ -3265,7 +3265,7 @@ msgstr ""
 "La contraseña no cumple con la política del servidor de al menos un carácter "
 "en mayúsculas"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:341
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:343
 msgid ""
 "Password does not meet the server's policy of forbidden repeating characters "
 "(you have too many of the same characters next to each other)"
@@ -3273,52 +3273,52 @@ msgstr ""
 "La contraseña no cumple con la política del servidor sobre caracteres "
 "repetidos prohibidos (tiene demasiadas veces el mismo carácter junto)"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:342
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
 msgid "Push is disabled"
 msgstr "Empujar está deshabilitado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:344
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
 msgid "Cannot delete role because it's in use"
 msgstr "No se puede borrar el rol porque está en uso"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:345
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
 msgid "Role name is required"
 msgstr "El nombre del rol es necesario"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:346
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
 msgid "Room is not closed"
 msgstr "La sala no está cerrada"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:347
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
 msgid "The room already has an end-to-end encryption key ID"
 msgstr ""
 "La sala ya tiene una clave de identificación de cifrado extremo a extremo "
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:348
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
 msgid "This is not a Livechat room"
 msgstr "Esta no es una sala de chat en vivo"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:349
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
 msgid "Personal Access Tokens are currently disabled"
 msgstr "Los símbolos de acceso personal están deshabilitados"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:350
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
 msgid "A token with this name already exists"
 msgstr "Ya existe un símbolo con este nombre"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:351
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
 msgid "Token does not exists"
 msgstr "El símbolo no existe"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:352
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
 msgid "User has no roles"
 msgstr "El usuario no tiene roles"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:353
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
 msgid "User is not activated"
 msgstr "El usuario no está activado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:354
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
 msgid ""
 "The number of users you are trying to invite to #channel_name exceeds the "
 "limit set by the administrator"
@@ -3326,73 +3326,73 @@ msgstr ""
 "El número de usuarios que está tratando de invitar al #nombre_del_canal "
 "excede el límite puesto por el administrador"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:355
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
 msgid "User is not in this room"
 msgstr "El usuario no se encuentra en esta sala"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:356
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
 msgid "You are not in the room"
 msgstr "No está en la sala"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:357
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
 msgid "User registration is disabled"
 msgstr "El registro de usuarios está desactivado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:358
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
 msgid "User registration is only allowed via Secret URL"
 msgstr "El registro de usuario solo se permite a través de una URL secreta"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:359
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
 msgid "You are the last owner. Please set new owner before leaving the room."
 msgstr ""
 "Usted es el último propietario. Por favor, establezca un nuevo propietario "
 "antes de dejar la sala."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:360
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
 msgid "The private group is archived"
 msgstr "El grupo privado está archivado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:361
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
 msgid "User is already an owner"
 msgstr "El usuario ya es propietario"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:362
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
 msgid "User is already a leader"
 msgstr "El usuario ya es líder"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:363
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
 msgid "User is already a moderator"
 msgstr "El usuario ya es moderador"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:364
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
 msgid "Invalid message id"
 msgstr "Identificador del mensaje no válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:365
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
 msgid "User is not a leader"
 msgstr "El usuario no es un líder"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:366
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
 msgid "App user is not allowed to login"
 msgstr "La aplicación de usuario no permite iniciar sesión"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:367
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:369
 msgid "Direct Messages can not be archived"
 msgstr "No se pueden archivar los mensajes directos"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:368
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:370
 msgid "Message not found."
 msgstr "Mensaje no encontrado."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:369
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:371
 msgid "Two Authentication Password Required"
 msgstr "Es necesaria un contraseña con autenticación de dos factores"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:370
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:372
 msgid "Invalid Password"
 msgstr "Contraseña inválida"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:371
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:373
 msgid ""
 "The required \\\"roomId\\\" or \\\"roomName\\\" param provided does not "
 "match any channel"
@@ -3400,63 +3400,63 @@ msgstr ""
 "Los parámetros proporcionados «idDeHabitación» o «nombreDeHabitación» no "
 "concuerdan con ningún canal"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:372
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:374
 msgid "A role with this name already exists"
 msgstr "Ya existe un rol con este nombre"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:373
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:375
 msgid "Message could not be pinned"
 msgstr "El mensaje no pudo ser fijado"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:374
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:376
 msgid "Entered password has been previously used"
 msgstr "La contraseña introducida ya ha sido usada previamente"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:375
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:377
 msgid "The maximum number of rooms per guest has been reached."
 msgstr "Se ha alcanzado el número máximo del salas por invitado."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:390
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:392
 #, kde-format
 msgid "'%1' is not allowed"
 msgstr "«%1» no está permitido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:391
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
 #, kde-format
 msgid "There's an archived channel with name '%1'"
 msgstr "Hay un canal archivado con nombre «%1»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:393
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:395
 #, kde-format
 msgid "Error trying to send email: %1"
 msgstr "Error al intentar enviar el correo electrónico: %1"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:394
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:396
 #, kde-format
 msgid "'%1' is already in use :("
 msgstr "«%1» ya está en uso :("
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:395
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:397
 #, kde-format
 msgid "%1 is not a valid %2"
 msgstr "%1 no es un %2 válido"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:396
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:398
 #, kde-format
 msgid "Invalid email '%1'"
 msgstr "Correo electrónico inválido: «%1»"
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:398
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:400
 #, kde-format
 msgid "'%1' is not a valid room type."
 msgstr "«%1» no es un tipo válido de sala."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:399
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:401
 #, kde-format
 msgid "The field '%1' is required."
 msgstr "El campo «%1» es necesario."
 
-#: rocketchatrestapi-qt/restapiabstractjob.cpp:400
+#: rocketchatrestapi-qt/restapiabstractjob.cpp:402
 #, kde-format
 msgid ""
 "Error, too many requests. Please slow down. You must wait %1 seconds before "
@@ -3555,7 +3555,7 @@ msgid "Error while handling avatar setting from a URL \"%1\" for %2"
 msgstr ""
 "Error mientras se intentaba establecer el avatar desde la URL «%1» para %2"
 
-#: rocketchatrestapi-qt/users/setstatusjob.cpp:149
+#: rocketchatrestapi-qt/users/setstatusjob.cpp:150
 #, kde-format
 msgid "Invisible status is disabled"
 msgstr "El estado invisible está desactivado"
@@ -3653,7 +3653,7 @@ msgstr "El nombre de emoji personalizado y sus alias deben ser diferentes."
 #: widgets/dialogs/channelinfoeditablewidget.cpp:55
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
 #: widgets/dialogs/createnewchannelwidget.cpp:36
-#: widgets/dialogs/directchannelinfowidget.cpp:101
+#: widgets/dialogs/directchannelinfowidget.cpp:103
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
@@ -3702,7 +3702,7 @@ msgid "Remove Emoji"
 msgstr "Eliminar emoji"
 
 #: widgets/administratordialog/customemoji/administratorcustomemojiwidget.cpp:183
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:328
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:329
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:172
 #: widgets/administratordialog/oauth/oauthtreeview.cpp:52
 #: widgets/administratordialog/roles/administratorroleswidget.cpp:104
@@ -3715,7 +3715,7 @@ msgid "Add…"
 msgstr "Añadir…"
 
 #: widgets/administratordialog/customemoji/administratorcustomemojiwidget.cpp:186
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:331
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:332
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:175
 #: widgets/administratordialog/oauth/oauthtreeview.cpp:54
 #: widgets/administratordialog/permissions/permissionswidget.cpp:94
@@ -3728,7 +3728,7 @@ msgid "Modify…"
 msgstr "Modificar…"
 
 #: widgets/administratordialog/customemoji/administratorcustomemojiwidget.cpp:191
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:335
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:336
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:177
 #: widgets/administratordialog/invites/invitetreeview.cpp:36
 #: widgets/administratordialog/oauth/oauthtreeview.cpp:58
@@ -3754,30 +3754,30 @@ msgctxt "@item:inlistbox File type selection filter"
 msgid "mp3 file"
 msgstr "archivo mp3"
 
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:38
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:39
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Custom Sounds"
 msgstr "Buscar sonidos personalizados"
 
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:74
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:75
 #, kde-format
 msgid "No custom sound found"
 msgstr "No se encontró ningún sonido personalizado"
 
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:79
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:80
 #, kde-format
 msgid "%1 custom sound (Total: %2)"
 msgid_plural "%1 custom sounds (Total: %2)"
 msgstr[0] "%1 sonido personalizado (Total: %2)"
 msgstr[1] "%1 sonidos personalizados (Total: %2)"
 
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:287
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:288
 #, kde-format
 msgid "Do you want to remove this sound?"
 msgstr "¿Quiere eliminar este sonido?"
 
-#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:288
+#: widgets/administratordialog/customsounds/administratorcustomsoundswidget.cpp:289
 #, kde-format
 msgctxt "@title"
 msgid "Remove Custom Sound"
@@ -3797,7 +3797,7 @@ msgstr "Editar estado de usuario"
 
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
 #: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
-#: widgets/dialogs/directchannelinfowidget.cpp:117
+#: widgets/dialogs/directchannelinfowidget.cpp:119
 #: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
@@ -3871,14 +3871,14 @@ msgctxt "@title:window"
 msgid "Remove Invite"
 msgstr "Eliminar invitación"
 
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:36
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:94
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:37
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:95
 #, kde-format
 msgid "Save as &File"
 msgstr "&Guardar como archivo"
 
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:59
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:121
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:60
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:122
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -3887,8 +3887,8 @@ msgstr ""
 "No se pudo escribir el archivo %1:\n"
 "«%2» es la descripción de errores detallada."
 
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:63
-#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:125
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:64
+#: widgets/administratordialog/logs/viewlogplaintextedit.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
@@ -3958,7 +3958,7 @@ msgctxt "@action"
 msgid "Previous month"
 msgstr "Mes anterior"
 
-#: widgets/administratordialog/moderationconsole/moderationmessageinfodialog.cpp:26
+#: widgets/administratordialog/moderationconsole/moderationmessageinfodialog.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Moderation Report"
@@ -4130,7 +4130,7 @@ msgstr "Descartar todos los reportes"
 
 #: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:84
 #: widgets/notificationhistory/notificationhistorylistview.cpp:109
-#: widgets/room/messagelistview.cpp:453
+#: widgets/room/messagelistview.cpp:454
 #: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:54
 #, kde-format
 msgctxt "@action"
@@ -4139,7 +4139,7 @@ msgstr "Copiar selección"
 
 #: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:86
 #: widgets/notificationhistory/notificationhistorylistview.cpp:111
-#: widgets/room/messagelistview.cpp:455
+#: widgets/room/messagelistview.cpp:456
 #: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:56
 #, kde-format
 msgctxt "@action"
@@ -4160,7 +4160,7 @@ msgstr "Dictar texto"
 #: widgets/bannerinfodialog/bannerinfolistview.cpp:58
 #: widgets/discussions/discussionlistview.cpp:77
 #: widgets/notificationhistory/notificationhistorylistview.cpp:133
-#: widgets/room/messagelistview.cpp:486
+#: widgets/room/messagelistview.cpp:487
 #: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:76
 #, kde-format
 msgctxt "@action"
@@ -4169,8 +4169,8 @@ msgstr "Seleccionar todos"
 
 #: widgets/administratordialog/moderationconsole/moderationreportinfowidget.cpp:40
 #: widgets/bannerinfodialog/bannerinfolistsearchlinewidget.cpp:27
-#: widgets/databasedialog/exploredatabasebasestoragewidget.cpp:53
-#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:30
+#: widgets/databasedialog/exploredatabasebasestoragewidget.cpp:54
+#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:31
 #: widgets/notificationhistory/notificationhistorywidget.cpp:48
 #: widgets/servererrorinfohistory/servererrorinfomessagehistorywidget.cpp:46
 #, kde-format
@@ -4178,7 +4178,7 @@ msgctxt "@info:placeholder"
 msgid "Search…"
 msgstr "Buscar…"
 
-#: widgets/administratordialog/moderationconsole/moderationusersdialog.cpp:27
+#: widgets/administratordialog/moderationconsole/moderationusersdialog.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Moderation Users"
@@ -4186,7 +4186,7 @@ msgstr "Mostrar usuarios de moderación"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
-#: widgets/dialogs/directchannelinfowidget.cpp:208
+#: widgets/dialogs/directchannelinfowidget.cpp:210
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
@@ -4195,7 +4195,7 @@ msgstr "Correo electrónico:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:72
-#: widgets/dialogs/directchannelinfowidget.cpp:176
+#: widgets/dialogs/directchannelinfowidget.cpp:178
 #, kde-format
 msgid "Roles:"
 msgstr "Roles:"
@@ -4280,7 +4280,7 @@ msgid "Roles:"
 msgstr "Roles:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:40
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:41
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4541,7 +4541,7 @@ msgid "Refresh"
 msgstr "Refrescar"
 
 #: widgets/administratordialog/serverinfo/administratorserverinfowidget.cpp:72
-#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:59
+#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:60
 #, kde-format
 msgctxt "@action"
 msgid "Copy"
@@ -4774,7 +4774,7 @@ msgid "Mark email as verified"
 msgstr "Marcar correo electrónico como verificado"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
-#: widgets/dialogs/directchannelinfowidget.cpp:110
+#: widgets/dialogs/directchannelinfowidget.cpp:112
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
@@ -4796,7 +4796,7 @@ msgid "Password:"
 msgstr "Contraseña:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:67
-#: widgets/dialogs/directchannelinfowidget.cpp:133
+#: widgets/dialogs/directchannelinfowidget.cpp:135
 #, kde-format
 msgid "Bio:"
 msgstr "Biografía:"
@@ -5397,7 +5397,7 @@ msgstr "Usuarios"
 #: widgets/administratorsettingsdialog/analytics/analyticswidget.cpp:23
 #: widgets/administratorsettingsdialog/analytics/analyticswidget.cpp:25
 #: widgets/administratorsettingsdialog/oauth/oauthsettingswidget.cpp:55
-#: widgets/configuredialog/configureservermcpwidget.cpp:21
+#: widgets/configuredialog/configureservermcpwidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable"
@@ -6511,19 +6511,19 @@ msgstr ""
 msgid "Idle Timeout (ms)"
 msgstr "Expiración en reposo (ms)"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace method calls"
 msgstr "Trazar llamadas a métodos"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace subscription calls"
 msgstr "Trazas de llamadas a suscripciones"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:30
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6533,38 +6533,38 @@ msgstr ""
 "Un canal que recibirá todas las excepciones capturadas. Déjelo vacío para "
 "ignorar excepciones."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:31
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:29
 #, kde-format
 msgid "Log Exceptions to Channel"
 msgstr "Registros de excepciones al canal"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:35
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
 #, kde-format
 msgid "Errors Only"
 msgstr "Solo errores"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:36
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
 #, kde-format
 msgid "Errors and Information"
 msgstr "Errores e información"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:37
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:35
 #, kde-format
 msgid "Errors, Information and Debug"
 msgstr "Errores, información y depuración"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:39
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:37
 #, kde-format
 msgid "Log Level"
 msgstr "Nivel de registros"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:43
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:41
 #, kde-format
 msgid "Log View Limit"
 msgstr "Límite de vista de registros"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:50
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:58
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6574,12 +6574,12 @@ msgstr ""
 "El texto aquí presente se evaluará como expresión regular (new "
 "RegExp('text')). Déjelo vacío para mostrar las trazas de todas las llamadas. "
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:51
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:49
 #, kde-format
 msgid "Trace method filter"
 msgstr "Filtro de trazas de métodos"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:59
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:57
 #, kde-format
 msgid "Trace subscription filter"
 msgstr "Filtro de trazas de subscripción"
@@ -8143,17 +8143,17 @@ msgctxt "@info:placeholder"
 msgid "Search Private Applications"
 msgstr "Buscar aplicaciones privadas"
 
-#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:51
+#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:53
 #, kde-format
 msgid "Application does not have settings."
 msgstr "La aplicación no tiene preferencias."
 
-#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:92
+#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:94
 #, kde-format
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:100
+#: widgets/applicationssettingsdialog/applicationssettingssettingswidget.cpp:102
 #, kde-format
 msgid "Apply"
 msgstr "Aplicar"
@@ -8183,17 +8183,17 @@ msgstr "Los actualizados más antiguamente"
 msgid "All Status"
 msgstr "Todos los estados"
 
-#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:55
+#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:56
 #, kde-format
 msgid "Fetching version information in progress..."
 msgstr "Obteniendo la información de versión en progreso…"
 
-#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:75
+#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:76
 #, kde-format
 msgid "No release information provided"
 msgstr "No se ha proporcionado información de lanzamiento"
 
-#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:85
+#: widgets/applicationssettingsdialog/applicationssettingsversionwidget.cpp:86
 #, kde-format
 msgid "No version info found."
 msgstr "No se encontró información de la versión."
@@ -8324,7 +8324,7 @@ msgid "Mark as Unread"
 msgstr "Marcar como no leído"
 
 #: widgets/channellist/channellistview.cpp:151
-#: widgets/room/messagelistview.cpp:473
+#: widgets/room/messagelistview.cpp:474
 #, kde-format
 msgctxt "@action"
 msgid "Set as Favorite"
@@ -8664,7 +8664,7 @@ msgstr "Complementos de herramientas"
 msgid "Text Plugins"
 msgstr "Complementos de texto"
 
-#: widgets/configuredialog/configureservermcpwidget.cpp:22
+#: widgets/configuredialog/configureservermcpwidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Ask confirmation before running tools which modify data"
@@ -9256,7 +9256,7 @@ msgstr ""
 "que quiere hablar, todos en un mismo lugar, usando mensajes directos."
 
 #: widgets/dialogs/createdirectmessageswidget.cpp:37
-#: widgets/prunemessages/prunemessageswidget.cpp:67
+#: widgets/prunemessages/prunemessageswidget.cpp:68
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select users…"
@@ -9447,42 +9447,42 @@ msgctxt "@title:window"
 msgid "User Info"
 msgstr "Información del usuario"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:125
+#: widgets/dialogs/directchannelinfowidget.cpp:127
 #, kde-format
 msgid "Custom Status:"
 msgstr "Estado personalizado:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:147
+#: widgets/dialogs/directchannelinfowidget.cpp:149
 #, kde-format
 msgid "Timezone:"
 msgstr "Zona horaria:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:157
+#: widgets/dialogs/directchannelinfowidget.cpp:159
 #, kde-format
 msgid "Local Time:"
 msgstr "Hora local:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:186
+#: widgets/dialogs/directchannelinfowidget.cpp:188
 #, kde-format
 msgid "Created At:"
 msgstr "Creado el:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:195
+#: widgets/dialogs/directchannelinfowidget.cpp:197
 #, kde-format
 msgid "Last Login:"
 msgstr "Último inicio de sesión:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:203
+#: widgets/dialogs/directchannelinfowidget.cpp:205
 #, kde-format
 msgid "Verified"
 msgstr "Verificado"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:203
+#: widgets/dialogs/directchannelinfowidget.cpp:205
 #, kde-format
 msgid "Not verified"
 msgstr "No verificado"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:203
+#: widgets/dialogs/directchannelinfowidget.cpp:205
 #, kde-format
 msgid "%1 [%2]"
 msgstr "%1 [%2]"
@@ -10034,7 +10034,7 @@ msgstr "Mostrar mensajes favoritos - %1"
 msgid "Following"
 msgstr "Siguiendo"
 
-#: widgets/dialogs/showthreadsdialog.cpp:25
+#: widgets/dialogs/showthreadsdialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Threads Messages"
@@ -10067,7 +10067,7 @@ msgstr ""
 "Algunos usuarios han sido expulsados de esta sala. ¿Quiere readmitirlos?"
 
 #: widgets/dialogs/uploadfiledialog.cpp:20
-#: widgets/room/messagelinewidget.cpp:555
+#: widgets/room/messagelinewidget.cpp:557
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload File"
@@ -10168,14 +10168,14 @@ msgid_plural "%1 teams (Total: %2)"
 msgstr[0] "%1 equipo (Total: %2)"
 msgstr[1] "%1 equipos (Total: %2)"
 
-#: widgets/discussions/discussion/listdiscussiondelegate.cpp:80
+#: widgets/discussions/discussion/listdiscussiondelegate.cpp:79
 #, kde-format
 msgid "%1 message"
 msgid_plural "%1 messages"
 msgstr[0] "%1 mensaje"
 msgstr[1] "%1 mensajes"
 
-#: widgets/discussions/discussion/listdiscussiondelegate.cpp:249
+#: widgets/discussions/discussion/listdiscussiondelegate.cpp:248
 #, kde-format
 msgid "Open Discussion"
 msgstr "Abrir discusión"
@@ -10393,12 +10393,12 @@ msgctxt "@title:window"
 msgid "Application Translation"
 msgstr "Traducción de la aplicación"
 
-#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:40
+#: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:41
 #, kde-format
 msgid "Translation"
 msgstr "Traducción"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:72
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:73
 #, kde-format
 msgid "Own Roles:"
 msgstr "Roles propios:"
@@ -10435,7 +10435,7 @@ msgctxt "@title:window"
 msgid "Forward Message"
 msgstr "Redireccionar mensaje"
 
-#: widgets/forwardmessage/forwardmessagewidget.cpp:25
+#: widgets/forwardmessage/forwardmessagewidget.cpp:26
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select at least one channel to forward the message to."
@@ -11069,14 +11069,14 @@ msgctxt "@option:check"
 msgid "Ignore Two Factor Authentication"
 msgstr "Ignorar autenticación de dos factores"
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:46
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:47
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Personal Access Token…"
 msgstr "Buscar símbolo de acceso personal…"
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:127
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:201
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:128
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:202
 #, kde-format
 msgid ""
 "<qt>Please save your token carefully as you will no longer be able to view "
@@ -11085,24 +11085,24 @@ msgstr ""
 "<qt>Por favor guarde su símbolo con cuidado ya que no podrá verlo de nuevo."
 "<br><b>Símbolo:</b> %1<br><b>Su identificador de usuario:</b> %2</qt>"
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:132
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:133
 #, kde-format
 msgctxt "@title:window"
 msgid "Personal Token Created"
 msgstr "Símbolo personal creado"
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:168
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:169
 #, kde-format
 msgid "Personal Token removed."
 msgstr "Símbolo personal eliminado."
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:168
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:169
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Personal Token"
 msgstr "Eliminar símbolo personal"
 
-#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:206
+#: widgets/myaccount/myaccountpersonalaccesstokenconfigurewidget.cpp:207
 #, kde-format
 msgctxt "@title:window"
 msgid "Personal Token Regenerated"
@@ -11396,7 +11396,7 @@ msgid "Switch To New Room"
 msgstr "Cambiar a nueva sala"
 
 #: widgets/notificationhistory/notificationhistorylistview.cpp:99
-#: widgets/room/messagelistview.cpp:848
+#: widgets/room/messagelistview.cpp:849
 #, kde-format
 msgctxt "@action"
 msgid "Go to Message"
@@ -11432,49 +11432,49 @@ msgctxt "@action:button"
 msgid "Prune"
 msgstr "Eliminar"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:20
+#: widgets/prunemessages/prunemessageswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Inclusive"
 msgstr "Inclusivo"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:21
+#: widgets/prunemessages/prunemessageswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not Prune Pinned Messages"
 msgstr "No recortar los mensajes fijados"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:22
+#: widgets/prunemessages/prunemessageswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not Prune Discussion Messages"
 msgstr "No recortar los mensajes de las discusiones"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:23
+#: widgets/prunemessages/prunemessageswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not Prune Threads"
 msgstr "No recortar hilos"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:24
+#: widgets/prunemessages/prunemessageswidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Only Remove Attached Files. Keep messages"
 msgstr "Solo eliminar archivos adjuntos. Mantener mensajes"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:39
+#: widgets/prunemessages/prunemessageswidget.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Older than:"
 msgstr "Más antiguo que:"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:52
+#: widgets/prunemessages/prunemessageswidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Newer than:"
 msgstr "Más reciente que:"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:60
+#: widgets/prunemessages/prunemessageswidget.cpp:61
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -11483,7 +11483,7 @@ msgstr ""
 "Solo recortar contenido de estos usuarios (Mantener vacío para recortar el "
 "contenido de todos los usarios)"
 
-#: widgets/prunemessages/prunemessageswidget.cpp:97
+#: widgets/prunemessages/prunemessageswidget.cpp:98
 #, kde-format
 msgid "This will delete all messages in %3 between %1 and %2."
 msgstr "Se borrarán todos los mensajes en %3 entre el %1 y el %2."
@@ -11621,21 +11621,21 @@ msgid "User Info"
 msgstr "Información del usuario"
 
 #: widgets/room/delegate/messagelistdelegate.cpp:450
-#: widgets/room/messagelistview.cpp:581
+#: widgets/room/messagelistview.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Start a Private Conversation"
 msgstr "Iniciar una conversación privada"
 
 #: widgets/room/delegate/messagelistdelegate.cpp:466
-#: widgets/room/messagelistview.cpp:693 widgets/room/messagelistview.cpp:755
+#: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "Mostrar mensaje original"
 
 #: widgets/room/delegate/messagelistdelegate.cpp:466
-#: widgets/room/messagelistview.cpp:693 widgets/room/messagelistview.cpp:755
+#: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Translate Message"
@@ -11726,253 +11726,253 @@ msgctxt "@info:tooltip"
 msgid "More Actions"
 msgstr "Más acciones"
 
-#: widgets/room/messagelinewidget.cpp:90
+#: widgets/room/messagelinewidget.cpp:92
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Attach a file…"
 msgstr "Adjuntar un archivo…"
 
-#: widgets/room/messagelinewidget.cpp:93
+#: widgets/room/messagelinewidget.cpp:95
 #, kde-format
 msgid "Attach File"
 msgstr "Adjuntar archivo"
 
-#: widgets/room/messagelinewidget.cpp:101
+#: widgets/room/messagelinewidget.cpp:103
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a video message…"
 msgstr "Enviar un mensaje de vídeo…"
 
-#: widgets/room/messagelinewidget.cpp:103
+#: widgets/room/messagelinewidget.cpp:105
 #, kde-format
 msgid "Video Message"
 msgstr "Mensaje de video"
 
-#: widgets/room/messagelinewidget.cpp:112
-#: widgets/room/messagelinewidget.cpp:119
+#: widgets/room/messagelinewidget.cpp:114
+#: widgets/room/messagelinewidget.cpp:121
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a sound message…"
 msgstr "Enviar un mensaje de sonido…"
 
-#: widgets/room/messagelinewidget.cpp:114
+#: widgets/room/messagelinewidget.cpp:116
 #, kde-format
 msgid "Sound Message"
 msgstr "Mensaje de sonido"
 
-#: widgets/room/messagelinewidget.cpp:126
+#: widgets/room/messagelinewidget.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoticon…"
 msgstr "Añadir emoticono…"
 
-#: widgets/room/messagelinewidget.cpp:128
+#: widgets/room/messagelinewidget.cpp:130
 #, kde-format
 msgid "Add Emoticon"
 msgstr "Añadir emoticono"
 
-#: widgets/room/messagelinewidget.cpp:135
+#: widgets/room/messagelinewidget.cpp:137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message"
 msgstr "Enviar mensaje"
 
-#: widgets/room/messagelinewidget.cpp:137
+#: widgets/room/messagelinewidget.cpp:139
 #, kde-format
 msgid "Send Message"
 msgstr "Enviar mensaje"
 
-#: widgets/room/messagelinewidget.cpp:233
+#: widgets/room/messagelinewidget.cpp:235
 #, kde-format
 msgid "Command was failed. Do you want to copy command in clipboard ?"
 msgstr ""
 "La instrucción falló. ¿Quiere copiar la instrucción en el portapapeles?"
 
-#: widgets/room/messagelinewidget.cpp:234
+#: widgets/room/messagelinewidget.cpp:236
 #, kde-format
 msgctxt "@title:window"
 msgid "Command Error"
 msgstr "Error en la instrucción"
 
-#: widgets/room/messagelinewidget.cpp:291
+#: widgets/room/messagelinewidget.cpp:293
 #, kde-format
 msgid "Do you want to convert this big text as attachment?"
 msgstr "¿Desea convertir este texto grande en un adjunto?"
 
-#: widgets/room/messagelinewidget.cpp:292
+#: widgets/room/messagelinewidget.cpp:294
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Too Big"
 msgstr "El mensaje es demasiado grande"
 
-#: widgets/room/messagelinewidget.cpp:427
+#: widgets/room/messagelinewidget.cpp:429
 #, kde-format
 msgid "Message %1 in thread"
 msgstr "Mensaje %1 en el hilo"
 
-#: widgets/room/messagelinewidget.cpp:427
+#: widgets/room/messagelinewidget.cpp:429
 #, kde-format
 msgid "Send a message in %1…"
 msgstr "Enviar un mensaje en %1…"
 
-#: widgets/room/messagelinewidget.cpp:585
+#: widgets/room/messagelinewidget.cpp:587
 #, kde-format
 msgid "File selected is too big (Maximum size %1)"
 msgstr "El archivo seleccionado es demasiado grande (Tamaño máximo %1)"
 
-#: widgets/room/messagelinewidget.cpp:586
+#: widgets/room/messagelinewidget.cpp:588
 #, kde-format
 msgctxt "@title:window"
 msgid "File upload"
 msgstr "Subida del archivo"
 
-#: widgets/room/messagelinewidget.cpp:590
+#: widgets/room/messagelinewidget.cpp:592
 #, kde-format
 msgid "Server doesn't authorized this file (invalid mimetype %1)"
 msgstr "El servidor no autoriza este archivo (tipo mime no soportado %1)"
 
-#: widgets/room/messagelistview.cpp:123
+#: widgets/room/messagelistview.cpp:124
 #, kde-format
 msgctxt "@title:window"
 msgid "Translator Error"
 msgstr "Error de traductor"
 
-#: widgets/room/messagelistview.cpp:161
+#: widgets/room/messagelistview.cpp:162
 #, kde-format
 msgid "You have joined a new direct message"
 msgstr "Se ha unido a un nuevo mensaje directo"
 
-#: widgets/room/messagelistview.cpp:163
+#: widgets/room/messagelistview.cpp:164
 #, kde-format
 msgid "Start of conversation"
 msgstr "Inicio de conversación"
 
-#: widgets/room/messagelistview.cpp:464
+#: widgets/room/messagelistview.cpp:465
 #, kde-format
 msgctxt "@action"
 msgid "Unpin Message"
 msgstr "No fijar mensaje"
 
-#: widgets/room/messagelistview.cpp:464
+#: widgets/room/messagelistview.cpp:465
 #, kde-format
 msgctxt "@action"
 msgid "Pin Message"
 msgstr "Fijar mensaje"
 
-#: widgets/room/messagelistview.cpp:473
+#: widgets/room/messagelistview.cpp:474
 #, kde-format
 msgctxt "@action"
 msgid "Remove as Favorite"
 msgstr "Eliminar de favoritos"
 
-#: widgets/room/messagelistview.cpp:480
+#: widgets/room/messagelistview.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Borrar"
 
-#: widgets/room/messagelistview.cpp:493
+#: widgets/room/messagelistview.cpp:494
 #, kde-format
 msgctxt "@action"
 msgid "Mark Message As Unread"
 msgstr "Marcar mensaje como no leído"
 
-#: widgets/room/messagelistview.cpp:498
+#: widgets/room/messagelistview.cpp:499
 #, kde-format
 msgctxt "@action"
 msgid "Show Full Thread"
 msgstr "Mostrar hilo completo"
 
-#: widgets/room/messagelistview.cpp:503
+#: widgets/room/messagelistview.cpp:504
 #, kde-format
 msgctxt "@action"
 msgid "Edit"
 msgstr "Editar"
 
-#: widgets/room/messagelistview.cpp:508
+#: widgets/room/messagelistview.cpp:509
 #, kde-format
 msgctxt "@action"
 msgid "Quote"
 msgstr "Citar"
 
-#: widgets/room/messagelistview.cpp:513
+#: widgets/room/messagelistview.cpp:514
 #, kde-format
 msgctxt "@action"
 msgid "Read Receipts"
 msgstr "Acuses de recibo"
 
-#: widgets/room/messagelistview.cpp:518
+#: widgets/room/messagelistview.cpp:519
 #, kde-format
 msgctxt "@action"
 msgid "Copy Link To Message"
 msgstr "Copiar enlace al mensaje"
 
-#: widgets/room/messagelistview.cpp:523
+#: widgets/room/messagelistview.cpp:524
 #, kde-format
 msgctxt "@action"
 msgid "Forward Message"
 msgstr "Redireccionar mensaje"
 
-#: widgets/room/messagelistview.cpp:534
+#: widgets/room/messagelistview.cpp:535
 #, kde-format
 msgctxt "@action"
 msgid "Unfollow Message"
 msgstr "Dejar de seguir mensaje"
 
-#: widgets/room/messagelistview.cpp:534
+#: widgets/room/messagelistview.cpp:535
 #, kde-format
 msgctxt "@action"
 msgid "Follow Message"
 msgstr "Seguir mensaje"
 
-#: widgets/room/messagelistview.cpp:548
+#: widgets/room/messagelistview.cpp:549
 #, kde-format
 msgctxt "@action"
 msgid "Copy URL"
 msgstr "Copiar URL"
 
-#: widgets/room/messagelistview.cpp:572 widgets/room/usersinroommenu.cpp:142
+#: widgets/room/messagelistview.cpp:573 widgets/room/usersinroommenu.cpp:142
 #, kde-format
 msgctxt "@action"
 msgid "User Info"
 msgstr "Información del usuario"
 
-#: widgets/room/messagelistview.cpp:619
+#: widgets/room/messagelistview.cpp:620
 #, kde-format
 msgctxt "@action"
 msgid "Start a Discussion"
 msgstr "Iniciar una discusión"
 
-#: widgets/room/messagelistview.cpp:626
+#: widgets/room/messagelistview.cpp:627
 #, kde-format
 msgctxt "@action"
 msgid "Reply in Thread"
 msgstr "Responder en el hilo"
 
-#: widgets/room/messagelistview.cpp:765
+#: widgets/room/messagelistview.cpp:766
 #, kde-format
 msgctxt "@action"
 msgid "View Reports"
 msgstr "Ver reportes"
 
-#: widgets/room/messagelistview.cpp:788
+#: widgets/room/messagelistview.cpp:789
 #, kde-format
 msgctxt "@action"
 msgid "Dismiss Reports"
 msgstr "Descartar reportes"
 
-#: widgets/room/messagelistview.cpp:865
+#: widgets/room/messagelistview.cpp:866
 #, kde-format
 msgctxt "@action"
 msgid "Report Message"
 msgstr "Notificar mensaje"
 
-#: widgets/room/messagelistview.cpp:1119
+#: widgets/room/messagelistview.cpp:1120
 #, kde-format
 msgid "Do you want to delete this message?"
 msgstr "¿Desea borrar este mensaje?"
 
-#: widgets/room/messagelistview.cpp:1120
+#: widgets/room/messagelistview.cpp:1121
 #, kde-format
 msgctxt "@title"
 msgid "Delete Message"
