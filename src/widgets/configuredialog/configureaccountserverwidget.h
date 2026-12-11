@@ -8,6 +8,7 @@
 
 #include "libruqolawidgets_private_export.h"
 #include <QWidget>
+#include <memory>
 
 namespace Ui
 {
@@ -30,5 +31,5 @@ private:
     LIBRUQOLAWIDGETS_NO_EXPORT void slotDeleteServer();
     LIBRUQOLAWIDGETS_NO_EXPORT void slotItemSelectionChanged();
     LIBRUQOLAWIDGETS_NO_EXPORT void slotConfigureAccountFromCurrentActivity();
-    Ui::ConfigureAccountServerWidget *const ui;
+    const std::unique_ptr<Ui::ConfigureAccountServerWidget> ui;
 };

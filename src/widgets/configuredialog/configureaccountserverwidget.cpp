@@ -56,10 +56,7 @@ ConfigureAccountServerWidget::ConfigureAccountServerWidget(QWidget *parent)
     slotItemSelectionChanged();
 }
 
-ConfigureAccountServerWidget::~ConfigureAccountServerWidget()
-{
-    delete ui;
-}
+ConfigureAccountServerWidget::~ConfigureAccountServerWidget() = default;
 
 void ConfigureAccountServerWidget::slotConfigureAccountFromCurrentActivity()
 {
