@@ -166,7 +166,7 @@ void AdministratorUsersWidget::slotUserCreateDone(const QJsonObject &obj)
 
 void AdministratorUsersWidget::slotModifyDoubleClickUser(const QModelIndex &index)
 {
-    if (index.isValid()) {
+    if (mRocketChatAccount->hasPermission(u"edit-other-user-info") && index.isValid()) {
         const QModelIndex newModelIndex = mProxyModelModel->mapToSource(index);
         const QModelIndex modelIndex = mModel->index(newModelIndex.row(), AdminUsersAllModel::UserId);
         slotModifyUser(modelIndex);
