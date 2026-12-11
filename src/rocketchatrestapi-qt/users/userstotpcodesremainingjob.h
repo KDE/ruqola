@@ -20,7 +20,6 @@ public:
     [[nodiscard]] bool start() override;
     [[nodiscard]] bool requireHttpAuthentication() const override;
     [[nodiscard]] QNetworkRequest request() const override;
-    [[nodiscard]] bool hasQueryParameterSupport() const override;
 
 Q_SIGNALS:
     void usersTotpCodesRemainingDone(const QJsonObject &obj);

@@ -43,11 +43,6 @@ bool UsersTotpCodesRemainingJob::requireHttpAuthentication() const
     return true;
 }
 
-bool UsersTotpCodesRemainingJob::hasQueryParameterSupport() const
-{
-    return false;
-}
-
 QNetworkRequest UsersTotpCodesRemainingJob::request() const
 {
     const QUrl url = mRestApiMethod->generateUrl(RestApiUtil::RestApiUrlType::UsersTotpCodesRemaining);
