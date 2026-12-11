@@ -60,9 +60,7 @@ AdministratorOauthEditWidget::~AdministratorOauthEditWidget() = default;
 
 void AdministratorOauthEditWidget::slotChanged()
 {
-    Q_EMIT enableOkButton(!mRedirectUrl->text().trimmed().isEmpty() && !mApplicationName->text().trimmed().isEmpty() && !mClientId->text().trimmed().isEmpty()
-                          && !mClientSecret->text().trimmed().isEmpty() && !mAuthorizationUrl->text().trimmed().isEmpty()
-                          && !mAccessTokenUrl->text().trimmed().isEmpty());
+    Q_EMIT enableOkButton(oauthInfo().isValid());
 }
 
 AdministratorOauthEditWidget::OauthEditInfo AdministratorOauthEditWidget::oauthInfo() const
@@ -95,7 +93,7 @@ QDebug operator<<(QDebug d, const AdministratorOauthEditWidget::OauthEditInfo &i
     d.space() << "applicationName : " << info.applicationName;
     d.space() << "redirectUrl : " << info.redirectUrl;
     d.space() << "clientId : " << info.clientId;
-    d.space() << "clientSecret : " << info.clientSecret;
+    d.space() << "clientSecret is empty: " << info.clientSecret.isEmpty();
     d.space() << "authorizationUrl : " << info.authorizationUrl;
     d.space() << "accessTokenUrl : " << info.accessTokenUrl;
     return d;
