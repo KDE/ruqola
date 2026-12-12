@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2026-12-10 09:04+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -8341,8 +8341,9 @@ msgid "Quit Channel"
 msgstr "اخرج من القناة"
 
 #: widgets/channellist/channellistview.cpp:307
-#, kde-format
-msgid "Any team selected."
+#, fuzzy, kde-format
+#| msgid "Any team selected."
+msgid "No team selected."
 msgstr "أي فريق محدد."
 
 #: widgets/channellist/channellistview.cpp:307

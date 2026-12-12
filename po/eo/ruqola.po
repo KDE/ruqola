@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -8503,8 +8503,9 @@ msgid "Quit Channel"
 msgstr "Forlasi Kanalon"
 
 #: widgets/channellist/channellistview.cpp:307
-#, kde-format
-msgid "Any team selected."
+#, fuzzy, kde-format
+#| msgid "Any team selected."
+msgid "No team selected."
 msgstr "Ajna teamo elektita."
 
 #: widgets/channellist/channellistview.cpp:307

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2025-06-21 12:55+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -8546,8 +8546,9 @@ msgid "Quit Channel"
 msgstr "Saír da canle"
 
 #: widgets/channellist/channellistview.cpp:307
-#, kde-format
-msgid "Any team selected."
+#, fuzzy, kde-format
+#| msgid "Any team selected."
+msgid "No team selected."
 msgstr "Calquera equipo seleccionado."
 
 #: widgets/channellist/channellistview.cpp:307

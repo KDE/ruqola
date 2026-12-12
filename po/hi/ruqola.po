@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2024-12-15 19:31+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -8496,8 +8496,9 @@ msgid "Quit Channel"
 msgstr "चैनल छोड़ें"
 
 #: widgets/channellist/channellistview.cpp:307
-#, kde-format
-msgid "Any team selected."
+#, fuzzy, kde-format
+#| msgid "Any team selected."
+msgid "No team selected."
 msgstr "कोई भी टीम चुनी गई."
 
 #: widgets/channellist/channellistview.cpp:307

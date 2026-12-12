@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:03+0000\n"
 "PO-Revision-Date: 2020-06-13 21:18+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -8841,9 +8841,10 @@ msgid "Quit Channel"
 msgstr "Välju kanalilt"
 
 #: widgets/channellist/channellistview.cpp:307
-#, kde-format
-msgid "Any team selected."
-msgstr ""
+#, fuzzy, kde-format
+#| msgid "Not connected"
+msgid "No team selected."
+msgstr "Pole ühendatud"
 
 #: widgets/channellist/channellistview.cpp:307
 #, fuzzy, kde-format
