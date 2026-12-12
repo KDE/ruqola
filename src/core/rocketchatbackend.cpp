@@ -793,6 +793,9 @@ void RocketChatBackend::slotChanged(const QJsonObject &object)
 
 void RocketChatBackend::subscribeRegistration()
 {
+    if (!mRocketChatAccount->ddp()) {
+        return;
+    }
     qCDebug(RUQOLA_LOG) << "subscribe registration";
     const QString userId{QString::fromLatin1(mRocketChatAccount->settings()->userId())};
     const QStringList listStreamNotifierUser{u"notification"_s,
