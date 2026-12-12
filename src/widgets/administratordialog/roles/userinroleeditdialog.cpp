@@ -12,12 +12,12 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myUserInRoleEditDialogGroupName[] = "UserInRoleEditDialog";
+constexpr auto myUserInRoleEditDialogGroupName = "UserInRoleEditDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 UserInRoleEditDialog::UserInRoleEditDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mUserInRoleEditWidget(new UsersInRoleWidget(account, this))
@@ -59,7 +59,7 @@ void UserInRoleEditDialog::setRoleName(const QString &newRoleName)
 
 void UserInRoleEditDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myUserInRoleEditDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myUserInRoleEditDialogGroupName, QSize(400, 300));
 }
 
 #include "moc_userinroleeditdialog.cpp"

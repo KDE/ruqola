@@ -16,7 +16,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myUsersInRoomDialogGroupName[] = "UsersInRoomDialog";
+constexpr auto myUsersInRoomDialogGroupName = "UsersInRoomDialog"_L1;
 }
 
 UsersInRoomDialog::UsersInRoomDialog(RocketChatAccount *account, QWidget *parent)
@@ -46,7 +46,7 @@ void UsersInRoomDialog::setRoom(Room *room)
 
 void UsersInRoomDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myUsersInRoomDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myUsersInRoomDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_usersinroomdialog.cpp"

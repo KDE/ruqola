@@ -26,7 +26,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myServerCheckListDialogConfigGroupName[] = "ServerCheckListDialog";
+constexpr auto myServerCheckListDialogConfigGroupName = "ServerCheckListDialog"_L1;
 }
 
 ServerCheckListDialog::ServerCheckListDialog(RocketChatAccount *account, const QByteArray &roomId, QWidget *parent)
@@ -178,7 +178,7 @@ void ServerCheckListDialog::slotPostResults()
 
 void ServerCheckListDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myServerCheckListDialogConfigGroupName), QSize(500, 350));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myServerCheckListDialogConfigGroupName, QSize(500, 350));
 }
 
 #include "moc_serverchecklistdialog.cpp"

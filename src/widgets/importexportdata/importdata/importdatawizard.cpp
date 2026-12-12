@@ -13,11 +13,11 @@
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
 #include <QUrl>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigImportDataWizardGroupName[] = "ImportDataWizard";
+constexpr auto myConfigImportDataWizardGroupName = "ImportDataWizard"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ImportDataWizard::ImportDataWizard(QWidget *parent)
     : QWizard(parent)
     , mImportDataSelectAccountPage(new ImportDataSelectAccountPage(this))
@@ -47,7 +47,7 @@ void ImportDataWizard::slotCurrentIdChanged(int id)
 
 void ImportDataWizard::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigImportDataWizardGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigImportDataWizardGroupName, QSize(800, 600));
 }
 
 #include "moc_importdatawizard.cpp"

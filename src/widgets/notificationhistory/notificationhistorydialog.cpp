@@ -13,12 +13,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myNotificationHistoryDialogConfigGroupName[] = "NotificationHistoryDialog";
+constexpr auto myNotificationHistoryDialogConfigGroupName = "NotificationHistoryDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 NotificationHistoryDialog::NotificationHistoryDialog(QWidget *parent)
     : QDialog(parent)
     , mNotificationHistoryWidget(new NotificationHistoryWidget(this))
@@ -43,7 +43,7 @@ NotificationHistoryDialog::~NotificationHistoryDialog() = default;
 
 void NotificationHistoryDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myNotificationHistoryDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myNotificationHistoryDialogConfigGroupName, QSize(400, 300));
 }
 
 void NotificationHistoryDialog::addServerList(const QList<AccountManager::AccountDisplayInfo> &infos)

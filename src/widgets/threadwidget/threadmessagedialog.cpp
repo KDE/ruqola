@@ -13,12 +13,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-static const char myThreadMessageDialogGroupName[] = "ThreadMessageDialog";
+constexpr auto myThreadMessageDialogGroupName = "ThreadMessageDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ThreadMessageDialog::ThreadMessageDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mThreadMessageWidget(new ThreadMessageWidget(account, this))
@@ -59,7 +59,7 @@ void ThreadMessageDialog::setThreadMessageInfo(const ThreadMessageWidget::Thread
 
 void ThreadMessageDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myThreadMessageDialogGroupName), QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myThreadMessageDialogGroupName, QSize(800, 300));
 }
 
 #include "moc_threadmessagedialog.cpp"

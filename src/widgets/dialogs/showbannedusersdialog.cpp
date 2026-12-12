@@ -11,12 +11,12 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowBannedUsersDialogGroupName[] = "ShowBannedUsersDialog";
+constexpr auto myShowBannedUsersDialogGroupName = "ShowBannedUsersDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ShowBannedUsersDialog::ShowBannedUsersDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mShowBannedUsersWidget(new ShowBannedUsersWidget(account, this))
@@ -41,7 +41,7 @@ ShowBannedUsersDialog::~ShowBannedUsersDialog() = default;
 
 void ShowBannedUsersDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowBannedUsersDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowBannedUsersDialogGroupName, QSize(800, 600));
 }
 
 void ShowBannedUsersDialog::setRoomId(const QByteArray &roomId)

@@ -24,7 +24,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char mySoundGroupName[] = "Message Sound";
+constexpr auto mySoundGroupName = "Message Sound"_L1;
 }
 
 CreateSoundMessageWidget::CreateSoundMessageWidget(QWidget *parent)
@@ -103,7 +103,7 @@ void CreateSoundMessageWidget::updateAudioInputs()
 
 void CreateSoundMessageWidget::loadSettings()
 {
-    const KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(mySoundGroupName));
+    const KConfigGroup group(KSharedConfig::openConfig(), mySoundGroupName);
     const QByteArray deviceIdentifier = group.readEntry("SoundDevice", QByteArray());
     if (!deviceIdentifier.isEmpty()) {
         for (int i = 0; i < mDeviceComboBox->count(); ++i) {
@@ -118,7 +118,7 @@ void CreateSoundMessageWidget::loadSettings()
 
 void CreateSoundMessageWidget::saveSettings()
 {
-    KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(mySoundGroupName));
+    KConfigGroup group(KSharedConfig::openConfig(), mySoundGroupName);
     const auto device = mDeviceComboBox->itemData(mDeviceComboBox->currentIndex()).value<QAudioDevice>();
     if (!device.isNull()) {
         const QByteArray deviceIdentifier = device.id();

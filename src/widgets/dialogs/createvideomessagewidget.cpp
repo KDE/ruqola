@@ -29,7 +29,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myVideoGroupName[] = "Message Video";
+constexpr auto myVideoGroupName = "Message Video"_L1;
 }
 CreateVideoMessageWidget::CreateVideoMessageWidget(QWidget *parent)
     : QWidget(parent)
@@ -111,7 +111,7 @@ void CreateVideoMessageWidget::updateVideoInputs()
 
 void CreateVideoMessageWidget::loadSettings()
 {
-    const KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(myVideoGroupName));
+    const KConfigGroup group(KSharedConfig::openConfig(), myVideoGroupName);
     const QByteArray deviceIdentifier = group.readEntry("VideoDevice", QByteArray());
     if (!deviceIdentifier.isEmpty()) {
         for (int i = 0; i < mListCamera->count(); ++i) {
@@ -127,7 +127,7 @@ void CreateVideoMessageWidget::loadSettings()
 
 void CreateVideoMessageWidget::saveSettings()
 {
-    KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(myVideoGroupName));
+    KConfigGroup group(KSharedConfig::openConfig(), myVideoGroupName);
     const auto device = mListCamera->itemData(mListCamera->currentIndex()).value<QCameraDevice>();
     if (!device.isNull()) {
         const QByteArray deviceIdentifier = device.id();

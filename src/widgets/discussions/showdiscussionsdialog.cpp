@@ -16,11 +16,11 @@
 #include <KLocalizedString>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowDiscussionsDialogGroupName[] = "ShowDiscussionsDialog";
+constexpr auto myShowDiscussionsDialogGroupName = "ShowDiscussionsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ShowDiscussionsDialog::ShowDiscussionsDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mShowDiscussionsWidget(new ShowDiscussionsWidget(account, this))
@@ -46,7 +46,7 @@ ShowDiscussionsDialog::~ShowDiscussionsDialog() = default;
 
 void ShowDiscussionsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowDiscussionsDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowDiscussionsDialogGroupName, QSize(800, 600));
 }
 
 void ShowDiscussionsDialog::slotLoadMoreDiscussions()

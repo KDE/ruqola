@@ -20,11 +20,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowImageDialogGroupName[] = "ShowImageDialog";
+constexpr auto myShowImageDialogGroupName = "ShowImageDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ShowImageDialog::ShowImageDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mShowImageWidget(new ShowImageWidget(account, this))
@@ -95,7 +95,7 @@ void ShowImageDialog::setImageInfo(const ShowImageWidget::ImageInfo &info)
 
 void ShowImageDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowImageDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowImageDialogGroupName, QSize(800, 600));
 }
 
 void ShowImageDialog::showImages(const QByteArray &fileId, const QByteArray &roomId)

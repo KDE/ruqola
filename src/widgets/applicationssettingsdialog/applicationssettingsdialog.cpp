@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myApplicationsSettingsDialogGroupName[] = "ApplicationsSettingsDialog";
+constexpr auto myApplicationsSettingsDialogGroupName = "ApplicationsSettingsDialog"_L1;
 }
 
 ApplicationsSettingsDialog::ApplicationsSettingsDialog(RocketChatAccount *account, QWidget *parent)
@@ -52,7 +52,7 @@ void ApplicationsSettingsDialog::initialize()
 
 void ApplicationsSettingsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myApplicationsSettingsDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myApplicationsSettingsDialogGroupName, QSize(400, 300));
 }
 
 #include "moc_applicationssettingsdialog.cpp"

@@ -13,12 +13,12 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myMyAccountConfigureDialogConfigGroupName[] = "MyAccountConfigureDialog";
+constexpr auto myMyAccountConfigureDialogConfigGroupName = "MyAccountConfigureDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 MyAccountConfigureDialog::MyAccountConfigureDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mMyAccountConfigWidget(new MyAccountConfigureWidget(account, this))
@@ -58,7 +58,7 @@ void MyAccountConfigureDialog::slotAccept()
 
 void MyAccountConfigureDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myMyAccountConfigureDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myMyAccountConfigureDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_myaccountconfiguredialog.cpp"

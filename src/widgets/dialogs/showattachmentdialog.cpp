@@ -19,12 +19,12 @@
 #include <QJsonArray>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowAttachmentDialogGroupName[] = "ShowAttachmentDialog";
+constexpr auto myShowAttachmentDialogGroupName = "ShowAttachmentDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ShowAttachmentDialog::ShowAttachmentDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mShowAttachmentWidget(new ShowAttachmentWidget(account, this))
@@ -110,7 +110,7 @@ QByteArray ShowAttachmentDialog::roomId() const
 
 void ShowAttachmentDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowAttachmentDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowAttachmentDialogGroupName, QSize(800, 600));
 }
 
 void ShowAttachmentDialog::slotLoadMoreAttachment()

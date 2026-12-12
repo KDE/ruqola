@@ -16,7 +16,7 @@
 
 using namespace Qt::Literals::StringLiterals;
 
-static const char s_schemaRoomPSubscriptionsDataBase[] = "CREATE TABLE ROOMSUBSCRIPTIONS (subscriptionId TEXT PRIMARY KEY NOT NULL, roomId TEXT)";
+static constexpr auto s_schemaRoomPSubscriptionsDataBase = "CREATE TABLE ROOMSUBSCRIPTIONS (subscriptionId TEXT PRIMARY KEY NOT NULL, roomId TEXT)"_L1;
 namespace
 {
 enum class RoomSubscriptionFields {
@@ -34,7 +34,7 @@ LocalRoomSubscriptionsDatabase::~LocalRoomSubscriptionsDatabase() = default;
 
 QString LocalRoomSubscriptionsDatabase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaRoomPSubscriptionsDataBase);
+    return s_schemaRoomPSubscriptionsDataBase;
 }
 
 std::unique_ptr<QSqlTableModel> LocalRoomSubscriptionsDatabase::createRoomSubscriptionsModel(const QString &accountName) const

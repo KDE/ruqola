@@ -15,11 +15,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myDirectoryDialog[] = "DirectoryDialog";
+constexpr auto myDirectoryDialog = "DirectoryDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 DirectoryDialog::DirectoryDialog(RocketChatAccount *account, DirectoryWidget::DirectoryType type, QWidget *parent)
     : QDialog(parent)
     , mDirectoryContainerWidget(new DirectoryContainerWidget(account, type, this))
@@ -79,7 +79,7 @@ DirectoryDialog::~DirectoryDialog() = default;
 
 void DirectoryDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myDirectoryDialog), QSize(1024, 768));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myDirectoryDialog, QSize(1024, 768));
 }
 
 #include "moc_directorydialog.cpp"

@@ -25,7 +25,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myExploreDatabaseDialogConfigGroupName[] = "ExploreDatabaseDialog";
+constexpr auto myExploreDatabaseDialogConfigGroupName = "ExploreDatabaseDialog"_L1;
 }
 ExploreDatabaseDialog::ExploreDatabaseDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
@@ -100,7 +100,7 @@ ExploreDatabaseDialog::~ExploreDatabaseDialog() = default;
 
 void ExploreDatabaseDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myExploreDatabaseDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myExploreDatabaseDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_exploredatabasedialog.cpp"

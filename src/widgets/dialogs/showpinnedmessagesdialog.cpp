@@ -10,12 +10,12 @@
 
 #include <KLocalizedString>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowPinnedMessagesDialogGroupName[] = "ShowPinnedMessagesDialog";
+constexpr auto myShowPinnedMessagesDialogGroupName = "ShowPinnedMessagesDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ShowPinnedMessagesDialog::ShowPinnedMessagesDialog(RocketChatAccount *account, QWidget *parent)
     : ShowListMessageBaseDialog(account, parent)
 {
@@ -27,7 +27,7 @@ ShowPinnedMessagesDialog::~ShowPinnedMessagesDialog() = default;
 
 void ShowPinnedMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowPinnedMessagesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowPinnedMessagesDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_showpinnedmessagesdialog.cpp"

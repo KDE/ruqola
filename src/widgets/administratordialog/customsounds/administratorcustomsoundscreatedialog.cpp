@@ -11,12 +11,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigAdministratorCustomSoundsCreateDialogGroupName[] = "AdministratorCustomSoundsCreateDialog";
+constexpr auto myConfigAdministratorCustomSoundsCreateDialogGroupName = "AdministratorCustomSoundsCreateDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 AdministratorCustomSoundsCreateDialog::AdministratorCustomSoundsCreateDialog(QWidget *parent)
     : QDialog(parent)
     , mCreateWidget(new AdministratorCustomSoundsCreateWidget(this))
@@ -50,7 +50,7 @@ AdministratorCustomSoundsCreateWidget::CustomSoundInfo AdministratorCustomSounds
 
 void AdministratorCustomSoundsCreateDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigAdministratorCustomSoundsCreateDialogGroupName), QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigAdministratorCustomSoundsCreateDialogGroupName, QSize(800, 300));
 }
 
 #include "moc_administratorcustomsoundscreatedialog.cpp"

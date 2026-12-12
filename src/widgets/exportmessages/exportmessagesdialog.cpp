@@ -11,11 +11,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myExportMessagesDialogConfigGroupName[] = "ExportMessagesDialog";
+constexpr auto myExportMessagesDialogConfigGroupName = "ExportMessagesDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ExportMessagesDialog::ExportMessagesDialog(QWidget *parent)
     : QDialog(parent)
     , mExportMessagesWidget(new ExportMessagesWidget(this))
@@ -44,7 +44,7 @@ RocketChatRestApi::RoomsExportJob::RoomsExportInfo ExportMessagesDialog::roomExp
 
 void ExportMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myExportMessagesDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myExportMessagesDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_exportmessagesdialog.cpp"

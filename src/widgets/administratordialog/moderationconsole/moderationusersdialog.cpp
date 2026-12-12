@@ -17,7 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myModerationUsersDialogGroupName[] = "ModerationUsersDialog";
+constexpr auto myModerationUsersDialogGroupName = "ModerationUsersDialog"_L1;
 }
 ModerationUsersDialog::ModerationUsersDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
@@ -46,7 +46,7 @@ void ModerationUsersDialog::setModerationReportUserInfos(const ModerationReportU
 
 void ModerationUsersDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myModerationUsersDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myModerationUsersDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_moderationusersdialog.cpp"

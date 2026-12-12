@@ -35,11 +35,11 @@
 #include "configureservermcpwidget.h"
 #endif
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "ConfigureSettingsDialog";
+constexpr auto myConfigGroupName = "ConfigureSettingsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ConfigureSettingsDialog::ConfigureSettingsDialog(QWidget *parent)
     : KPageDialog(parent)
     , mConfigureAccountWidget(new ConfigureAccountWidget(this))
@@ -135,7 +135,7 @@ ConfigureSettingsDialog::~ConfigureSettingsDialog() = default;
 
 void ConfigureSettingsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigGroupName, QSize(800, 600));
 }
 
 void ConfigureSettingsDialog::slotRestoreToDefault()

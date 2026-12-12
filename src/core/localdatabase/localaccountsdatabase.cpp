@@ -16,7 +16,7 @@
 #include <QSqlTableModel>
 
 using namespace Qt::Literals::StringLiterals;
-static const char s_schemaAccountsDataBase[] = "CREATE TABLE ACCOUNT (accountName TEXT PRIMARY KEY NOT NULL, json TEXT)";
+static constexpr auto s_schemaAccountsDataBase = "CREATE TABLE ACCOUNT (accountName TEXT PRIMARY KEY NOT NULL, json TEXT)"_L1;
 namespace
 {
 enum class AccountFields {
@@ -34,7 +34,7 @@ LocalAccountsDatabase::~LocalAccountsDatabase() = default;
 
 QString LocalAccountsDatabase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaAccountsDataBase);
+    return s_schemaAccountsDataBase;
 }
 
 void LocalAccountsDatabase::updateAccount(const QString &accountName, const QByteArray &ba)

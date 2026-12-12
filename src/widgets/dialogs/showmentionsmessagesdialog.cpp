@@ -14,7 +14,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myShowMentionsMessagesDialogGroupName[] = "ShowMentionsMessagesDialog";
+constexpr auto myShowMentionsMessagesDialogGroupName = "ShowMentionsMessagesDialog"_L1;
 }
 
 ShowMentionsMessagesDialog::ShowMentionsMessagesDialog(RocketChatAccount *account, QWidget *parent)
@@ -28,7 +28,7 @@ ShowMentionsMessagesDialog::~ShowMentionsMessagesDialog() = default;
 
 void ShowMentionsMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowMentionsMessagesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowMentionsMessagesDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_showmentionsmessagesdialog.cpp"

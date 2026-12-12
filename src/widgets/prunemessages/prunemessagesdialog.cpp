@@ -14,12 +14,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myPruneMessagesDialogConfigGroupName[] = "PruneMessagesDialog";
+constexpr auto myPruneMessagesDialogConfigGroupName = "PruneMessagesDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 PruneMessagesDialog::PruneMessagesDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mPruneMessageWidget(new PruneMessagesWidget(account, this))
@@ -58,7 +58,7 @@ void PruneMessagesDialog::setRoomName(const QString &roomName)
 
 void PruneMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myPruneMessagesDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myPruneMessagesDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_prunemessagesdialog.cpp"

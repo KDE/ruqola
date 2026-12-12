@@ -15,7 +15,7 @@
 #include <QSqlTableModel>
 
 using namespace Qt::Literals::StringLiterals;
-static const char s_schemaGlobalDataBase[] = "CREATE TABLE GLOBAL (identifier TEXT PRIMARY KEY NOT NULL, timestamp INTEGER)";
+static constexpr auto s_schemaGlobalDataBase = "CREATE TABLE GLOBAL (identifier TEXT PRIMARY KEY NOT NULL, timestamp INTEGER)"_L1;
 namespace
 {
 enum class GlobalFields {
@@ -33,7 +33,7 @@ GlobalDatabase::~GlobalDatabase() = default;
 
 QString GlobalDatabase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaGlobalDataBase);
+    return s_schemaGlobalDataBase;
 }
 
 QString GlobalDatabase::generateIdentifier(const QString &accountName, const QByteArray &roomId, TimeStampType type)

@@ -103,12 +103,12 @@
 #endif
 #include "colorsandmessageviewstyle.h"
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myRuqolaMainWindowGroupName[] = "RuqolaMainWindow";
+constexpr auto myRuqolaMainWindowGroupName = "RuqolaMainWindow"_L1;
 const int ruqolaVersion = 3;
 }
-using namespace Qt::Literals::StringLiterals;
 RuqolaMainWindow::RuqolaMainWindow(const QList<KAboutRelease> &releases, QWidget *parent)
     : KXmlGuiWindow(parent)
     , mMainWidget(new RuqolaCentralWidget(releases, this))
@@ -160,7 +160,7 @@ RuqolaMainWindow::RuqolaMainWindow(const QList<KAboutRelease> &releases, QWidget
 RuqolaMainWindow::~RuqolaMainWindow()
 {
     KSharedConfig::Ptr config = KSharedConfig::openStateConfig();
-    KConfigGroup group = config->group(QLatin1StringView(myRuqolaMainWindowGroupName));
+    KConfigGroup group = config->group(myRuqolaMainWindowGroupName);
     group.writeEntry("Size", size());
 
     delete mMainWidget; // before Ruqola::destroy()
@@ -433,7 +433,7 @@ bool RuqolaMainWindow::hasBannerInfo() const
 void RuqolaMainWindow::readConfig()
 {
     KSharedConfig::Ptr config = KSharedConfig::openStateConfig();
-    const KConfigGroup group = KConfigGroup(config, QLatin1StringView(myRuqolaMainWindowGroupName));
+    const KConfigGroup group = KConfigGroup(config, myRuqolaMainWindowGroupName);
     const QSize sizeDialog = group.readEntry("Size", QSize(800, 600));
     if (sizeDialog.isValid()) {
         resize(sizeDialog);

@@ -13,11 +13,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myInviteUsersDialogGroupName[] = "InviteUsersDialog";
+constexpr auto myInviteUsersDialogGroupName = "InviteUsersDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 InviteUsersDialog::InviteUsersDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mInviteUsersWidget(new InviteUsersWidget(account, this))
@@ -55,7 +55,7 @@ void InviteUsersDialog::generateLink()
 
 void InviteUsersDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myInviteUsersDialogGroupName), QSize(300, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myInviteUsersDialogGroupName, QSize(300, 300));
 }
 
 #include "moc_inviteusersdialog.cpp"

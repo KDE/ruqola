@@ -12,11 +12,11 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigAddUsersInRoomDialogGroupName[] = "AddUsersInRoomDialog";
+constexpr auto myConfigAddUsersInRoomDialogGroupName = "AddUsersInRoomDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 AddUsersInRoomDialog::AddUsersInRoomDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mAddUsersInRoomWidget(new AddUsersInRoomWidget(account, this))
@@ -53,7 +53,7 @@ QStringList AddUsersInRoomDialog::userNames() const
 
 void AddUsersInRoomDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigAddUsersInRoomDialogGroupName), QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigAddUsersInRoomDialogGroupName, QSize(800, 300));
 }
 
 #include "moc_addusersinroomdialog.cpp"

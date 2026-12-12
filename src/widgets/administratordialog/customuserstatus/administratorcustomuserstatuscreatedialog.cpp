@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigAdministratorCustomUserStatusCreateDialogGroupName[] = "AdministratorCustomUserStatusCreateDialog";
+constexpr auto myConfigAdministratorCustomUserStatusCreateDialogGroupName = "AdministratorCustomUserStatusCreateDialog"_L1;
 }
 AdministratorCustomUserStatusCreateDialog::AdministratorCustomUserStatusCreateDialog(QWidget *parent)
     : QDialog(parent)
@@ -44,9 +44,7 @@ AdministratorCustomUserStatusCreateDialog::~AdministratorCustomUserStatusCreateD
 
 void AdministratorCustomUserStatusCreateDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this,
-                                                             QLatin1StringView(myConfigAdministratorCustomUserStatusCreateDialogGroupName),
-                                                             QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigAdministratorCustomUserStatusCreateDialogGroupName, QSize(800, 300));
 }
 
 AdministratorCustomUserStatusCreateWidget::UserStatusInfo AdministratorCustomUserStatusCreateDialog::userStatusInfo() const

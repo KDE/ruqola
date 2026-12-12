@@ -11,11 +11,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myTeamSelectDeletedRoomDialogConfigGroupName[] = "TeamSelectDeletedRoomDialog";
+constexpr auto myTeamSelectDeletedRoomDialogConfigGroupName = "TeamSelectDeletedRoomDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 TeamSelectDeletedRoomDialog::TeamSelectDeletedRoomDialog(QWidget *parent)
     : QDialog(parent)
     , mTeamSelectDeletedRoomWidget(new TeamSelectDeletedRoomWidget(this))
@@ -44,7 +44,7 @@ void TeamSelectDeletedRoomDialog::setTeamRooms(QList<TeamRoom> rooms)
 
 void TeamSelectDeletedRoomDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myTeamSelectDeletedRoomDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myTeamSelectDeletedRoomDialogConfigGroupName, QSize(400, 300));
 }
 
 QList<QByteArray> TeamSelectDeletedRoomDialog::roomsId() const

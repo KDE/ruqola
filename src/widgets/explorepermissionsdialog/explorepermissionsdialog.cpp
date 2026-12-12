@@ -11,11 +11,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myExplorePermissionDialogConfigGroupName[] = "ExplorePermissionDialog";
+constexpr auto myExplorePermissionDialogConfigGroupName = "ExplorePermissionDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ExplorePermissionsDialog::ExplorePermissionsDialog(QWidget *parent)
     : QDialog(parent)
     , mExplorePermissionWidget(new ExplorePermissionsWidget(this))
@@ -39,7 +39,7 @@ ExplorePermissionsDialog::~ExplorePermissionsDialog() = default;
 
 void ExplorePermissionsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myExplorePermissionDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myExplorePermissionDialogConfigGroupName, QSize(400, 300));
 }
 
 void ExplorePermissionsDialog::setPermissions(const QList<Permission> &permissions)

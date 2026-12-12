@@ -17,7 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myBannerInfoDialogConfigGroupName[] = "BannerInfoDialog";
+constexpr auto myBannerInfoDialogConfigGroupName = "BannerInfoDialog"_L1;
 }
 
 BannerInfoDialog::BannerInfoDialog(RocketChatAccount *account, QWidget *parent)
@@ -43,7 +43,7 @@ BannerInfoDialog::~BannerInfoDialog() = default;
 
 void BannerInfoDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myBannerInfoDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myBannerInfoDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_bannerinfodialog.cpp"

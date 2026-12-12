@@ -17,7 +17,8 @@
 #include <QSqlQuery>
 #include <QSqlTableModel>
 
-static const char s_schemaRoomDataBase[] = "CREATE TABLE ROOMS (roomId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, json TEXT)";
+using namespace Qt::Literals::StringLiterals;
+static constexpr auto s_schemaRoomDataBase = "CREATE TABLE ROOMS (roomId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, json TEXT)"_L1;
 namespace
 {
 enum class RoomFields {
@@ -27,7 +28,6 @@ enum class RoomFields {
 }; // in the same order as the table
 }
 
-using namespace Qt::Literals::StringLiterals;
 LocalRoomsDatabase::LocalRoomsDatabase()
     : LocalDatabaseBase(LocalDatabaseUtils::localRoomsDatabasePath(), LocalDatabaseBase::DatabaseType::Rooms)
 {
@@ -37,7 +37,7 @@ LocalRoomsDatabase::~LocalRoomsDatabase() = default;
 
 QString LocalRoomsDatabase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaRoomDataBase);
+    return s_schemaRoomDataBase;
 }
 
 void LocalRoomsDatabase::updateRoom(const QString &accountName, Room *room)

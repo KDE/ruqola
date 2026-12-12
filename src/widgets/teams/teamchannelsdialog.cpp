@@ -11,11 +11,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myTeamChannelsDialogConfigGroupName[] = "TeamChannelsDialog";
+constexpr auto myTeamChannelsDialogConfigGroupName = "TeamChannelsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 TeamChannelsDialog::TeamChannelsDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mTeamChannelsWidget(new TeamChannelsWidget(account, this))
@@ -43,7 +43,7 @@ void TeamChannelsDialog::setRoom(Room *room)
 
 void TeamChannelsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myTeamChannelsDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myTeamChannelsDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_teamchannelsdialog.cpp"

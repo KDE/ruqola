@@ -13,11 +13,11 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myReportUserDialogGroupName[] = "ReportUserDialog";
+constexpr auto myReportUserDialogGroupName = "ReportUserDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ReportUserDialog::ReportUserDialog(QWidget *parent)
     : QDialog(parent)
     , mReportUserWidget(new ReportUserWidget(this))
@@ -47,7 +47,7 @@ ReportUserDialog::~ReportUserDialog() = default;
 
 void ReportUserDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myReportUserDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myReportUserDialogGroupName, QSize(400, 300));
 }
 
 QString ReportUserDialog::message() const

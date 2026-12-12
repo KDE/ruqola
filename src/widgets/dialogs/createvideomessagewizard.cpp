@@ -15,11 +15,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigCreateVideoMessageWizardGroupName[] = "CreateVideoMessageWizard";
+constexpr auto myConfigCreateVideoMessageWizardGroupName = "CreateVideoMessageWizard"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 CreateVideoMessageWizard::CreateVideoMessageWizard(RocketChatAccount *account, QWidget *parent)
     : QWizard(parent)
     , mCreateVideoMessagePage(new CreateVideoMessagePage(this))
@@ -58,7 +58,7 @@ CreateVideoMessageWizard::CreateVideoMessageInfo CreateVideoMessageWizard::video
 
 void CreateVideoMessageWizard::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigCreateVideoMessageWizardGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigCreateVideoMessageWizardGroupName, QSize(800, 600));
 }
 
 CreateVideoMessagePage::CreateVideoMessagePage(QWidget *parent)

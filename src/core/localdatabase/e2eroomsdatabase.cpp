@@ -13,7 +13,8 @@
 #include <QSqlQuery>
 #include <QSqlTableModel>
 using namespace Qt::Literals::StringLiterals;
-static const char s_schemaE2ERoomsKeysStore[] = "CREATE TABLE E2EROOMSKEYS (roomKeyId TEXT PRIMARY KEY NOT NULL, encryptedPrivateKey BLOB, publicKey BLOB)";
+static constexpr auto s_schemaE2ERoomsKeysStore =
+    "CREATE TABLE E2EROOMSKEYS (roomKeyId TEXT PRIMARY KEY NOT NULL, encryptedPrivateKey BLOB, publicKey BLOB)"_L1;
 namespace
 {
 enum class E2ERoomsKeysFields {
@@ -32,7 +33,7 @@ E2ERoomsDataBase::~E2ERoomsDataBase() = default;
 
 QString E2ERoomsDataBase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaE2ERoomsKeysStore);
+    return s_schemaE2ERoomsKeysStore;
 }
 
 QString E2ERoomsDataBase::generateRoomKeyId(const QString &roomId, const QString &keyId)

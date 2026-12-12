@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myApplicationsSettingsAskApplicationDialogGroupName[] = "ApplicationsSettingsAskApplicationDialog";
+constexpr auto myApplicationsSettingsAskApplicationDialogGroupName = "ApplicationsSettingsAskApplicationDialog"_L1;
 }
 ApplicationsSettingsAskApplicationDialog::ApplicationsSettingsAskApplicationDialog(QWidget *parent)
     : QDialog(parent)
@@ -46,7 +46,7 @@ ApplicationsSettingsAskApplicationDialog::~ApplicationsSettingsAskApplicationDia
 
 void ApplicationsSettingsAskApplicationDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myApplicationsSettingsAskApplicationDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myApplicationsSettingsAskApplicationDialogGroupName, QSize(400, 300));
 }
 
 QString ApplicationsSettingsAskApplicationDialog::message() const

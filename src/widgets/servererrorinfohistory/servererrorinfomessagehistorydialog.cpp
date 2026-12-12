@@ -12,11 +12,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myServerErrorInfoMessageHistoryDialogConfigGroupName[] = "ServerErrorInfoMessageHistoryDialog";
+constexpr auto myServerErrorInfoMessageHistoryDialogConfigGroupName = "ServerErrorInfoMessageHistoryDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ServerErrorInfoMessageHistoryDialog::ServerErrorInfoMessageHistoryDialog(QWidget *parent)
     : QDialog(parent)
     , mServerErrorInfoMessageHistoryWidget(new ServerErrorInfoMessageHistoryWidget(this))
@@ -44,7 +44,7 @@ void ServerErrorInfoMessageHistoryDialog::addServerList(const QList<AccountManag
 
 void ServerErrorInfoMessageHistoryDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myServerErrorInfoMessageHistoryDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myServerErrorInfoMessageHistoryDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_servererrorinfomessagehistorydialog.cpp"

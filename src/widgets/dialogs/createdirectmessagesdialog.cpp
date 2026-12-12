@@ -16,11 +16,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigCreateDirectMessagesDialogGroupName[] = "CreateDirectMessagesDialog";
+constexpr auto myConfigCreateDirectMessagesDialogGroupName = "CreateDirectMessagesDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 CreateDirectMessagesDialog::CreateDirectMessagesDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mCreateDirectMessagesWidget(new CreateDirectMessagesWidget(account, this))
@@ -52,7 +52,7 @@ QStringList CreateDirectMessagesDialog::userNames() const
 
 void CreateDirectMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigCreateDirectMessagesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigCreateDirectMessagesDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_createdirectmessagesdialog.cpp"

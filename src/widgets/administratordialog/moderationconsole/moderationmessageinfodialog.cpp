@@ -13,11 +13,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myModerationMessageInfoDialogGroupName[] = "ModerationMessageInfoDialog";
+constexpr auto myModerationMessageInfoDialogGroupName = "ModerationMessageInfoDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ModerationMessageInfoDialog::ModerationMessageInfoDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mModerationMessageInfoWidget(new ModerationMessageInfoWidget(account, this))
@@ -45,7 +45,7 @@ void ModerationMessageInfoDialog::setReportInfos(const ModerationReportInfos &in
 
 void ModerationMessageInfoDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myModerationMessageInfoDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myModerationMessageInfoDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_moderationmessageinfodialog.cpp"

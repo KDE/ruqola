@@ -12,11 +12,11 @@
 #include <KLocalizedString>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowThreadsDialogGroupName[] = "ShowThreadsDialog";
+constexpr auto myShowThreadsDialogGroupName = "ShowThreadsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ShowThreadsDialog::ShowThreadsDialog(RocketChatAccount *account, QWidget *parent)
     : ShowListMessageBaseDialog(account, parent)
     , mShowTheadsComboBox(new ShowTheadsComboBox(this))
@@ -47,7 +47,7 @@ ShowThreadsDialog::~ShowThreadsDialog() = default;
 
 void ShowThreadsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowThreadsDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowThreadsDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_showthreadsdialog.cpp"

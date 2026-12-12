@@ -11,11 +11,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myTeamConvertToChannelDialogConfigGroupName[] = "TeamConvertToChannelDialog";
+constexpr auto myTeamConvertToChannelDialogConfigGroupName = "TeamConvertToChannelDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 TeamConvertToChannelDialog::TeamConvertToChannelDialog(QWidget *parent)
     : QDialog(parent)
     , mTeamConvertToChannelWidget(new TeamConvertToChannelWidget(this))
@@ -54,7 +54,7 @@ void TeamConvertToChannelDialog::setTeamName(const QString &name)
 
 void TeamConvertToChannelDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myTeamConvertToChannelDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myTeamConvertToChannelDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_teamconverttochanneldialog.cpp"

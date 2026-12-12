@@ -9,12 +9,12 @@
 #include "rocketchataccount.h"
 #include <KLocalizedString>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowStarredMessagesDialogGroupName[] = "ShowStarredMessagesDialog";
+constexpr auto myShowStarredMessagesDialogGroupName = "ShowStarredMessagesDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ShowStarredMessagesDialog::ShowStarredMessagesDialog(RocketChatAccount *account, QWidget *parent)
     : ShowListMessageBaseDialog(account, parent)
 {
@@ -26,7 +26,7 @@ ShowStarredMessagesDialog::~ShowStarredMessagesDialog() = default;
 
 void ShowStarredMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowStarredMessagesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowStarredMessagesDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_showstarredmessagesdialog.cpp"

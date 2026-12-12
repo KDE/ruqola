@@ -11,11 +11,11 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigAdministratorOauthEditDialogGroupName[] = "AdministratorOauthEditDialog";
+constexpr auto myConfigAdministratorOauthEditDialogGroupName = "AdministratorOauthEditDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 AdministratorOauthEditDialog::AdministratorOauthEditDialog(QWidget *parent)
     : QDialog(parent)
     , mOauthEditWidget(new AdministratorOauthEditWidget(this))
@@ -54,7 +54,7 @@ void AdministratorOauthEditDialog::setOauthInfo(const AdministratorOauthEditWidg
 
 void AdministratorOauthEditDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigAdministratorOauthEditDialogGroupName), QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigAdministratorOauthEditDialogGroupName, QSize(800, 300));
 }
 
 #include "moc_administratoroautheditdialog.cpp"

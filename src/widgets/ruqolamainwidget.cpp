@@ -34,11 +34,11 @@
 
 #include <algorithm>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myRuqolaMainWidgetGroupName[] = "RuqolaMainWidget";
+constexpr auto myRuqolaMainWidgetGroupName = "RuqolaMainWidget"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 RuqolaMainWidget::RuqolaMainWidget(QWidget *parent)
     : QWidget(parent)
     , mSplitter(new QSplitter(this))
@@ -85,7 +85,7 @@ RuqolaMainWidget::RuqolaMainWidget(QWidget *parent)
     connect(mChannelList, &ChannelListWidget::forceLineEditFocus, mRoomWidget, &RoomWidget::forceLineEditFocus);
     connect(mChannelList, &ChannelListWidget::selectMessageIdRequested, mRoomWidget, &RoomWidget::scrollToMessageId);
 
-    const KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(myRuqolaMainWidgetGroupName));
+    const KConfigGroup group(KSharedConfig::openConfig(), myRuqolaMainWidgetGroupName);
     mSplitter->restoreState(group.readEntry("SplitterSizes", QByteArray()));
     if (TextAddonsWidgets::NeedUpdateVersionUtils::checkVersion()) {
         const auto status = TextAddonsWidgets::NeedUpdateVersionUtils::obsoleteVersionStatus(QStringLiteral(RUQOLA_RELEASE_VERSION), QDate::currentDate());
@@ -100,7 +100,7 @@ RuqolaMainWidget::RuqolaMainWidget(QWidget *parent)
 
 RuqolaMainWidget::~RuqolaMainWidget()
 {
-    KConfigGroup group(KSharedConfig::openConfig(), QLatin1StringView(myRuqolaMainWidgetGroupName));
+    KConfigGroup group(KSharedConfig::openConfig(), myRuqolaMainWidgetGroupName);
     group.writeEntry("SplitterSizes", mSplitter->saveState());
     if (mCurrentRocketChatAccount) {
         mCurrentRocketChatAccount->settings()->setLastSelectedRoom(mRoomWidget->roomId());

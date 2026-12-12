@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myApplicationsSettingsApplicationsPermissionDialogGroupName[] = "ApplicationsPermissionDialog";
+constexpr auto myApplicationsSettingsApplicationsPermissionDialogGroupName = "ApplicationsPermissionDialog"_L1;
 }
 
 ApplicationsPermissionDialog::ApplicationsPermissionDialog(QWidget *parent)
@@ -48,9 +48,7 @@ void ApplicationsPermissionDialog::setApplicationPermission(const QString &desc)
 
 void ApplicationsPermissionDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this,
-                                                             QLatin1StringView(myApplicationsSettingsApplicationsPermissionDialogGroupName),
-                                                             QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myApplicationsSettingsApplicationsPermissionDialogGroupName, QSize(400, 300));
 }
 
 #include "moc_applicationspermissiondialog.cpp"

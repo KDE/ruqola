@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigCreateNewAccountDialogGroupName[] = "CreateNewAccountDialog";
+constexpr auto myConfigCreateNewAccountDialogGroupName = "CreateNewAccountDialog"_L1;
 }
 
 CreateNewServerDialog::CreateNewServerDialog(QWidget *parent)
@@ -75,7 +75,7 @@ void CreateNewServerDialog::setExistingAccountName(const QStringList &lst)
 
 void CreateNewServerDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigCreateNewAccountDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigCreateNewAccountDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_createnewserverdialog.cpp"

@@ -26,7 +26,7 @@ LocalMessageLogger::LocalMessageLogger()
 {
 }
 
-static const char s_schema[] = "CREATE TABLE LOGS (messageId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, userName TEXT, text TEXT)";
+static constexpr auto s_schema = "CREATE TABLE LOGS (messageId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, userName TEXT, text TEXT)"_L1;
 namespace
 {
 enum class LogsFields {
@@ -39,7 +39,7 @@ enum class LogsFields {
 
 QString LocalMessageLogger::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schema);
+    return s_schema;
 }
 
 void LocalMessageLogger::addMessage(const QString &accountName, const QByteArray &roomId, const Message &m)

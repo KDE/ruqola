@@ -9,11 +9,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowDebugDialogGroupName[] = "ShowDebugDialog";
+constexpr auto myShowDebugDialogGroupName = "ShowDebugDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ShowDebugDialog::ShowDebugDialog(QWidget *parent)
     : QDialog(parent)
     , mShowDebugWidget(new ShowDebugWidget(this))
@@ -41,7 +41,7 @@ void ShowDebugDialog::setPlainText(const QString &text)
 
 void ShowDebugDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowDebugDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowDebugDialogGroupName, QSize(400, 300));
 }
 
 #include "moc_showdebugdialog.cpp"

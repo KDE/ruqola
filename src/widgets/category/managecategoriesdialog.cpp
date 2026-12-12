@@ -13,7 +13,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myManageCategoriesDialogGroupName[] = "ManageCategoriesDialog";
+constexpr auto myManageCategoriesDialogGroupName = "ManageCategoriesDialog"_L1;
 }
 ManageCategoriesDialog::ManageCategoriesDialog(QWidget *parent)
     : QDialog(parent)
@@ -32,7 +32,7 @@ ManageCategoriesDialog::ManageCategoriesDialog(QWidget *parent)
     connect(button, &QDialogButtonBox::rejected, this, &ManageCategoriesDialog::reject);
     connect(button, &QDialogButtonBox::accepted, this, &ManageCategoriesDialog::accept);
 
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myManageCategoriesDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myManageCategoriesDialogGroupName, QSize(400, 300));
 }
 
 ManageCategoriesDialog::~ManageCategoriesDialog() = default;

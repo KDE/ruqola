@@ -13,7 +13,7 @@
 #include <QSqlQuery>
 #include <QSqlTableModel>
 using namespace Qt::Literals::StringLiterals;
-static const char s_schemaE2EKeyStore[] = "CREATE TABLE E2EKEYS (userId TEXT PRIMARY KEY NOT NULL, encryptedPrivateKey BLOB, publicKey BLOB)";
+static constexpr auto s_schemaE2EKeyStore = "CREATE TABLE E2EKEYS (userId TEXT PRIMARY KEY NOT NULL, encryptedPrivateKey BLOB, publicKey BLOB)"_L1;
 namespace
 {
 enum class E2EKeysFields {
@@ -32,7 +32,7 @@ E2EDataBase::~E2EDataBase() = default;
 
 QString E2EDataBase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaE2EKeyStore);
+    return s_schemaE2EKeyStore;
 }
 
 bool E2EDataBase::saveKey(const QString &accountName, const QString &userId, const QByteArray &encryptedPrivateKey, const QByteArray &publicKey)

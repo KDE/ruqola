@@ -17,7 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myAdministratorDialogGroupName[] = "AdministratorDialog";
+constexpr auto myAdministratorDialogGroupName = "AdministratorDialog"_L1;
 }
 
 AdministratorDialog::AdministratorDialog(RocketChatAccount *account, QWidget *parent)
@@ -49,7 +49,7 @@ void AdministratorDialog::initialize()
 
 void AdministratorDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myAdministratorDialogGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myAdministratorDialogGroupName, QSize(400, 300));
 }
 
 #include "moc_administratordialog.cpp"

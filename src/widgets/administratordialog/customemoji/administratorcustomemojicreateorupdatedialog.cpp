@@ -12,11 +12,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigAdministratorCustomEmojiCreateDialogGroupName[] = "AdministratorCustomEmojiCreateDialog";
+constexpr auto myConfigAdministratorCustomEmojiCreateDialogGroupName = "AdministratorCustomEmojiCreateDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 AdministratorCustomEmojiCreateOrUpdateDialog::AdministratorCustomEmojiCreateOrUpdateDialog(QWidget *parent)
     : QDialog(parent)
     , mCreateWidget(new AdministratorCustomEmojiCreateOrUpdateWidget(this))
@@ -63,7 +63,7 @@ void AdministratorCustomEmojiCreateOrUpdateDialog::setType(AdministratorCustomEm
 
 void AdministratorCustomEmojiCreateOrUpdateDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigAdministratorCustomEmojiCreateDialogGroupName), QSize(800, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigAdministratorCustomEmojiCreateDialogGroupName, QSize(800, 300));
 }
 
 #include "moc_administratorcustomemojicreateorupdatedialog.cpp"

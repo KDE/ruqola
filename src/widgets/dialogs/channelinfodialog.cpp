@@ -15,12 +15,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigChannelInfoDialogGroupName[] = "ChannelInfoDialog";
+constexpr auto myConfigChannelInfoDialogGroupName = "ChannelInfoDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ChannelInfoDialog::ChannelInfoDialog(Room *room, RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mChannelInfoWidget(new ChannelInfoWidget(room, account, this))
@@ -68,7 +68,7 @@ void ChannelInfoDialog::slotRoomNameValid(bool state)
 
 void ChannelInfoDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigChannelInfoDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigChannelInfoDialogGroupName, QSize(600, 400));
 }
 
 #include "moc_channelinfodialog.cpp"

@@ -13,11 +13,11 @@
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myExploreAppsTranslationDialogConfigGroupName[] = "ExploreAppsTranslationDialog";
+constexpr auto myExploreAppsTranslationDialogConfigGroupName = "ExploreAppsTranslationDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 ExploreAppsTranslationDialog::ExploreAppsTranslationDialog(QWidget *parent)
     : QDialog(parent)
     , mExploreAppsTranslationWidget(new ExploreAppsTranslationWidget(this))
@@ -44,14 +44,14 @@ ExploreAppsTranslationDialog::~ExploreAppsTranslationDialog()
 
 void ExploreAppsTranslationDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myExploreAppsTranslationDialogConfigGroupName), QSize(400, 300));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myExploreAppsTranslationDialogConfigGroupName));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myExploreAppsTranslationDialogConfigGroupName, QSize(400, 300));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myExploreAppsTranslationDialogConfigGroupName);
     mExploreAppsTranslationWidget->restoreState(group.readEntry("HeaderView", QByteArray()));
 }
 
 void ExploreAppsTranslationDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myExploreAppsTranslationDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myExploreAppsTranslationDialogConfigGroupName);
     group.writeEntry("HeaderView", mExploreAppsTranslationWidget->saveState());
 }
 

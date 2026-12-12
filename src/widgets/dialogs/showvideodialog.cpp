@@ -12,12 +12,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myShowVideoDialogGroupName[] = "ShowVideoDialog";
+constexpr auto myShowVideoDialogGroupName = "ShowVideoDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 ShowVideoDialog::ShowVideoDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mShowVideoWidget(new ShowVideoWidget(account, this))
@@ -51,7 +51,7 @@ void ShowVideoDialog::setVideoPath(const QString &videoPath)
 
 void ShowVideoDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myShowVideoDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myShowVideoDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_showvideodialog.cpp"

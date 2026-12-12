@@ -21,7 +21,7 @@ using namespace std::chrono_literals;
 
 namespace
 {
-const char myConfigExportDataWizardGroupName[] = "ExportDataWizard";
+constexpr auto myConfigExportDataWizardGroupName = "ExportDataWizard"_L1;
 }
 ExportDataWizard::ExportDataWizard(QWidget *parent)
     : QWizard(parent)
@@ -46,7 +46,7 @@ ExportDataWizard::~ExportDataWizard() = default;
 
 void ExportDataWizard::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigExportDataWizardGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigExportDataWizardGroupName, QSize(800, 600));
 }
 
 void ExportDataWizard::loadAccountInfo()

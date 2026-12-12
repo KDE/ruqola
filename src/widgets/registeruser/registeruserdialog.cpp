@@ -12,12 +12,12 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myRegisterUserDialogConfigGroupName[] = "RegisterUserDialog";
+constexpr auto myRegisterUserDialogConfigGroupName = "RegisterUserDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 RegisterUserDialog::RegisterUserDialog(QWidget *parent)
     : QDialog(parent)
     , mRegisterUserWidget(new RegisterUserWidget(this))
@@ -41,7 +41,7 @@ RegisterUserDialog::~RegisterUserDialog() = default;
 
 void RegisterUserDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myRegisterUserDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myRegisterUserDialogConfigGroupName, QSize(400, 300));
 }
 
 RocketChatRestApi::RegisterUserJob::RegisterUserInfo RegisterUserDialog::registerUserInfo() const

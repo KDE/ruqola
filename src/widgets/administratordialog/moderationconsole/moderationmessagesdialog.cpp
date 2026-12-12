@@ -17,7 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myModerationMessagesDialogGroupName[] = "ModerationMessagesDialog";
+constexpr auto myModerationMessagesDialogGroupName = "ModerationMessagesDialog"_L1;
 }
 ModerationMessagesDialog::ModerationMessagesDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
@@ -42,7 +42,7 @@ ModerationMessagesDialog::~ModerationMessagesDialog() = default;
 
 void ModerationMessagesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myModerationMessagesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myModerationMessagesDialogGroupName, QSize(800, 600));
 }
 
 void ModerationMessagesDialog::setModel(CommonMessageFilterProxyModel *model)

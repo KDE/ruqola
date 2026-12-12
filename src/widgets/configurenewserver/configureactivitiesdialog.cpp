@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myConfigConfigureActivitiesDialogGroupName[] = "ConfigureActivitiesDialog";
+constexpr auto myConfigConfigureActivitiesDialogGroupName = "ConfigureActivitiesDialog"_L1;
 }
 ConfigureActivitiesDialog::ConfigureActivitiesDialog(QWidget *parent)
     : QDialog(parent)
@@ -41,7 +41,7 @@ ConfigureActivitiesDialog::~ConfigureActivitiesDialog() = default;
 
 void ConfigureActivitiesDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigConfigureActivitiesDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigConfigureActivitiesDialogGroupName, QSize(800, 600));
 }
 
 AccountManager::ActivitySettings ConfigureActivitiesDialog::activitiesSettings() const

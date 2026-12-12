@@ -13,11 +13,11 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myTeamSearchRoomDialogConfigGroupName[] = "TeamSearchRoomDialog";
+constexpr auto myTeamSearchRoomDialogConfigGroupName = "TeamSearchRoomDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 TeamSearchRoomDialog::TeamSearchRoomDialog(RocketChatAccount *account, QWidget *parent)
     : QDialog(parent)
     , mTeamSearchRoomWidget(new TeamSearchRoomWidget(account, this))
@@ -49,7 +49,7 @@ QList<QByteArray> TeamSearchRoomDialog::roomIds() const
 
 void TeamSearchRoomDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myTeamSearchRoomDialogConfigGroupName), QSize(400, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myTeamSearchRoomDialogConfigGroupName, QSize(400, 300));
 }
 
 #include "moc_teamsearchroomdialog.cpp"

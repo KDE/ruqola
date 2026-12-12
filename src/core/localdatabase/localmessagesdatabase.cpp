@@ -20,7 +20,7 @@
 #include <QSqlTableModel>
 
 using namespace Qt::Literals::StringLiterals;
-static const char s_schemaMessagesDataBase[] = "CREATE TABLE MESSAGES (messageId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, json TEXT)";
+static constexpr auto s_schemaMessagesDataBase = "CREATE TABLE MESSAGES (messageId TEXT PRIMARY KEY NOT NULL, timestamp INTEGER, json TEXT)"_L1;
 namespace
 {
 enum class MessagesFields {
@@ -58,7 +58,7 @@ void LocalMessagesDatabase::deleteDatabaseFromRoomId(const QString &accountName,
 
 QString LocalMessagesDatabase::schemaDataBase() const
 {
-    return QString::fromLatin1(s_schemaMessagesDataBase);
+    return s_schemaMessagesDataBase;
 }
 
 void LocalMessagesDatabase::addMessage(const QString &accountName, const QByteArray &roomId, const Message &m)
