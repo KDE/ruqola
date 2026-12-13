@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 05:45+0100\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"PO-Revision-Date: 2026-12-12 06:21+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -3740,7 +3740,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "ახალი მომხმარებლის სტატუსის შექმნა"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -8288,10 +8288,9 @@ msgid "Quit Channel"
 msgstr "არხიდან გასვლა"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "ნებისმიერი მონიშნული გუნდი."
+msgstr "გუნდი არჩეული არაა."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format

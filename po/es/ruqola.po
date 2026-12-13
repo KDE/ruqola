@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-06 09:57+0100\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"PO-Revision-Date: 2026-12-12 22:48+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -939,35 +939,29 @@ msgid "No account found"
 msgstr "No se encontró ninguna cuenta"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:55
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing user names"
-msgstr "Nombre de usuario no encontrada."
+msgstr "Nombres de usuario no encontrados."
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Direct Messages - %1"
+#, kde-format
 msgid "Create direct message failed: %1"
-msgstr "Crear mensaje directo - %1"
+msgstr "Fallo al crear mensaje directo: %1"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create direct message job"
-msgstr "No se pudo añadir estrella a mensaje"
+msgstr "No se pudo crear el mensaje directo"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:30
-#, fuzzy, kde-format
-#| msgid "Create Discussion…"
+#, kde-format
 msgid "Create Discussion"
-msgstr "Crear discusión…"
+msgstr "Crear discusión"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Missing room identifier"
+#, kde-format
 msgid "Missing parent room identifier"
-msgstr "Identificador de sala no encontrado."
+msgstr "Identificador de sala padre no encontrado."
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
@@ -980,81 +974,65 @@ msgid "No room found with identifier \"%1\""
 msgstr "No se encontró ninguna sala con el identificador «%1»"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:74
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing discussion name"
-msgstr "Nombre de usuario no encontrada."
+msgstr "Nombre de discusión no encontrado."
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:108
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Discussion - %1"
+#, kde-format
 msgid "Create discussion failed: %1"
-msgstr "Crear discusión - %1"
+msgstr "Fallo al crear discusión: %1"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:111
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create discussion job"
-msgstr "No se pudo actualizar las preferencias de la sala"
+msgstr "No se pudo crear una discusión"
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
 msgstr "Crear sala"
 
 #: core/mcpserver/createroom/createroomtool.cpp:63
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing room name"
-msgstr "Nombre de usuario no encontrada."
+msgstr "Nombre de sala no encontrada."
 
 #: core/mcpserver/createroom/createroomtool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Create room failed: %1"
-msgstr "Búsqueda fallida: %1"
+msgstr "Fallo al crear la sala: %1"
 
 #: core/mcpserver/createroom/createroomtool.cpp:92
 #: core/mcpserver/createroom/createroomtool.cpp:103
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create room job"
-msgstr "No se pudo actualizar las preferencias de la sala"
+msgstr "No se pudo crear la sala"
 
 #: core/mcpserver/createteam/createteamtool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Team"
+#, kde-format
 msgid "Create Team"
 msgstr "Crear equipo"
 
 #: core/mcpserver/createteam/createteamtool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing team name"
-msgstr "Nombre de usuario no encontrada."
+msgstr "Nombre de equipo no encontrada."
 
 #: core/mcpserver/createteam/createteamtool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Create team failed: %1"
-msgstr "Fallo al añadir estrella a mensaje: %1"
+msgstr "Fallo al crear equipo: %1"
 
 #: core/mcpserver/createteam/createteamtool.cpp:87
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create team job"
-msgstr "No se pudo añadir estrella a mensaje"
+msgstr "No se pudo crear un equipo"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Go to Message"
+#, kde-format
 msgid "Get Message"
-msgstr "Ir al mensaje"
+msgstr "Obtener mensaje"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:54
 #: core/mcpserver/pinmessage/pinmessagetool.cpp:53
@@ -1065,22 +1043,19 @@ msgid "Missing message identifier"
 msgstr "Identificador de mensaje no encontrado"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:66
-#, fuzzy, kde-format
-#| msgid "Message not found."
+#, kde-format
 msgid "Message not found"
-msgstr "Mensaje no encontrado."
+msgstr "Mensaje no encontrado"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:92
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "Get message failed: %1"
-msgstr "Fallo al añadir estrella a mensaje: %1"
+msgstr "Fallo al obtener mensaje: %1"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:95
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to get message"
-msgstr "No se pudo fijar el mensaje"
+msgstr "No se pudo obtener el mensaje"
 
 #: core/mcpserver/getmystatus/getmystatustool.cpp:27
 #, kde-format
@@ -1202,7 +1177,7 @@ msgstr "Marcar sala como leída"
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:78
 #, kde-format
 msgid "Mark room as read failed: %1"
-msgstr "Falló marcar sala como leída: %1"
+msgstr "Fallo al marcar sala como leída: %1"
 
 #: core/mcpserver/markroomasread/markroomasreadtool.cpp:81
 #, kde-format
@@ -1230,29 +1205,24 @@ msgid "Impossible to start pin message job"
 msgstr "No se pudo fijar el mensaje"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Sound Message"
+#, kde-format
 msgid "React on Message"
-msgstr "Crear mensaje de audio"
+msgstr "Reaccionar al mensaje"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:65
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing emoji"
-msgstr "Nombre de usuario no encontrada."
+msgstr "Emoji no encontrado"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:82
-#, fuzzy, kde-format
-#| msgid "Star message failed: %1"
+#, kde-format
 msgid "React on message failed: %1"
-msgstr "Fallo al añadir estrella a mensaje: %1"
+msgstr "Fallo al reaccionar al mensaje: %1"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to start react on message job"
-msgstr "No se pudo fijar el mensaje"
+msgstr "No se pudo reaccionar al mensaje"
 
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:36
 #, kde-format
@@ -1290,10 +1260,9 @@ msgid "Invalid status"
 msgstr "Estado no válido"
 
 #: core/mcpserver/setmystatus/setmystatustool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Invalid integration"
+#, kde-format
 msgid "Invalid expiration date"
-msgstr "Integración inválida"
+msgstr "Fecha de expiración inválida"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2259,12 +2228,12 @@ msgstr "Ocultar mensajes «Cifrado desactivado»"
 #: core/model/systemmessagesmodel.cpp:57
 #, kde-format
 msgid "Hide \"Room added writing permission\" messages"
-msgstr "Ocultar mensajes «Habitación añadió permisos de escritura»"
+msgstr "Ocultar mensajes «Sala añadió permisos de escritura»"
 
 #: core/model/systemmessagesmodel.cpp:58
 #, kde-format
 msgid "Hide \"Room set read-only\" messages"
-msgstr "Ocultar mensajes «Habitación de solo lectura»"
+msgstr "Ocultar mensajes «Sala de solo lectura»"
 
 #: core/model/systemmessagesmodel.cpp:59
 #, kde-format
@@ -2279,7 +2248,7 @@ msgstr "Ocultar mensajes «Nombre permitió reacciones»"
 #: core/model/systemmessagesmodel.cpp:61
 #, kde-format
 msgid "Hide \"User Added Room to Team\" messages"
-msgstr "Ocultar mensajes «Usuario añadió habitación al equipo»"
+msgstr "Ocultar mensajes «Usuario añadió sala al equipo»"
 
 #: core/model/systemmessagesmodel.cpp:62
 #, kde-format
@@ -2294,12 +2263,12 @@ msgstr "Ocultar mensajes «Usuario convirtió canal en equipo»"
 #: core/model/systemmessagesmodel.cpp:64
 #, kde-format
 msgid "Hide \"User deleted room from Team\" messages"
-msgstr "Ocultar mensajes «Usuario borró habitación del equipo»"
+msgstr "Ocultar mensajes «Usuario borró sala del equipo»"
 
 #: core/model/systemmessagesmodel.cpp:65
 #, kde-format
 msgid "Hide \"User removed room from Team\" messages"
-msgstr "Ocultar mensajes «Usuario eliminó habitación del equipo»"
+msgstr "Ocultar mensajes «Usuario eliminó sala del equipo»"
 
 #: core/model/systemmessagesmodel.cpp:67
 #, kde-format
@@ -2545,24 +2514,21 @@ msgid "List supported MCP tools and exit."
 msgstr "Listar herramientas MCP soportadas y salir."
 
 #: core/ruqolacommandlineparser.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "List supported MCP tools and exit."
+#, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr "Listar herramientas MCP soportadas y salir."
+msgstr "Listar herramientas MCP soportadas con sus argumentos y salir."
 
 #: core/ruqolacommandlineparser.cpp:111
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "Mostrar la descripción y argumentos de la herramienta MCP y salir."
 
 #: core/ruqolacommandlineparser.cpp:112
-#, fuzzy, kde-format
-#| msgid "File Name:"
+#, kde-format
 msgid "Tool Name"
-msgstr "Nombre del archivo:"
+msgstr "Nombre de la herramienta"
 
 #: core/ruqolacommandlineparser.cpp:115
 #, kde-format
@@ -2571,10 +2537,9 @@ msgid "Replace an existing instance."
 msgstr "Remplazar una instancia existente."
 
 #: core/ruqolacommandlineparser.cpp:130
-#, fuzzy, kde-format
-#| msgid "List Rooms"
+#, kde-format
 msgid "List of Tools:"
-msgstr "Listar salas"
+msgstr "Lista de herramientas:"
 
 #: core/timestamp/timestampinmessagesconverter.cpp:57
 #, kde-format
@@ -2655,11 +2620,9 @@ msgid "Bot"
 msgstr "Robot"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Fallo: %1"
+msgstr "Hasta: %1"
 
 #: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
@@ -3397,8 +3360,8 @@ msgid ""
 "The required \\\"roomId\\\" or \\\"roomName\\\" param provided does not "
 "match any channel"
 msgstr ""
-"Los parámetros proporcionados «idDeHabitación» o «nombreDeHabitación» no "
-"concuerdan con ningún canal"
+"Los parámetros proporcionados «idDeSala» o «nombreDeSala» no concuerdan con "
+"ningún canal"
 
 #: rocketchatrestapi-qt/restapiabstractjob.cpp:374
 msgid "A role with this name already exists"
@@ -3789,7 +3752,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "Crear nuevo estado de usuario"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -4094,19 +4057,16 @@ msgid "Delete All Messages"
 msgstr "Borrar todos los mensajes"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:64
-#, fuzzy, kde-format
-#| msgid "No user found"
+#, kde-format
 msgid "No reported user found"
-msgstr "No se encontró ningún usuario"
+msgstr "No se encontró ningún usuario reportado"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:69
-#, fuzzy, kde-format
-#| msgid "%1 user (Total: %2)"
-#| msgid_plural "%1 users (Total: %2)"
+#, kde-format
 msgid "%1 reported user (Total: %2)"
 msgid_plural "%1 reported users (Total: %2)"
-msgstr[0] "%1 usuario (Total: %2)"
-msgstr[1] "%1 usuarios (Total: %2)"
+msgstr[0] "%1 usuario reportado (Total: %2)"
+msgstr[1] "%1 usuarios reportados (Total: %2)"
 
 #: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:137
 #, kde-format
@@ -4518,7 +4478,7 @@ msgstr "Buscar salas"
 #: widgets/administratordialog/rooms/administratorroomswidget.cpp:79
 #, kde-format
 msgid "No room found"
-msgstr "No se encontró ninguna habitación"
+msgstr "No se encontró ninguna sala"
 
 #: widgets/administratordialog/rooms/administratorroomswidget.cpp:84
 #: widgets/directory/directorywidget.cpp:205
@@ -7851,7 +7811,7 @@ msgstr "Abrir siempre en una nueva ventana"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable room name hash"
-msgstr "Activar resumen criptográfico del nombre de la habitación"
+msgstr "Activar resumen criptográfico del nombre de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:28
 #, kde-format
@@ -7897,12 +7857,12 @@ msgstr "Secreto compartido"
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:65
 #, kde-format
 msgid "URL room prefix"
-msgstr "Prefijo de la URL de la habitación"
+msgstr "Prefijo de la URL de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:68
 #, kde-format
 msgid "URL room suffix"
-msgstr "Sufijo de la URL de la habitación"
+msgstr "Sufijo de la URL de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:71
 #, kde-format
@@ -8292,16 +8252,13 @@ msgstr "Eliminar categoría"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgid "Team already exists."
+#, kde-format
 msgid "This name %1 already exists."
-msgstr "El equipo ya existe"
+msgstr "Este nombre «%1» ya existe"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Category"
+#, kde-format
 msgctxt "@title:window"
 msgid "Category"
 msgstr "Categoría"
@@ -8384,10 +8341,9 @@ msgid "Quit Channel"
 msgstr "Salir del canal"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "Cualquier equipo seleccionado."
+msgstr "Ningún equipo seleccionado."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format
@@ -10149,7 +10105,7 @@ msgstr "Abrir mensaje privado…"
 #: widgets/directory/directorywidget.cpp:189
 #, kde-format
 msgid "No Room found"
-msgstr "No se encontró ninguna habitación"
+msgstr "No se encontró ninguna sala"
 
 #: widgets/directory/directorywidget.cpp:191
 #: widgets/room/usersinroomwidget.cpp:179
@@ -10668,11 +10624,9 @@ msgid "Do Not Clear"
 msgstr "No limpiar"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 minuto"
+msgstr "30 minutos"
 
 #: widgets/misc/clearaftercombobox.cpp:27
 #, kde-format
@@ -10680,10 +10634,9 @@ msgid "1 Hour"
 msgstr "1 hora"
 
 #: widgets/misc/clearaftercombobox.cpp:28
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Personalizado"
+msgstr "Personalizado…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10757,10 +10710,9 @@ msgid "Message Status:"
 msgstr "Estado del mensaje:"
 
 #: widgets/misc/modifystatuswidget.cpp:49
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Texto de estado:"
+msgstr "Limpiar estado después de:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format

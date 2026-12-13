@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -898,10 +898,9 @@ msgid "Misc"
 msgstr "Rôzne"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:28
-#, fuzzy, kde-format
-#| msgid "Create Direct Messages…"
+#, kde-format
 msgid "Create Direct Message"
-msgstr "Vytvoriť priame správy…"
+msgstr "Vytvoriť priamu správu"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:46
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:54
@@ -931,35 +930,29 @@ msgid "No account found"
 msgstr "Nenašiel sa žiadny účet"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:55
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing user names"
-msgstr "Chýba meno používateľa"
+msgstr "Chýbajú mená používateľov"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Direct Messages - %1"
+#, kde-format
 msgid "Create direct message failed: %1"
-msgstr "Create Direct Messages - %1"
+msgstr "Vytvorenie priamej správy zlyhalo: %1"
 
 #: core/mcpserver/createdirectmessage/createdirectmessagetool.cpp:73
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create direct message job"
-msgstr "Nie je možné spustiť úlohu označenia správy hviezdičkou"
+msgstr "Nie je možné spustiť úlohu vytvorenia priamej správy"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:30
-#, fuzzy, kde-format
-#| msgid "Create Discussion…"
+#, kde-format
 msgid "Create Discussion"
-msgstr "Vytvoriť diskusiu…"
+msgstr "Vytvoriť diskusiu"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Missing room identifier"
+#, kde-format
 msgid "Missing parent room identifier"
-msgstr "Chýba identifikátor miestnosti"
+msgstr "Chýba identifikátor nadradenej miestnosti"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:69
 #: core/mcpserver/getroominfo/getroominfotool.cpp:54
@@ -972,74 +965,60 @@ msgid "No room found with identifier \"%1\""
 msgstr "Nenašla sa žiadna miestnosť s identifikátorom „%1“"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:74
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing discussion name"
-msgstr "Chýba meno používateľa"
+msgstr "Chýba názov diskusie"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:108
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Discussion - %1"
+#, kde-format
 msgid "Create discussion failed: %1"
-msgstr "Create Discussion - %1"
+msgstr "Vytvorenie diskusie zlyhalo: %1"
 
 #: core/mcpserver/creatediscussion/creatediscussiontool.cpp:111
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create discussion job"
-msgstr "Nie je možné spustiť úlohu aktualizácie nastavení miestnosti"
+msgstr "Nie je možné spustiť úlohu vytvorenia diskusie"
 
 #: core/mcpserver/createroom/createroomtool.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Create Room"
+#, kde-format
 msgid "Create Room"
-msgstr "Vytvoriť miestnosť"
+msgstr "Vytvoriť novú miestnosť"
 
 #: core/mcpserver/createroom/createroomtool.cpp:63
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing room name"
-msgstr "Chýba meno používateľa"
+msgstr "Chýba názov miestnosti"
 
 #: core/mcpserver/createroom/createroomtool.cpp:79
-#, fuzzy, kde-format
-#| msgid "Search failed: %1"
+#, kde-format
 msgid "Create room failed: %1"
-msgstr "Hľadanie zlyhalo: %1"
+msgstr "Vytvorenie miestnosti zlyhalo: %1"
 
 #: core/mcpserver/createroom/createroomtool.cpp:92
 #: core/mcpserver/createroom/createroomtool.cpp:103
-#, fuzzy, kde-format
-#| msgid "Impossible to start update room settings job"
+#, kde-format
 msgid "Impossible to start create room job"
-msgstr "Nie je možné spustiť úlohu aktualizácie nastavení miestnosti"
+msgstr "Nie je možné spustiť úlohu vytvorenia miestnosti"
 
 #: core/mcpserver/createteam/createteamtool.cpp:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Team"
+#, kde-format
 msgid "Create Team"
 msgstr "Opustiť kanál"
 
 #: core/mcpserver/createteam/createteamtool.cpp:62
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing team name"
-msgstr "Chýba meno používateľa"
+msgstr "Chýba názov tímu"
 
 #: core/mcpserver/createteam/createteamtool.cpp:84
-#, fuzzy, kde-format
-#| msgid "Get message failed: %1"
+#, kde-format
 msgid "Create team failed: %1"
-msgstr "Získanie správy zlyhalo: %1"
+msgstr "Vytvorenie tímu zlyhalo: %1"
 
 #: core/mcpserver/createteam/createteamtool.cpp:87
-#, fuzzy, kde-format
-#| msgid "Impossible to start star message job"
+#, kde-format
 msgid "Impossible to start create team job"
-msgstr "Nie je možné spustiť úlohu označenia správy hviezdičkou"
+msgstr "Nie je možné spustiť úlohu vytvorenia tímu"
 
 #: core/mcpserver/getmessage/getmessagetool.cpp:29
 #, kde-format
@@ -1217,29 +1196,24 @@ msgid "Impossible to start pin message job"
 msgstr "Nie je možné spustiť úlohu pripnutia správy"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Create Sound Message"
+#, kde-format
 msgid "React on Message"
-msgstr "Vytvoriť zvukovú správu"
+msgstr "Reagovať na správu"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:65
-#, fuzzy, kde-format
-#| msgid "Missing user name"
+#, kde-format
 msgid "Missing emoji"
-msgstr "Chýba meno používateľa"
+msgstr "Chýba emoji"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:82
-#, fuzzy, kde-format
-#| msgid "Get message failed: %1"
+#, kde-format
 msgid "React on message failed: %1"
-msgstr "Získanie správy zlyhalo: %1"
+msgstr "Reakcia na správu zlyhala: %1"
 
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:85
-#, fuzzy, kde-format
-#| msgid "Impossible to start pin message job"
+#, kde-format
 msgid "Impossible to start react on message job"
-msgstr "Nie je možné spustiť úlohu pripnutia správy"
+msgstr "Nie je možné spustiť úlohu reakcie na správu"
 
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:36
 #, kde-format
@@ -1277,10 +1251,9 @@ msgid "Invalid status"
 msgstr "Neplatný stav"
 
 #: core/mcpserver/setmystatus/setmystatustool.cpp:64
-#, fuzzy, kde-format
-#| msgid "Invalid integration"
+#, kde-format
 msgid "Invalid expiration date"
-msgstr "Invalid integration"
+msgstr "Neplatný dátum vypršania platnosti"
 
 #: core/mcpserver/starmessage/starmessagetool.cpp:27
 #, kde-format
@@ -2535,37 +2508,35 @@ msgstr "Vyčistiť databázu (Používajte opatrne)"
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools and exit."
-msgstr ""
+msgstr "Vypísať podporované nástroje MCP a skončiť."
 
 #: core/ruqolacommandlineparser.cpp:107
 #, kde-format
 msgctxt "@info:shell"
 msgid "List supported MCP tools with their arguments and exit."
-msgstr ""
+msgstr "Vypísať podporované nástroje MCP s ich argumentmi a skončiť."
 
 #: core/ruqolacommandlineparser.cpp:111
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "Zobraziť popis a argumenty zadaného nástroja MCP a skončiť."
 
 #: core/ruqolacommandlineparser.cpp:112
-#, fuzzy, kde-format
-#| msgid "File Name:"
+#, kde-format
 msgid "Tool Name"
-msgstr "File Name:"
+msgstr "Názov nástroja"
 
 #: core/ruqolacommandlineparser.cpp:115
 #, kde-format
 msgctxt "@info:shell"
 msgid "Replace an existing instance."
-msgstr ""
+msgstr "Nahradiť existujúcu inštanciu."
 
 #: core/ruqolacommandlineparser.cpp:130
-#, fuzzy, kde-format
-#| msgid "List Rooms"
+#, kde-format
 msgid "List of Tools:"
-msgstr "Zoznam miestností"
+msgstr "Zoznam nástrojov:"
 
 #: core/timestamp/timestampinmessagesconverter.cpp:57
 #, kde-format
@@ -2652,11 +2623,9 @@ msgid "Bot"
 msgstr "Bot"
 
 #: core/user.cpp:408
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Failed: %1"
+#, kde-format
 msgid "Until: %1"
-msgstr "Zlyhalo: %1"
+msgstr "Do: %1"
 
 #: core/utils.cpp:128 core/utils.cpp:403
 #, kde-format
@@ -3775,7 +3744,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "Vytvoriť nový stav používateľa"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -8238,16 +8207,13 @@ msgstr "Odstrániť kategóriu"
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgid "Team already exists."
+#, kde-format
 msgid "This name %1 already exists."
-msgstr "Team already exists."
+msgstr "Názov %1 už existuje."
 
 #: widgets/category/managecategorieswidget.cpp:150
 #: widgets/category/managecategorieswidget.cpp:180
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Category"
+#, kde-format
 msgctxt "@title:window"
 msgid "Category"
 msgstr "Kategória"
@@ -8330,10 +8296,9 @@ msgid "Quit Channel"
 msgstr "Opustiť kanál"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "Any team selected."
+msgstr "Nie je vybraný žiadny tím."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format
@@ -10611,25 +10576,22 @@ msgstr "Decrease Font"
 #: widgets/misc/clearaftercombobox.cpp:25
 #, kde-format
 msgid "Do Not Clear"
-msgstr ""
+msgstr "Nevymazávať"
 
 #: widgets/misc/clearaftercombobox.cpp:26
-#, fuzzy, kde-format
-#| msgid "%1 minute"
-#| msgid_plural "%1 minutes"
+#, kde-format
 msgid "30 Minutes"
-msgstr "%1 minúta"
+msgstr "30 minút"
 
 #: widgets/misc/clearaftercombobox.cpp:27
 #, kde-format
 msgid "1 Hour"
-msgstr ""
+msgstr "1 hodina"
 
 #: widgets/misc/clearaftercombobox.cpp:28
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgid "Custom…"
-msgstr "Vlastné"
+msgstr "Vlastné…"
 
 #: widgets/misc/clickablewidget.cpp:76
 #, kde-format
@@ -10703,10 +10665,9 @@ msgid "Message Status:"
 msgstr "Stav správy:"
 
 #: widgets/misc/modifystatuswidget.cpp:49
-#, fuzzy, kde-format
-#| msgid "Status text:"
+#, kde-format
 msgid "Clear Status After:"
-msgstr "Stav:"
+msgstr "Vymazať stav po:"
 
 #: widgets/misc/passwordconfirmwidget.cpp:24
 #, kde-format

@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 09:31+0200\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"PO-Revision-Date: 2026-12-12 11:09+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -3785,7 +3785,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "Створення запису стану користувача"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -8386,8 +8386,7 @@ msgid "Quit Channel"
 msgstr "Вийти з каналу"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
 msgstr "Не вибрано жодної команди."
 

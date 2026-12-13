@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 10:05+0100\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"PO-Revision-Date: 2026-12-12 11:10+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: apps/main.cpp:64
 #, kde-format
@@ -3753,7 +3753,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "Crea un estat nou d'usuari"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -8338,10 +8338,9 @@ msgid "Quit Channel"
 msgstr "Surt del canal"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "Qualsevol equip seleccionat."
+msgstr "No s'ha seleccionat cap equip."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format

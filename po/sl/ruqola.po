@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 06:39+0100\n"
+"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"PO-Revision-Date: 2026-12-12 11:12+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -3766,7 +3766,7 @@ msgctxt "@title:window"
 msgid "Create New User Status"
 msgstr "Ustvari novo stanje uporabnika"
 
-#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:60
+#: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatedialog.cpp:58
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User Status"
@@ -8329,10 +8329,9 @@ msgid "Quit Channel"
 msgstr "Zapusti kanal"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "Katerakoli izbrana ekipa."
+msgstr "Ni izbrane nobene ekipe."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format
