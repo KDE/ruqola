@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 03:39+0000\n"
-"PO-Revision-Date: 2026-10-25 00:36+0100\n"
+"PO-Revision-Date: 2026-12-12 22:46+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1693,12 +1693,12 @@ msgstr "Ocultar mensajes «Cifrado desactivado»"
 #: core/model/systemmessagesmodel.cpp:57
 #, kde-format
 msgid "Hide \"Room added writing permission\" messages"
-msgstr "Ocultar mensajes «Habitación añadió permisos de escritura»"
+msgstr "Ocultar mensajes «Sala añadió permisos de escritura»"
 
 #: core/model/systemmessagesmodel.cpp:58
 #, kde-format
 msgid "Hide \"Room set read-only\" messages"
-msgstr "Ocultar mensajes «Habitación de solo lectura»"
+msgstr "Ocultar mensajes «Sala de solo lectura»"
 
 #: core/model/systemmessagesmodel.cpp:59
 #, kde-format
@@ -1713,7 +1713,7 @@ msgstr "Ocultar mensajes «Nombre permitió reacciones»"
 #: core/model/systemmessagesmodel.cpp:61
 #, kde-format
 msgid "Hide \"User Added Room to Team\" messages"
-msgstr "Ocultar mensajes «Usuario añadió habitación al equipo»"
+msgstr "Ocultar mensajes «Usuario añadió sala al equipo»"
 
 #: core/model/systemmessagesmodel.cpp:62
 #, kde-format
@@ -1728,12 +1728,12 @@ msgstr "Ocultar mensajes «Usuario convirtió canal en equipo»"
 #: core/model/systemmessagesmodel.cpp:64
 #, kde-format
 msgid "Hide \"User deleted room from Team\" messages"
-msgstr "Ocultar mensajes «Usuario borró habitación del equipo»"
+msgstr "Ocultar mensajes «Usuario borró sala del equipo»"
 
 #: core/model/systemmessagesmodel.cpp:65
 #, kde-format
 msgid "Hide \"User removed room from Team\" messages"
-msgstr "Ocultar mensajes «Usuario eliminó habitación del equipo»"
+msgstr "Ocultar mensajes «Usuario eliminó sala del equipo»"
 
 #: core/model/systemmessagesmodel.cpp:67
 #, kde-format
@@ -2800,8 +2800,8 @@ msgid ""
 "The required \\\"roomId\\\" or \\\"roomName\\\" param provided does not "
 "match any channel"
 msgstr ""
-"Los parámetros proporcionados «idDeHabitación» o «nombreDeHabitación» no "
-"concuerdan con ningún canal"
+"Los parámetros proporcionados «idDeSala» o «nombreDeSala» no concuerdan con "
+"ningún canal"
 
 #: rocketchatrestapi-qt/restapiabstractjob.cpp:365
 msgid "A role with this name already exists"
@@ -3916,7 +3916,7 @@ msgstr "Buscar salas"
 #: widgets/administratordialog/rooms/administratorroomswidget.cpp:79
 #, kde-format
 msgid "No room found"
-msgstr "No se encontró ninguna habitación"
+msgstr "No se encontró ninguna sala"
 
 #: widgets/administratordialog/rooms/administratorroomswidget.cpp:84
 #: widgets/directory/directorywidget.cpp:206
@@ -7158,7 +7158,7 @@ msgstr "Abrir siempre en una nueva ventana"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable room name hash"
-msgstr "Activar resumen criptográfico del nombre de la habitación"
+msgstr "Activar resumen criptográfico del nombre de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:28
 #, kde-format
@@ -7204,12 +7204,12 @@ msgstr "Secreto compartido"
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:65
 #, kde-format
 msgid "URL room prefix"
-msgstr "Prefijo de la URL de la habitación"
+msgstr "Prefijo de la URL de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:68
 #, kde-format
 msgid "URL room suffix"
-msgstr "Sufijo de la URL de la habitación"
+msgstr "Sufijo de la URL de la sala"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:71
 #, kde-format
@@ -9371,7 +9371,7 @@ msgstr "Abrir mensaje privado…"
 #: widgets/directory/directorywidget.cpp:190
 #, kde-format
 msgid "No Room found"
-msgstr "No se encontró ninguna habitación"
+msgstr "No se encontró ninguna sala"
 
 #: widgets/directory/directorywidget.cpp:192
 #: widgets/room/usersinroomwidget.cpp:179
