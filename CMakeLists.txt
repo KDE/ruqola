@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2020-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 
-cmake_minimum_required(VERSION 3.29)
+cmake_minimum_required(VERSION 3.30)
 set(RUQOLA_VERSION "2.9.41")
 # TODO: update it in each release version
 set(RUQOLA_RELEASE_VERSION "27.01.30") # yy.MM.dd
@@ -11,7 +11,7 @@ set(RUQOLA_STABLE_VERSION false)
 
 project(Ruqola VERSION ${RUQOLA_VERSION})
 set(QT_REQUIRED_VERSION "6.10.0")
-set(KF_MIN_VERSION "6.30.0")
+set(KF_MIN_VERSION "6.31.0")
 # Do NOT add quote
 set(RUQOLA_DEV_VERSION alpha)
 
