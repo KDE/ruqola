@@ -2622,10 +2622,9 @@ msgid "Show the description and arguments of the given MCP tool and exit."
 msgstr ""
 
 #: core/ruqolacommandlineparser.cpp:112
-#, fuzzy, kde-format
-#| msgid "File Name:"
+#, kde-format
 msgid "Tool Name"
-msgstr "Název souboru:"
+msgstr "Název nástroje"
 
 #: core/ruqolacommandlineparser.cpp:115
 #, kde-format
