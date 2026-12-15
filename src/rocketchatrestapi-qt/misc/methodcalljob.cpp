@@ -48,6 +48,18 @@ void MethodCallJob::onPostRequestResponse(const QString &replyErrorString, const
         }
         Q_EMIT methodCallDone(obj);
     } else {
+        // Recent Rocket.Chat servers (seen with 8.5) report a method which throws server-side with HTTP 400 and
+        // "success": false, but the envelope still carries the method reply (with its "error" object,
+        // e.g. totp-required). Hand it over as a method reply so callers can decode it.
+        const QJsonObject obj = QJsonDocument::fromJson(replyObject["message"_L1].toString().toUtf8()).object();
+        if (const QJsonValue errorValue = obj["error"_L1]; errorValue.isObject()) {
+            const QJsonObject errorObject = errorValue.toObject();
+            qCWarning(ROCKETCHATQTRESTAPI_LOG) << "MethodCallJob: method" << mMethodCallJobInfo.methodName << "failed:" << errorObject;
+            addLoggerWarning("MethodCallJob: method failed: "_ba + QJsonDocument(errorObject).toJson(QJsonDocument::Indented));
+            Q_EMIT methodCallFailed(errorObject);
+            Q_EMIT methodCallDone(obj);
+            return;
+        }
         emitFailedMessage(replyErrorString, replyObject);
         addLoggerWarning("MethodCallJob: Problem: "_ba + replyJson.toJson(QJsonDocument::Indented));
     }

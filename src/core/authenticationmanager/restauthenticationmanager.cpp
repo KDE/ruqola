@@ -53,7 +53,7 @@ void RESTAuthenticationManager::callLoginImpl(const QJsonArray &params, Authenti
         processMethodResponseImpl(replyObject, method);
     });
     // The HTTP request itself failing is mutually exclusive with methodCallDone: onPostRequestResponse()
-    // only reaches emitFailedMessage() when the envelope reports no success, and then no method reply exists.
+    // only reaches emitFailedMessage() when the envelope carries no method reply.
     connect(job, &RocketChatRestApi::RestApiAbstractJob::failed, this, [this, method](const QString &serverErrorStr, const QString &descriptionError) {
         qCWarning(RUQOLA_RESTAPI_AUTH_LOG) << "MethodCallJob failed:" << serverErrorStr << descriptionError;
         processMethodRequestFailed(method);
