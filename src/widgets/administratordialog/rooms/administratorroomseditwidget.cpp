@@ -40,6 +40,7 @@ AdministratorRoomsEditWidget::AdministratorRoomsEditWidget(QWidget *parent)
     mainLayout->addWidget(mRoomAvatarWidget);
 
     mOwnerName->setObjectName(u"mOwnerName"_s);
+    mOwnerName->setTextFormat(Qt::PlainText);
     mainLayout->addRow(i18n("Room's Creator:"), mOwnerName);
 
     mLineEdit->setObjectName(u"mLineEdit"_s);

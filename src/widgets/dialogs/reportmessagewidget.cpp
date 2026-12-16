@@ -23,6 +23,7 @@ ReportMessageWidget::ReportMessageWidget(QWidget *parent)
     mainLayout->setContentsMargins({});
 
     mMessagePreview->setObjectName(u"mMessagePreview"_s);
+    mMessagePreview->setTextFormat(Qt::PlainText);
     mMessagePreview->setWordWrap(true);
     QFont messagePreviewFont = mMessagePreview->font();
     messagePreviewFont.setBold(true);

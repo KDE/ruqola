@@ -25,6 +25,7 @@ UploadFileProgressStatusWidget::UploadFileProgressStatusWidget(QWidget *parent)
     hboxLayout->setContentsMargins({});
 
     mFileName->setObjectName(u"mFileName"_s);
+    mFileName->setTextFormat(Qt::PlainText);
     hboxLayout->addWidget(mFileName);
 
     mProgressBar->setObjectName(u"mProgressBar"_s);

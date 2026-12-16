@@ -20,6 +20,7 @@ ActionElementWidget::ActionElementWidget(QWidget *widget, const QByteArray &acti
     mainLayout->addWidget(widget);
 
     mainLayout->addWidget(mErrorLabel);
+    mErrorLabel->setTextFormat(Qt::PlainText);
     // Hide by default
     mErrorLabel->setVisible(false);
     QPalette pal = mErrorLabel->palette();

@@ -22,6 +22,7 @@ ChannelSearchNameLineResultWidget::ChannelSearchNameLineResultWidget(QWidget *pa
     mainLayout->setContentsMargins({});
 
     mLabel->setObjectName(u"mLabel"_s);
+    mLabel->setTextFormat(Qt::PlainText);
     mainLayout->addWidget(mLabel);
 
     mClearToolButton->setObjectName(u"mClearToolButton"_s);

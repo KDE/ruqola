@@ -68,6 +68,7 @@ SearchMessageWidget::SearchMessageWidget(RocketChatAccount *account, QWidget *pa
                                                   "Expression</a>. e.g. <code>/^text$/i</code>"),
                                              this);
     labelRegularExpression->setObjectName(u"labelRegularExpression"_s);
+    labelRegularExpression->setTextFormat(Qt::RichText);
     labelRegularExpression->setOpenExternalLinks(true);
 
     QFont font = labelRegularExpression->font();

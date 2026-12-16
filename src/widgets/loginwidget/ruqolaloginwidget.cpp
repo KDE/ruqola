@@ -75,6 +75,7 @@ RuqolaLoginWidget::RuqolaLoginWidget(QWidget *parent)
     mBusyIndicatorWidget->hide();
 
     mFailedError->setObjectName(u"mFailedError"_s);
+    mFailedError->setTextFormat(Qt::PlainText);
     QPalette pal = mFailedError->palette();
     pal.setColor(foregroundRole(), ColorsAndMessageViewStyle::self().schemeView().foreground(KColorScheme::NegativeText).color());
     mFailedError->setPalette(pal);

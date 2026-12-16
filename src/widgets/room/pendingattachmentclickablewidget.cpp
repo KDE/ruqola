@@ -46,6 +46,7 @@ PendingAttachmentClickableWidget::PendingAttachmentClickableWidget(QWidget *pare
     mainLayout->addLayout(vboxLayout);
 
     mNameLabel->setObjectName(u"nameLabel"_s);
+    mNameLabel->setTextFormat(Qt::PlainText);
     vboxLayout->addWidget(mNameLabel);
 
     mSizeLabel->setObjectName(u"sizeLabel"_s);

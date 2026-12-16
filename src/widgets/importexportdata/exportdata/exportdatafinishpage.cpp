@@ -28,6 +28,7 @@ ExportDataFinishPage::ExportDataFinishPage(QWidget *parent)
     mainLayout->setContentsMargins({});
 
     mInfos->setObjectName(u"mInfos"_s);
+    mInfos->setTextFormat(Qt::PlainText);
     mainLayout->addWidget(mInfos);
     mInfos->setVisible(false);
 

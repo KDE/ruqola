@@ -27,6 +27,7 @@ ClickableWidget::ClickableWidget(const QString &userName, QWidget *parent)
     mainLayout->addWidget(mUserPixmap);
 
     mLabel->setObjectName(u"mUserLabel"_s);
+    mLabel->setTextFormat(Qt::PlainText);
     mainLayout->addWidget(mLabel);
 
     mClickableLabel->setObjectName(u"mClickableLabel"_s);

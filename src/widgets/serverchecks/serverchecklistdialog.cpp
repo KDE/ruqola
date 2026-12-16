@@ -45,6 +45,7 @@ ServerCheckListDialog::ServerCheckListDialog(RocketChatAccount *account, const Q
                                        "removed afterwards, so pick a scratch channel first."),
                                   this);
     explanation->setObjectName(u"explanation"_s);
+    explanation->setTextFormat(Qt::RichText);
     explanation->setWordWrap(true);
     mainLayout->addWidget(explanation);
 

@@ -37,6 +37,7 @@ ExplorePermissionsWidget::ExplorePermissionsWidget(QWidget *parent)
     mainLayout->setContentsMargins({});
 
     mOwnRoles->setObjectName(u"mOwnRoles"_s);
+    mOwnRoles->setTextFormat(Qt::RichText);
     mSearchLineWidget->setObjectName(u"mSearchLineWidget"_s);
     mSearchLineWidget->setPlaceholderText(i18nc("@info:placeholder", "Search permissions…"));
     KLineEditEventHandler::catchReturnKey(mSearchLineWidget);

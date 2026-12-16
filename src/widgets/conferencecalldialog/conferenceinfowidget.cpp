@@ -40,7 +40,8 @@ void ConferenceInfoWidget::initializeInfo()
         VideoConferenceInfo videoInfo;
         videoInfo.parse(obj);
         auto meetingUrlLabel = new QLabel(this);
-        meetingUrlLabel->setText(u"<a href=\"%1\">%1</a>"_s.arg(videoInfo.url()));
+        meetingUrlLabel->setTextFormat(Qt::RichText);
+        meetingUrlLabel->setText(u"<a href=\"%1\">%1</a>"_s.arg(videoInfo.url().toHtmlEscaped()));
         meetingUrlLabel->setTextInteractionFlags(Qt::TextSelectableByMouse | Qt::LinksAccessibleByMouse);
         meetingUrlLabel->setOpenExternalLinks(true);
 

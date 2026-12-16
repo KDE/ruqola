@@ -97,6 +97,7 @@ void DirectChannelInfoWidget::setUser(const User &user)
     f.setBold(true);
     if (!name.isEmpty()) {
         auto nameLabel = new QLabel(this);
+        nameLabel->setTextFormat(Qt::PlainText);
 
         nameLabel->setText(name);
         nameLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
@@ -108,6 +109,7 @@ void DirectChannelInfoWidget::setUser(const User &user)
     const QString userName = user.userName();
     if (!userName.isEmpty()) {
         auto userNameLabel = new QLabel(userName, this);
+        userNameLabel->setTextFormat(Qt::PlainText);
         userNameLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
         auto label = new QLabel(i18n("Username:"), this);
         label->setFont(f);
@@ -123,6 +125,7 @@ void DirectChannelInfoWidget::setUser(const User &user)
     const QString statusText = user.statusText();
     if (!statusText.isEmpty()) {
         auto customStatusLabel = new QLabel(statusText, this);
+        customStatusLabel->setTextFormat(Qt::PlainText);
         customStatusLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
         auto customStatuslabel = new QLabel(i18n("Custom Status:"), this);
         customStatuslabel->setFont(f);
@@ -131,6 +134,7 @@ void DirectChannelInfoWidget::setUser(const User &user)
 
     if (const QString bio = user.bio(); !bio.isEmpty()) {
         auto bioUserLabel = new QLabel(bio, this);
+        bioUserLabel->setTextFormat(Qt::PlainText);
         bioUserLabel->setTextInteractionFlags(Qt::TextBrowserInteraction);
         auto bioLabel = new QLabel(i18n("Bio:"), this);
         bioLabel->setFont(f);
