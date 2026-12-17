@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -525,7 +525,7 @@ msgid "A one-time password is required to complete the login procedure."
 msgstr "Unufoja pasvorto estas postulata por plenumi la ensaluta proceduro."
 
 #: core/authenticationmanager.cpp:104
-#: widgets/loginwidget/ruqolaloginwidget.cpp:187
+#: widgets/loginwidget/ruqolaloginwidget.cpp:188
 #, kde-format
 msgid "Login failed: Invalid OTP code."
 msgstr "Ensaluto malsukcesis: Nevalida OTP-kodo."
@@ -3756,12 +3756,12 @@ msgstr "La propra emoĝi-nomo kaj iliaj kaŝnomoj devus esti malsamaj."
 #: widgets/administratordialog/oauth/administratoroautheditwidget.cpp:33
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:46
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:61
 #: widgets/dialogs/channelinfoeditablewidget.cpp:55
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
 #: widgets/dialogs/createnewchannelwidget.cpp:36
-#: widgets/dialogs/directchannelinfowidget.cpp:103
+#: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
@@ -3904,8 +3904,8 @@ msgid "Edit User Status"
 msgstr "Redakti Statuson de Uzanto"
 
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
-#: widgets/dialogs/directchannelinfowidget.cpp:119
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:53
+#: widgets/dialogs/directchannelinfowidget.cpp:121
 #: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
@@ -4085,7 +4085,7 @@ msgid "Show Moderation Messages"
 msgstr "Montri Administrajn Mesaĝojn"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:56
-#: widgets/dialogs/searchmessagewidget.cpp:213
+#: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
 #: widgets/room/commandpreviewwidget.cpp:171
@@ -4095,14 +4095,14 @@ msgid "Loading…"
 msgstr "Ŝargante…"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:58
-#: widgets/dialogs/searchmessagewidget.cpp:217
+#: widgets/dialogs/searchmessagewidget.cpp:218
 #: widgets/dialogs/showlistmessagebasewidget.cpp:109
 #, kde-format
 msgid "No Message found"
 msgstr "Neniu Mesaĝo trovita"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:64
-#: widgets/dialogs/searchmessagewidget.cpp:223
+#: widgets/dialogs/searchmessagewidget.cpp:224
 #, kde-format
 msgid "%1 Message in room"
 msgid_plural "%1 Messages in room"
@@ -4298,7 +4298,7 @@ msgstr "Montri Administrajn Uzantojn"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
-#: widgets/dialogs/directchannelinfowidget.cpp:210
+#: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
@@ -4307,7 +4307,7 @@ msgstr "Retpoŝto:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:72
-#: widgets/dialogs/directchannelinfowidget.cpp:178
+#: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
 msgstr "Roloj:"
@@ -4392,7 +4392,7 @@ msgid "Roles:"
 msgstr "Roloj:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:41
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4440,7 +4440,7 @@ msgid "Use Two Factor Authentication"
 msgstr "Uzi Dufaktoran Aŭtentigon"
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:56
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
 #: widgets/dialogs/channelinfoeditablewidget.cpp:71
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
@@ -4559,32 +4559,32 @@ msgctxt "@option:check"
 msgid "Archived"
 msgstr "Arkivita"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:43
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:44
 #, kde-format
 msgid "Room's Creator:"
 msgstr "Kreinto de Ĉambro:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:50
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
 #: widgets/dialogs/channelinfoeditablewidget.cpp:63
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "Komento:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:53
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
 #: widgets/dialogs/channelinfoeditablewidget.cpp:67
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
 msgstr "Anonco:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:66
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only authorized users can write new messages"
 msgstr "Nur rajtigitaj uzantoj povas skribi novajn mesaĝojn"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:70
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
 #: widgets/dialogs/createnewchannelwidget.cpp:68
 #, kde-format
 msgctxt "@label:textbox"
@@ -4887,7 +4887,7 @@ msgid "Mark email as verified"
 msgstr "Marki retpoŝton kiel konfirmita"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
-#: widgets/dialogs/directchannelinfowidget.cpp:112
+#: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
@@ -4909,7 +4909,7 @@ msgid "Password:"
 msgstr "Pasvorto:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:67
-#: widgets/dialogs/directchannelinfowidget.cpp:135
+#: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "Biografio:"
@@ -8647,12 +8647,12 @@ msgctxt "@title:window"
 msgid "Conference Call Information"
 msgstr "Informoj pri Konferencovoko"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:47
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
 #, kde-format
 msgid "Meeting URL:"
 msgstr "Renkontiĝa URL:"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:49
 #, kde-format
 msgid "Provider:"
 msgstr "Provizanto:"
@@ -9279,7 +9279,7 @@ msgid_plural "Leaders:"
 msgstr[0] "Estro:"
 msgstr[1] "Estroj:"
 
-#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:29
+#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:30
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Clear"
@@ -9583,42 +9583,42 @@ msgctxt "@title:window"
 msgid "User Info"
 msgstr "Informoj pri uzantoj"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:127
+#: widgets/dialogs/directchannelinfowidget.cpp:130
 #, kde-format
 msgid "Custom Status:"
 msgstr "Propra Statuso:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:149
+#: widgets/dialogs/directchannelinfowidget.cpp:153
 #, kde-format
 msgid "Timezone:"
 msgstr "Horzono:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:159
+#: widgets/dialogs/directchannelinfowidget.cpp:163
 #, kde-format
 msgid "Local Time:"
 msgstr ""
 
-#: widgets/dialogs/directchannelinfowidget.cpp:188
+#: widgets/dialogs/directchannelinfowidget.cpp:192
 #, kde-format
 msgid "Created At:"
 msgstr "Kreita ĉe:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:197
+#: widgets/dialogs/directchannelinfowidget.cpp:201
 #, kde-format
 msgid "Last Login:"
 msgstr "Lasta Ensaluto:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Verified"
 msgstr "Konfirmita"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Not verified"
 msgstr "ne konfirmita"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "%1 [%2]"
 msgstr "%1 [%2]"
@@ -9716,14 +9716,14 @@ msgctxt "@action:button"
 msgid "Report"
 msgstr "Raporti"
 
-#: widgets/dialogs/reportmessagewidget.cpp:38
+#: widgets/dialogs/reportmessagewidget.cpp:39
 #: widgets/dialogs/reportuserwidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Message:"
 msgstr "Mesaĝo:"
 
-#: widgets/dialogs/reportmessagewidget.cpp:45
+#: widgets/dialogs/reportmessagewidget.cpp:46
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Why you signal this message?"
@@ -10550,7 +10550,7 @@ msgstr "Traduko de Apliko"
 msgid "Translation"
 msgstr "Traduko"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:73
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
 #, kde-format
 msgid "Own Roles:"
 msgstr "Propraj Roloj:"
@@ -10644,12 +10644,12 @@ msgstr "Konto %1: eksporta kaŝmemoro farita."
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "Dosierujo \"%1\" ne povas esti aldonita al rezerva dosiero."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:46
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
 #, kde-format
 msgid "Accounts Exported."
 msgstr "Kontoj Eksportitaj."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:81
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr ""
@@ -10692,7 +10692,7 @@ msgstr "Nevalida dosiertipo"
 msgid "Import Done."
 msgstr "Importo Farita."
 
-#: widgets/importexportdata/importdata/importdatafinishpage.cpp:37
+#: widgets/importexportdata/importdata/importdatafinishpage.cpp:38
 #, kde-format
 msgid "Accounts imported."
 msgstr "Kontoj importitaj."
@@ -10732,37 +10732,37 @@ msgstr ""
 "Vi ebligis duan faktoran aŭtentigon.\n"
 "Bonvolu enigi la generitan kodon aŭ rezervan kodon."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:183
+#: widgets/loginwidget/ruqolaloginwidget.cpp:184
 #, kde-format
 msgid "Login Failed: invalid username or password"
 msgstr "Ensaluto Malsukcesa: nevalida uzantnomo aŭ pasvorto"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:199
+#: widgets/loginwidget/ruqolaloginwidget.cpp:200
 #, kde-format
 msgid "Installation Problem found. No plugins found here."
 msgstr "Instala problemo trovita. Neniuj kromaĵoj trovitaj ĉi tie."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:206
+#: widgets/loginwidget/ruqolaloginwidget.cpp:207
 #, kde-format
 msgid "Login Failed: generic error"
 msgstr "Ensaluto Malsukcesa: ĝenerala eraro"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:213
+#: widgets/loginwidget/ruqolaloginwidget.cpp:214
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For IP."
 msgstr "Ensaluto Malsukcesa: Ensaluto estis provizore blokita Por IP."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:220
+#: widgets/loginwidget/ruqolaloginwidget.cpp:221
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For User."
 msgstr "Ensaluto Malsukcesa: Ensaluto estis provizore blokita Por Uzanto."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:227
+#: widgets/loginwidget/ruqolaloginwidget.cpp:228
 #, kde-format
 msgid "Login Failed: User is not activated."
 msgstr "Ensaluto Malsukcesa: Uzanto ne estas aktivigita."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:234
+#: widgets/loginwidget/ruqolaloginwidget.cpp:235
 #, kde-format
 msgid "Login Failed: App user is not allowed to login."
 msgstr "Ensaluto Malsukcesa: App-uzanto ne rajtas ensaluti."
@@ -10834,7 +10834,7 @@ msgstr ""
 msgid "Custom…"
 msgstr "Propra"
 
-#: widgets/misc/clickablewidget.cpp:76
+#: widgets/misc/clickablewidget.cpp:77
 #, fuzzy, kde-format
 #| msgid "Remove"
 msgctxt "@info:tooltip"
@@ -12180,7 +12180,7 @@ msgstr "Markdown URL"
 msgid "New Message"
 msgstr "Sendi Mesaĝon"
 
-#: widgets/room/pendingattachmentclickablewidget.cpp:60
+#: widgets/room/pendingattachmentclickablewidget.cpp:61
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Save Attachment"
@@ -12379,13 +12379,13 @@ msgctxt "@title:window"
 msgid "Video Conference"
 msgstr "Videokonferenco"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:32
+#: widgets/room/uploadfileprogressstatuswidget.cpp:33
 #, kde-format
 msgctxt "Percent value; %p is the value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:36
+#: widgets/room/uploadfileprogressstatuswidget.cpp:37
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cancel Upload"
@@ -13360,25 +13360,25 @@ msgid ""
 "selected channel and removed afterwards, so pick a scratch channel first."
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Check"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Result"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:60
+#: widgets/serverchecks/serverchecklistdialog.cpp:61
 #, kde-format
 msgctxt "@action:button"
 msgid "Run Checks"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:65
+#: widgets/serverchecks/serverchecklistdialog.cpp:66
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Convert to Channel"
@@ -13386,57 +13386,57 @@ msgctxt "@action:button"
 msgid "Post Results to Channel"
 msgstr "Konverti al Kanalo"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:68
+#: widgets/serverchecks/serverchecklistdialog.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Post the checklist results as a message in the current channel."
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:82
+#: widgets/serverchecks/serverchecklistdialog.cpp:83
 #, kde-format
 msgid ""
 "<b>Open a channel first: the checks need a room to send their test messages "
 "to.</b>"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:88
+#: widgets/serverchecks/serverchecklistdialog.cpp:89
 #, kde-format
 msgid "<b>Checks cannot be executed in direct channel.</b>"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:105
+#: widgets/serverchecks/serverchecklistdialog.cpp:106
 #, kde-format
 msgctxt "@info:status not run yet"
 msgid "Not run"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:117
+#: widgets/serverchecks/serverchecklistdialog.cpp:118
 #, fuzzy, kde-format
 #| msgid "Loading…"
 msgctxt "@info:status"
 msgid "Waiting…"
 msgstr "Ŝargante…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:127
+#: widgets/serverchecks/serverchecklistdialog.cpp:128
 #, fuzzy, kde-format
 #| msgid "Loading…"
 msgctxt "@info:status"
 msgid "Running…"
 msgstr "Ŝargante…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:136
+#: widgets/serverchecks/serverchecklistdialog.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "OK"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Video: %1"
@@ -13444,14 +13444,14 @@ msgctxt "@info:status"
 msgid "Failed: %1"
 msgstr "Video: %1"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:157
+#: widgets/serverchecks/serverchecklistdialog.cpp:158
 #, fuzzy, kde-format
 #| msgid "Unknown"
 msgctxt "Unknown server version"
 msgid "unknown"
 msgstr "Nekonata"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:160
+#: widgets/serverchecks/serverchecklistdialog.cpp:161
 #, kde-format
 msgid ""
 "RC %1\n"

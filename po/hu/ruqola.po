@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-11-04 22:21+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -528,7 +528,7 @@ msgid "A one-time password is required to complete the login procedure."
 msgstr "Egyszeri jelszó szükséges a bejelentkezési folyamat befejezéséhez."
 
 #: core/authenticationmanager.cpp:104
-#: widgets/loginwidget/ruqolaloginwidget.cpp:187
+#: widgets/loginwidget/ruqolaloginwidget.cpp:188
 #, kde-format
 msgid "Login failed: Invalid OTP code."
 msgstr "Sikertelen bejelentkezés: érvénytelen OTP kód."
@@ -3771,12 +3771,12 @@ msgstr "Az egyéni emodzsi nevének és álneveinek különbözőnek kell lenni�
 #: widgets/administratordialog/oauth/administratoroautheditwidget.cpp:33
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:46
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:61
 #: widgets/dialogs/channelinfoeditablewidget.cpp:55
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
 #: widgets/dialogs/createnewchannelwidget.cpp:36
-#: widgets/dialogs/directchannelinfowidget.cpp:103
+#: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
@@ -3919,8 +3919,8 @@ msgid "Edit User Status"
 msgstr "Felhasználói állapot szerkesztése"
 
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
-#: widgets/dialogs/directchannelinfowidget.cpp:119
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:53
+#: widgets/dialogs/directchannelinfowidget.cpp:121
 #: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
@@ -4100,7 +4100,7 @@ msgid "Show Moderation Messages"
 msgstr "Moderációs üzenetek megjelenítése"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:56
-#: widgets/dialogs/searchmessagewidget.cpp:213
+#: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
 #: widgets/room/commandpreviewwidget.cpp:171
@@ -4110,14 +4110,14 @@ msgid "Loading…"
 msgstr "Betöltés…"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:58
-#: widgets/dialogs/searchmessagewidget.cpp:217
+#: widgets/dialogs/searchmessagewidget.cpp:218
 #: widgets/dialogs/showlistmessagebasewidget.cpp:109
 #, kde-format
 msgid "No Message found"
 msgstr "Nem található üzenet"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:64
-#: widgets/dialogs/searchmessagewidget.cpp:223
+#: widgets/dialogs/searchmessagewidget.cpp:224
 #, kde-format
 msgid "%1 Message in room"
 msgid_plural "%1 Messages in room"
@@ -4311,7 +4311,7 @@ msgstr "Moderációs üzenetek megjelenítése"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
-#: widgets/dialogs/directchannelinfowidget.cpp:210
+#: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
@@ -4320,7 +4320,7 @@ msgstr "E-mail:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:72
-#: widgets/dialogs/directchannelinfowidget.cpp:178
+#: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
 msgstr "Szerepek:"
@@ -4405,7 +4405,7 @@ msgid "Roles:"
 msgstr "Szerepek:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:41
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4453,7 +4453,7 @@ msgid "Use Two Factor Authentication"
 msgstr "Kétfaktoros hitelesítés használata"
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:56
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
 #: widgets/dialogs/channelinfoeditablewidget.cpp:71
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
@@ -4572,32 +4572,32 @@ msgctxt "@option:check"
 msgid "Archived"
 msgstr "Archivált"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:43
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:44
 #, kde-format
 msgid "Room's Creator:"
 msgstr "Szoba létrehozója:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:50
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
 #: widgets/dialogs/channelinfoeditablewidget.cpp:63
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "Megjegyzés:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:53
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
 #: widgets/dialogs/channelinfoeditablewidget.cpp:67
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
 msgstr "Közlemény:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:66
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only authorized users can write new messages"
 msgstr "Csak az engedélyezett felhasználók írhatnak új üzeneteket"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:70
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
 #: widgets/dialogs/createnewchannelwidget.cpp:68
 #, kde-format
 msgctxt "@label:textbox"
@@ -4900,7 +4900,7 @@ msgid "Mark email as verified"
 msgstr "E-mail-cím megjelölése ellenőrzöttként"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
-#: widgets/dialogs/directchannelinfowidget.cpp:112
+#: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
@@ -4922,7 +4922,7 @@ msgid "Password:"
 msgstr "Jelszó:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:67
-#: widgets/dialogs/directchannelinfowidget.cpp:135
+#: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "Életrajz:"
@@ -8720,12 +8720,12 @@ msgctxt "@title:window"
 msgid "Conference Call Information"
 msgstr "Konferenciahívás-információk"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:47
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
 #, kde-format
 msgid "Meeting URL:"
 msgstr "Értekezlet URL-je:"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:49
 #, kde-format
 msgid "Provider:"
 msgstr "Szolgáltató:"
@@ -9364,7 +9364,7 @@ msgid_plural "Leaders:"
 msgstr[0] "Vezető:"
 msgstr[1] "Vezetők:"
 
-#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:29
+#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:30
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Clear"
@@ -9679,42 +9679,42 @@ msgctxt "@title:window"
 msgid "User Info"
 msgstr "Felhasználó-információk"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:127
+#: widgets/dialogs/directchannelinfowidget.cpp:130
 #, kde-format
 msgid "Custom Status:"
 msgstr "Egyéni állapot:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:149
+#: widgets/dialogs/directchannelinfowidget.cpp:153
 #, kde-format
 msgid "Timezone:"
 msgstr "Időzóna:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:159
+#: widgets/dialogs/directchannelinfowidget.cpp:163
 #, kde-format
 msgid "Local Time:"
 msgstr ""
 
-#: widgets/dialogs/directchannelinfowidget.cpp:188
+#: widgets/dialogs/directchannelinfowidget.cpp:192
 #, kde-format
 msgid "Created At:"
 msgstr "Létrehozva:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:197
+#: widgets/dialogs/directchannelinfowidget.cpp:201
 #, kde-format
 msgid "Last Login:"
 msgstr "Utolsó bejelentkezés:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Verified"
 msgstr "Ellenőrizve"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Not verified"
 msgstr "Nem ellenőrzött"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "%1 [%2]"
 msgstr "%1 [%2]"
@@ -9812,14 +9812,14 @@ msgctxt "@action:button"
 msgid "Report"
 msgstr "Jelentés"
 
-#: widgets/dialogs/reportmessagewidget.cpp:38
+#: widgets/dialogs/reportmessagewidget.cpp:39
 #: widgets/dialogs/reportuserwidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Message:"
 msgstr "Üzenet:"
 
-#: widgets/dialogs/reportmessagewidget.cpp:45
+#: widgets/dialogs/reportmessagewidget.cpp:46
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Why you signal this message?"
@@ -10664,7 +10664,7 @@ msgstr "Az alkalmazás nem található"
 msgid "Translation"
 msgstr "Fordítás"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:73
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
 #, kde-format
 msgid "Own Roles:"
 msgstr "Saját szerepek:"
@@ -10758,12 +10758,12 @@ msgstr "%1 fiók: gyorsítótár exportálása kész."
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "A(z) „%1” mappa nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:46
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
 #, kde-format
 msgid "Accounts Exported."
 msgstr "Fiókok exportálva."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:81
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr ""
@@ -10806,7 +10806,7 @@ msgstr "Érvénytelen fájltípus"
 msgid "Import Done."
 msgstr "Importálás kész."
 
-#: widgets/importexportdata/importdata/importdatafinishpage.cpp:37
+#: widgets/importexportdata/importdata/importdatafinishpage.cpp:38
 #, kde-format
 msgid "Accounts imported."
 msgstr "Fiókok importálva."
@@ -10846,41 +10846,41 @@ msgstr ""
 "Engedélyezte a második faktoros hitelesítést.\n"
 "Kérjük, adja meg az előállított kódot vagy egy tartalék kódot."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:183
+#: widgets/loginwidget/ruqolaloginwidget.cpp:184
 #, kde-format
 msgid "Login Failed: invalid username or password"
 msgstr "Sikertelen bejelentkezés: érvénytelen felhasználónév vagy jelszó"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:199
+#: widgets/loginwidget/ruqolaloginwidget.cpp:200
 #, kde-format
 msgid "Installation Problem found. No plugins found here."
 msgstr "Telepítési probléma. Nem találhatók bővítmények."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:206
+#: widgets/loginwidget/ruqolaloginwidget.cpp:207
 #, kde-format
 msgid "Login Failed: generic error"
 msgstr "Sikertelen bejelentkezés: általános hiba"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:213
+#: widgets/loginwidget/ruqolaloginwidget.cpp:214
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For IP."
 msgstr ""
 "Sikertelen bejelentkezés: a bejelentkezés átmenetileg tiltva lett ennél az "
 "IP-címnél."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:220
+#: widgets/loginwidget/ruqolaloginwidget.cpp:221
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For User."
 msgstr ""
 "Sikertelen bejelentkezés: a bejelentkezés átmenetileg tiltva lett ennél a "
 "felhasználónál."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:227
+#: widgets/loginwidget/ruqolaloginwidget.cpp:228
 #, kde-format
 msgid "Login Failed: User is not activated."
 msgstr "Sikertelen bejelentkezés: a felhasználó nincs aktiválva."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:234
+#: widgets/loginwidget/ruqolaloginwidget.cpp:235
 #, kde-format
 msgid "Login Failed: App user is not allowed to login."
 msgstr ""
@@ -10954,7 +10954,7 @@ msgstr ""
 msgid "Custom…"
 msgstr "Egyéni"
 
-#: widgets/misc/clickablewidget.cpp:76
+#: widgets/misc/clickablewidget.cpp:77
 #, fuzzy, kde-format
 #| msgid "Remove"
 msgctxt "@info:tooltip"
@@ -12328,7 +12328,7 @@ msgstr "Markdown URL"
 msgid "New Message"
 msgstr "Üzenet küldése"
 
-#: widgets/room/pendingattachmentclickablewidget.cpp:60
+#: widgets/room/pendingattachmentclickablewidget.cpp:61
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Save Attachment"
@@ -12531,13 +12531,13 @@ msgctxt "@title:window"
 msgid "Video Conference"
 msgstr "Videokonferencia"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:32
+#: widgets/room/uploadfileprogressstatuswidget.cpp:33
 #, kde-format
 msgctxt "Percent value; %p is the value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:36
+#: widgets/room/uploadfileprogressstatuswidget.cpp:37
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cancel Upload"
@@ -13514,25 +13514,25 @@ msgid ""
 "selected channel and removed afterwards, so pick a scratch channel first."
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Check"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Result"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:60
+#: widgets/serverchecks/serverchecklistdialog.cpp:61
 #, kde-format
 msgctxt "@action:button"
 msgid "Run Checks"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:65
+#: widgets/serverchecks/serverchecklistdialog.cpp:66
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Convert to Channel"
@@ -13540,57 +13540,57 @@ msgctxt "@action:button"
 msgid "Post Results to Channel"
 msgstr "Átalakítás csatornára"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:68
+#: widgets/serverchecks/serverchecklistdialog.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Post the checklist results as a message in the current channel."
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:82
+#: widgets/serverchecks/serverchecklistdialog.cpp:83
 #, kde-format
 msgid ""
 "<b>Open a channel first: the checks need a room to send their test messages "
 "to.</b>"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:88
+#: widgets/serverchecks/serverchecklistdialog.cpp:89
 #, kde-format
 msgid "<b>Checks cannot be executed in direct channel.</b>"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:105
+#: widgets/serverchecks/serverchecklistdialog.cpp:106
 #, kde-format
 msgctxt "@info:status not run yet"
 msgid "Not run"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:117
+#: widgets/serverchecks/serverchecklistdialog.cpp:118
 #, fuzzy, kde-format
 #| msgid "Loading…"
 msgctxt "@info:status"
 msgid "Waiting…"
 msgstr "Betöltés…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:127
+#: widgets/serverchecks/serverchecklistdialog.cpp:128
 #, fuzzy, kde-format
 #| msgid "Loading…"
 msgctxt "@info:status"
 msgid "Running…"
 msgstr "Betöltés…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:136
+#: widgets/serverchecks/serverchecklistdialog.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "OK"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed"
 msgstr ""
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Video: %1"
@@ -13598,14 +13598,14 @@ msgctxt "@info:status"
 msgid "Failed: %1"
 msgstr "Videó: %1"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:157
+#: widgets/serverchecks/serverchecklistdialog.cpp:158
 #, fuzzy, kde-format
 #| msgid "Unknown"
 msgctxt "Unknown server version"
 msgid "unknown"
 msgstr "Ismeretlen"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:160
+#: widgets/serverchecks/serverchecklistdialog.cpp:161
 #, kde-format
 msgid ""
 "RC %1\n"

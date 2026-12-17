@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:13+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-12-12 11:10+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -519,7 +519,7 @@ msgstr ""
 "de sessió."
 
 #: core/authenticationmanager.cpp:104
-#: widgets/loginwidget/ruqolaloginwidget.cpp:187
+#: widgets/loginwidget/ruqolaloginwidget.cpp:188
 #, kde-format
 msgid "Login failed: Invalid OTP code."
 msgstr "Ha fallat l'inici de la sessió: codi OTP no vàlid."
@@ -3612,12 +3612,12 @@ msgstr ""
 #: widgets/administratordialog/oauth/administratoroautheditwidget.cpp:33
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:46
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:61
 #: widgets/dialogs/channelinfoeditablewidget.cpp:55
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
 #: widgets/dialogs/createnewchannelwidget.cpp:36
-#: widgets/dialogs/directchannelinfowidget.cpp:103
+#: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
 #: widgets/webdav/webdavaddserverwidget.cpp:34
@@ -3760,8 +3760,8 @@ msgid "Edit User Status"
 msgstr "Edita l'estat de l'usuari"
 
 #: widgets/administratordialog/customuserstatus/administratorcustomuserstatuscreatewidget.cpp:31
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:52
-#: widgets/dialogs/directchannelinfowidget.cpp:119
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:53
+#: widgets/dialogs/directchannelinfowidget.cpp:121
 #: widgets/misc/modifystatuswidget.cpp:47
 #, kde-format
 msgid "Status:"
@@ -3935,7 +3935,7 @@ msgid "Show Moderation Messages"
 msgstr "Mostra la moderació de missatges"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:56
-#: widgets/dialogs/searchmessagewidget.cpp:213
+#: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
 #: widgets/room/commandpreviewwidget.cpp:171
@@ -3945,14 +3945,14 @@ msgid "Loading…"
 msgstr "S'està carregant…"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:58
-#: widgets/dialogs/searchmessagewidget.cpp:217
+#: widgets/dialogs/searchmessagewidget.cpp:218
 #: widgets/dialogs/showlistmessagebasewidget.cpp:109
 #, kde-format
 msgid "No Message found"
 msgstr "No s'ha trobat el missatge"
 
 #: widgets/administratordialog/moderationconsole/moderationmessageswidget.cpp:64
-#: widgets/dialogs/searchmessagewidget.cpp:223
+#: widgets/dialogs/searchmessagewidget.cpp:224
 #, kde-format
 msgid "%1 Message in room"
 msgid_plural "%1 Messages in room"
@@ -4146,7 +4146,7 @@ msgstr "Mostra la moderació d'usuaris"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:64
-#: widgets/dialogs/directchannelinfowidget.cpp:210
+#: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
 #, kde-format
@@ -4155,7 +4155,7 @@ msgstr "Correu electrònic:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:72
-#: widgets/dialogs/directchannelinfowidget.cpp:178
+#: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
 msgstr "Rols:"
@@ -4240,7 +4240,7 @@ msgid "Roles:"
 msgstr "Rols:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:41
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4288,7 +4288,7 @@ msgid "Use Two Factor Authentication"
 msgstr "Usa una autenticació de dos factors"
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:56
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
 #: widgets/dialogs/channelinfoeditablewidget.cpp:71
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
@@ -4407,32 +4407,32 @@ msgctxt "@option:check"
 msgid "Archived"
 msgstr "Arxivada"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:43
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:44
 #, kde-format
 msgid "Room's Creator:"
 msgstr "Creador de la sala:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:50
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
 #: widgets/dialogs/channelinfoeditablewidget.cpp:63
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "Comentari:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:53
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
 #: widgets/dialogs/channelinfoeditablewidget.cpp:67
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
 msgstr "Anunci:"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:66
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only authorized users can write new messages"
 msgstr "Només els usuaris autoritzats poden escriure missatges nous"
 
-#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:70
+#: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
 #: widgets/dialogs/createnewchannelwidget.cpp:68
 #, kde-format
 msgctxt "@label:textbox"
@@ -4734,7 +4734,7 @@ msgid "Mark email as verified"
 msgstr "Marca el correu electrònic com a verificat"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:62
-#: widgets/dialogs/directchannelinfowidget.cpp:112
+#: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
 #: widgets/registeruser/registeruserwidget.cpp:33
@@ -4756,7 +4756,7 @@ msgid "Password:"
 msgstr "Contrasenya:"
 
 #: widgets/administratordialog/users/administratoradduserwidget.cpp:67
-#: widgets/dialogs/directchannelinfowidget.cpp:135
+#: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "Biografia:"
@@ -8481,12 +8481,12 @@ msgctxt "@title:window"
 msgid "Conference Call Information"
 msgstr "Informació de la trucada de conferència"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:47
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
 #, kde-format
 msgid "Meeting URL:"
 msgstr "URL de la reunió:"
 
-#: widgets/conferencecalldialog/conferenceinfowidget.cpp:48
+#: widgets/conferencecalldialog/conferenceinfowidget.cpp:49
 #, kde-format
 msgid "Provider:"
 msgstr "Proveïdor:"
@@ -9094,7 +9094,7 @@ msgid_plural "Leaders:"
 msgstr[0] "Líder:"
 msgstr[1] "Líders:"
 
-#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:29
+#: widgets/dialogs/channelsearchnamelineresultwidget.cpp:30
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Clear"
@@ -9402,42 +9402,42 @@ msgctxt "@title:window"
 msgid "User Info"
 msgstr "Informació d'usuari"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:127
+#: widgets/dialogs/directchannelinfowidget.cpp:130
 #, kde-format
 msgid "Custom Status:"
 msgstr "Estat personalitzat:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:149
+#: widgets/dialogs/directchannelinfowidget.cpp:153
 #, kde-format
 msgid "Timezone:"
 msgstr "Fus horari:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:159
+#: widgets/dialogs/directchannelinfowidget.cpp:163
 #, kde-format
 msgid "Local Time:"
 msgstr "Hora local:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:188
+#: widgets/dialogs/directchannelinfowidget.cpp:192
 #, kde-format
 msgid "Created At:"
 msgstr "Creat:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:197
+#: widgets/dialogs/directchannelinfowidget.cpp:201
 #, kde-format
 msgid "Last Login:"
 msgstr "Darrer inici de sessió:"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Verified"
 msgstr "Verificat"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "Not verified"
 msgstr "No verificat"
 
-#: widgets/dialogs/directchannelinfowidget.cpp:205
+#: widgets/dialogs/directchannelinfowidget.cpp:209
 #, kde-format
 msgid "%1 [%2]"
 msgstr "%1 [%2]"
@@ -9535,14 +9535,14 @@ msgctxt "@action:button"
 msgid "Report"
 msgstr "Informa"
 
-#: widgets/dialogs/reportmessagewidget.cpp:38
+#: widgets/dialogs/reportmessagewidget.cpp:39
 #: widgets/dialogs/reportuserwidget.cpp:39
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Message:"
 msgstr "Missatge:"
 
-#: widgets/dialogs/reportmessagewidget.cpp:45
+#: widgets/dialogs/reportmessagewidget.cpp:46
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Why you signal this message?"
@@ -10355,7 +10355,7 @@ msgstr "Traducció d'aplicacions"
 msgid "Translation"
 msgstr "Traducció"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:73
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
 #, kde-format
 msgid "Own Roles:"
 msgstr "Rols propis:"
@@ -10445,12 +10445,12 @@ msgid "Directory \"%1\" cannot be added to backup file."
 msgstr ""
 "El directori «%1» no s'ha pogut afegir al fitxer de còpia de seguretat."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:46
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
 #, kde-format
 msgid "Accounts Exported."
 msgstr "S'han exportat els comptes."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:81
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr "Zip generat: %1"
@@ -10492,7 +10492,7 @@ msgstr "Fitxer Zip no vàlid."
 msgid "Import Done."
 msgstr "S'ha efectuat la importació."
 
-#: widgets/importexportdata/importdata/importdatafinishpage.cpp:37
+#: widgets/importexportdata/importdata/importdatafinishpage.cpp:38
 #, kde-format
 msgid "Accounts imported."
 msgstr "S'han importat els comptes."
@@ -10531,42 +10531,42 @@ msgstr ""
 "Heu activat un segon factor d'autenticació.\n"
 "Introduïu el codi generat o un codi de reserva."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:183
+#: widgets/loginwidget/ruqolaloginwidget.cpp:184
 #, kde-format
 msgid "Login Failed: invalid username or password"
 msgstr "Ha fallat l'inici de la sessió: nom d'usuari o contrasenya no vàlids"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:199
+#: widgets/loginwidget/ruqolaloginwidget.cpp:200
 #, kde-format
 msgid "Installation Problem found. No plugins found here."
 msgstr ""
 "S'ha trobat un problema d'instal·lació. Aquí no s'ha trobat cap connector."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:206
+#: widgets/loginwidget/ruqolaloginwidget.cpp:207
 #, kde-format
 msgid "Login Failed: generic error"
 msgstr "Ha fallat l'inici de la sessió: error genèric"
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:213
+#: widgets/loginwidget/ruqolaloginwidget.cpp:214
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For IP."
 msgstr ""
 "Ha fallat l'inici de la sessió: temporalment s'ha bloquejat l'inici de "
 "sessió per IP."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:220
+#: widgets/loginwidget/ruqolaloginwidget.cpp:221
 #, kde-format
 msgid "Login Failed: Login has been temporarily blocked For User."
 msgstr ""
 "Ha fallat l'inici de la sessió: temporalment s'ha bloquejat l'inici de "
 "sessió per usuari."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:227
+#: widgets/loginwidget/ruqolaloginwidget.cpp:228
 #, kde-format
 msgid "Login Failed: User is not activated."
 msgstr "Ha fallat l'inici de la sessió: l'usuari no està activat."
 
-#: widgets/loginwidget/ruqolaloginwidget.cpp:234
+#: widgets/loginwidget/ruqolaloginwidget.cpp:235
 #, kde-format
 msgid "Login Failed: App user is not allowed to login."
 msgstr ""
@@ -10637,7 +10637,7 @@ msgstr "1 hora"
 msgid "Custom…"
 msgstr "Personalitzat…"
 
-#: widgets/misc/clickablewidget.cpp:76
+#: widgets/misc/clickablewidget.cpp:77
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove"
@@ -11969,7 +11969,7 @@ msgstr "URL en Markdown"
 msgid "New Message"
 msgstr "Missatge nou"
 
-#: widgets/room/pendingattachmentclickablewidget.cpp:60
+#: widgets/room/pendingattachmentclickablewidget.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove attachment"
@@ -12163,13 +12163,13 @@ msgctxt "@title:window"
 msgid "Video Conference"
 msgstr "Conferència de vídeo"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:32
+#: widgets/room/uploadfileprogressstatuswidget.cpp:33
 #, kde-format
 msgctxt "Percent value; %p is the value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: widgets/room/uploadfileprogressstatuswidget.cpp:36
+#: widgets/room/uploadfileprogressstatuswidget.cpp:37
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cancel Upload"
@@ -13073,31 +13073,31 @@ msgstr ""
 "temporals s'envien al canal seleccionat i després s'eliminen, de manera que "
 "primer escolliu un canal de prova."
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Check"
 msgstr "Comprova"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:54
+#: widgets/serverchecks/serverchecklistdialog.cpp:55
 #, kde-format
 msgctxt "@title:column"
 msgid "Result"
 msgstr "Resultat"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:60
+#: widgets/serverchecks/serverchecklistdialog.cpp:61
 #, kde-format
 msgctxt "@action:button"
 msgid "Run Checks"
 msgstr "Executa les comprovacions"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:65
+#: widgets/serverchecks/serverchecklistdialog.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Post Results to Channel"
 msgstr "Publica el resultat al canal"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:68
+#: widgets/serverchecks/serverchecklistdialog.cpp:69
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Post the checklist results as a message in the current channel."
@@ -13105,7 +13105,7 @@ msgstr ""
 "Publica el resultat de la llista de comprovació com a missatge al canal "
 "actual."
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:82
+#: widgets/serverchecks/serverchecklistdialog.cpp:83
 #, kde-format
 msgid ""
 "<b>Open a channel first: the checks need a room to send their test messages "
@@ -13114,54 +13114,54 @@ msgstr ""
 "<b>Primer obriu un canal: les comprovacions necessiten una sala per enviar "
 "els seus missatges de prova.</b>"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:88
+#: widgets/serverchecks/serverchecklistdialog.cpp:89
 #, kde-format
 msgid "<b>Checks cannot be executed in direct channel.</b>"
 msgstr "<b>Les comprovacions no es poden executar en el canal directe.</b>"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:105
+#: widgets/serverchecks/serverchecklistdialog.cpp:106
 #, kde-format
 msgctxt "@info:status not run yet"
 msgid "Not run"
 msgstr "No s'executa"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:117
+#: widgets/serverchecks/serverchecklistdialog.cpp:118
 #, kde-format
 msgctxt "@info:status"
 msgid "Waiting…"
 msgstr "En espera…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:127
+#: widgets/serverchecks/serverchecklistdialog.cpp:128
 #, kde-format
 msgctxt "@info:status"
 msgid "Running…"
 msgstr "En execució…"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:136
+#: widgets/serverchecks/serverchecklistdialog.cpp:137
 #, kde-format
 msgctxt "@info:status"
 msgid "OK"
 msgstr "Correcte"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed"
 msgstr "Ha fallat"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:139
+#: widgets/serverchecks/serverchecklistdialog.cpp:140
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed: %1"
 msgstr "Ha fallat: %1"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:157
+#: widgets/serverchecks/serverchecklistdialog.cpp:158
 #, kde-format
 msgctxt "Unknown server version"
 msgid "unknown"
 msgstr "desconegut"
 
-#: widgets/serverchecks/serverchecklistdialog.cpp:160
+#: widgets/serverchecks/serverchecklistdialog.cpp:161
 #, kde-format
 msgid ""
 "RC %1\n"
