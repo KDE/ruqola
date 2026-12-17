@@ -7,6 +7,7 @@
 
 #include "libruqolacore_export.h"
 #include "localdatabasebase.h"
+#include <QMetaType>
 #include <memory>
 
 class QSqlTableModel;
