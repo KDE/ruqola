@@ -7,6 +7,7 @@
 #include "roomutil.h"
 #include "ruqolawidgets_debug.h"
 #include <QScreen>
+#include <QWidget>
 
 using namespace Qt::Literals::StringLiterals;
 QString RoomUtil::generateUserLink(const QString &userName)
