@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:00+0000\n"
-"PO-Revision-Date: 2026-12-10 09:04+0400\n"
+"PO-Revision-Date: 2026-12-17 11:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -2542,13 +2542,12 @@ msgstr "اسرد أدوات MCP المدعومة مع معطياتها ثم اخ
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the description and arguments of the given MCP tool and exit."
-msgstr ""
+msgstr "اعرض وصف وأوساط أداة MCP المعطاة ثم اخرج."
 
 #: core/ruqolacommandlineparser.cpp:112
-#, fuzzy, kde-format
-#| msgid "File Name:"
+#, kde-format
 msgid "Tool Name"
-msgstr "اسم الملف:"
+msgstr "اسم الأداة"
 
 #: core/ruqolacommandlineparser.cpp:115
 #, kde-format
@@ -8341,10 +8340,9 @@ msgid "Quit Channel"
 msgstr "اخرج من القناة"
 
 #: widgets/channellist/channellistview.cpp:307
-#, fuzzy, kde-format
-#| msgid "Any team selected."
+#, kde-format
 msgid "No team selected."
-msgstr "أي فريق محدد."
+msgstr "لم يُحدد أي فريق."
 
 #: widgets/channellist/channellistview.cpp:307
 #, kde-format
