@@ -509,6 +509,8 @@ target_sources(
         misc/emoticonmenuwidget.h
         misc/messagelistviewbase.h
         misc/messagelistviewbase.cpp
+        misc/messagelistviewdelegatebase.h
+        misc/messagelistviewdelegatebase.cpp
         misc/modifystatuswidget.cpp
         misc/modifystatuswidget.h
         misc/passwordconfirmwidget.cpp

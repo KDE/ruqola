@@ -13,70 +13,40 @@
 #include <KLocalizedString>
 
 #include <QMenu>
-#include <QMouseEvent>
 #include <QScrollBar>
 
 #include "config-ruqola.h"
 
 using namespace Qt::Literals::StringLiterals;
 NotificationHistoryListView::NotificationHistoryListView(QWidget *parent)
-    : MessageListViewBase(parent)
-    , mListNotificationsDelegate(new NotificationHistoryDelegate(this, this))
+    : MessageListViewDelegateBase(parent)
 {
-    mListNotificationsDelegate->setObjectName(u"listNotificationsDelegate"_s);
-    setItemDelegate(mListNotificationsDelegate);
+    auto delegate = new NotificationHistoryDelegate(this, this);
+    delegate->setObjectName(u"listNotificationsDelegate"_s);
+    setMessageListDelegate(delegate);
     setContextMenuPolicy(Qt::CustomContextMenu);
 
-    connect(mListNotificationsDelegate, &NotificationHistoryDelegate::updateView, this, [this](const QModelIndex &index) {
-        update(index);
-    });
     connect(this, &QListView::customContextMenuRequested, this, &NotificationHistoryListView::slotCustomContextMenuRequested);
-    connect(this, &NotificationHistoryListView::needToClearSizeHintCache, mListNotificationsDelegate, &NotificationHistoryDelegate::clearSizeHintCache);
     connect(verticalScrollBar(), &QScrollBar::rangeChanged, this, &MessageListViewBase::maybeScrollToBottom);
 }
 
 NotificationHistoryListView::~NotificationHistoryListView() = default;
 
-bool NotificationHistoryListView::maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mListNotificationsDelegate->maybeStartDrag(event, option, index);
-}
-
-bool NotificationHistoryListView::mouseEvent(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mListNotificationsDelegate->mouseEvent(event, option, index);
-}
-
 void NotificationHistoryListView::clearCache()
 {
-    mListNotificationsDelegate->clearCache();
-    mListNotificationsDelegate->clearSizeHintCache();
+    messageListDelegate()->clearCache();
+    messageListDelegate()->clearSizeHintCache();
 }
 
 void NotificationHistoryListView::clearSizeHintCache()
 {
-    mListNotificationsDelegate->clearSizeHintCache();
-}
-
-void NotificationHistoryListView::slotSelectAll(const QModelIndex &index)
-{
-    mListNotificationsDelegate->selectAll(listViewOptions(), index);
-}
-
-const QString &NotificationHistoryListView::searchText() const
-{
-    return mListNotificationsDelegate->searchText();
+    messageListDelegate()->clearSizeHintCache();
 }
 
 void NotificationHistoryListView::setSearchText(const QString &newSearchText)
 {
-    mListNotificationsDelegate->setSearchText(newSearchText);
+    messageListDelegate()->setSearchText(newSearchText);
     clearSizeHintCache();
-}
-
-QString NotificationHistoryListView::selectedText() const
-{
-    return mListNotificationsDelegate->selectedText();
 }
 
 void NotificationHistoryListView::slotCustomContextMenuRequested(const QPoint &pos)
@@ -118,7 +88,7 @@ void NotificationHistoryListView::slotCustomContextMenuRequested(const QPoint &p
             });
             menu.addAction(copyAction);
             if (hasSelection()) {
-                addTextPlugins(&menu, mListNotificationsDelegate->selectedText());
+                addTextPlugins(&menu, selectedText());
             }
 #if HAVE_TEXT_TO_SPEECH
             menu.addSeparator();
@@ -158,11 +128,6 @@ QString NotificationHistoryListView::selectedText(const QModelIndex &index)
         messageText = index.data(NotificationHistoryModel::MessageStr).toString();
     }
     return messageText;
-}
-
-bool NotificationHistoryListView::hasSelection() const
-{
-    return mListNotificationsDelegate->hasSelection();
 }
 
 void NotificationHistoryListView::slotClearList()

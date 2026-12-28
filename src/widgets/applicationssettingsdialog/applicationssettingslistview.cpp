@@ -17,18 +17,17 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <QMenu>
-#include <QMouseEvent>
 #include <QPointer>
 
 using namespace Qt::Literals::StringLiterals;
 ApplicationsSettingsListView::ApplicationsSettingsListView(RocketChatAccount *account, QWidget *parent)
-    : MessageListViewBase(parent)
+    : MessageListViewDelegateBase(parent)
     , mRocketChatAccount(account)
-    , mApplicationsSettingsListDelegate(new ApplicationsSettingsDelegate(account, this, this))
     , mAppsMarketPlaceFilterProxyModel(new AppsMarketPlaceFilterProxyModel(this))
 {
-    mApplicationsSettingsListDelegate->setObjectName(u"mApplicationsSettingsListDelegate"_s);
-    setItemDelegate(mApplicationsSettingsListDelegate);
+    auto delegate = new ApplicationsSettingsDelegate(account, this, this);
+    delegate->setObjectName(u"mApplicationsSettingsListDelegate"_s);
+    setMessageListDelegate(delegate);
     setContextMenuPolicy(Qt::CustomContextMenu);
 
     mAppsMarketPlaceFilterProxyModel->setObjectName(u"mAppsMarketPlaceFilterProxyModel"_s);
@@ -38,13 +37,6 @@ ApplicationsSettingsListView::ApplicationsSettingsListView(RocketChatAccount *ac
         mAppsMarketPlaceFilterProxyModel->setSourceModel(mRocketChatAccount->appsMarketPlaceModel());
         setModel(mAppsMarketPlaceFilterProxyModel);
     }
-    connect(mApplicationsSettingsListDelegate, &ApplicationsSettingsDelegate::updateView, this, [this](const QModelIndex &index) {
-        update(index);
-    });
-    connect(this,
-            &ApplicationsSettingsListView::needToClearSizeHintCache,
-            mApplicationsSettingsListDelegate,
-            &ApplicationsSettingsDelegate::clearSizeHintCache);
 
     connect(this, &QListView::customContextMenuRequested, this, &ApplicationsSettingsListView::slotCustomContextMenuRequested);
 }
@@ -93,7 +85,7 @@ void ApplicationsSettingsListView::slotCustomContextMenuRequested(const QPoint &
                 }
             }
 
-            if (mApplicationsSettingsListDelegate->hasSelection()) {
+            if (hasSelection()) {
                 menu.addSeparator();
                 auto copyAction = new QAction(QIcon::fromTheme(u"edit-copy"_s), i18nc("@action", "Copy Text"), &menu);
                 copyAction->setShortcut(QKeySequence::Copy);
@@ -101,7 +93,7 @@ void ApplicationsSettingsListView::slotCustomContextMenuRequested(const QPoint &
                     copyMessageToClipboard(index);
                 });
                 menu.addAction(copyAction);
-                addTextPlugins(&menu, mApplicationsSettingsListDelegate->selectedText());
+                addTextPlugins(&menu, selectedText());
             }
             menu.addSeparator();
             menu.addAction(QIcon::fromTheme(u"edit-select-all"_s), i18nc("@action", "Select All"), this, [this, index]() {
@@ -110,16 +102,6 @@ void ApplicationsSettingsListView::slotCustomContextMenuRequested(const QPoint &
             menu.exec(viewport()->mapToGlobal(pos));
         }
     }
-}
-
-QString ApplicationsSettingsListView::selectedText() const
-{
-    return mApplicationsSettingsListDelegate->selectedText();
-}
-
-bool ApplicationsSettingsListView::hasSelection() const
-{
-    return mApplicationsSettingsListDelegate->hasSelection();
 }
 
 QString ApplicationsSettingsListView::selectedText(const QModelIndex &index)
@@ -132,11 +114,6 @@ QString ApplicationsSettingsListView::selectedText(const QModelIndex &index)
         // Don't copy if we don't selected text
     }
     return messageText;
-}
-
-void ApplicationsSettingsListView::slotSelectAll(const QModelIndex &index)
-{
-    mApplicationsSettingsListDelegate->selectAll(listViewOptions(), index);
 }
 
 void ApplicationsSettingsListView::setFilterInfo(const AppsMarketPlaceFilterProxyModel::FilterInfo &info)
@@ -255,16 +232,6 @@ void ApplicationsSettingsListView::slotAskApplication(const QModelIndex &index)
         }
     }
     delete dlg;
-}
-
-bool ApplicationsSettingsListView::maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mApplicationsSettingsListDelegate->maybeStartDrag(event, option, index);
-}
-
-bool ApplicationsSettingsListView::mouseEvent(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mApplicationsSettingsListDelegate->mouseEvent(event, option, index);
 }
 
 #include "moc_applicationssettingslistview.cpp"

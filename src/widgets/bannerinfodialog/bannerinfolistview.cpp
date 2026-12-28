@@ -12,42 +12,22 @@
 #include <KLocalizedString>
 
 #include <QMenu>
-#include <QMouseEvent>
 #include <QScrollBar>
 
 using namespace Qt::Literals::StringLiterals;
 
 BannerInfoListView::BannerInfoListView(RocketChatAccount *account, QWidget *parent)
-    : MessageListViewBase(parent)
-    , mBannerInfoListViewDelegate(new BannerInfoListViewDelegate(this, account, this))
+    : MessageListViewDelegateBase(parent)
 {
-    setItemDelegate(mBannerInfoListViewDelegate);
+    auto delegate = new BannerInfoListViewDelegate(this, account, this);
+    setMessageListDelegate(delegate);
     setContextMenuPolicy(Qt::CustomContextMenu);
-    connect(mBannerInfoListViewDelegate, &BannerInfoListViewDelegate::updateView, this, [this](const QModelIndex &index) {
-        update(index);
-    });
     const auto lineHeight = fontMetrics().height() + 10;
     verticalScrollBar()->setSingleStep(lineHeight);
     connect(this, &QListView::customContextMenuRequested, this, &BannerInfoListView::slotCustomContextMenuRequested);
-    connect(this, &BannerInfoListView::needToClearSizeHintCache, mBannerInfoListViewDelegate, &BannerInfoListViewDelegate::clearSizeHintCache);
 }
 
 BannerInfoListView::~BannerInfoListView() = default;
-
-void BannerInfoListView::setSearchText(const QString &str)
-{
-    mBannerInfoListViewDelegate->setSearchText(str);
-}
-
-bool BannerInfoListView::maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mBannerInfoListViewDelegate->maybeStartDrag(event, option, index);
-}
-
-bool BannerInfoListView::mouseEvent(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mBannerInfoListViewDelegate->mouseEvent(event, option, index);
-}
 
 void BannerInfoListView::slotCustomContextMenuRequested(const QPoint &pos)
 {
@@ -70,11 +50,6 @@ void BannerInfoListView::slotCustomContextMenuRequested(const QPoint &pos)
     }
 }
 
-void BannerInfoListView::slotSelectAll(const QModelIndex &index)
-{
-    mBannerInfoListViewDelegate->selectAll(listViewOptions(), index);
-}
-
 QString BannerInfoListView::selectedText(const QModelIndex &index)
 {
     QString messageText = selectedText();
@@ -85,16 +60,6 @@ QString BannerInfoListView::selectedText(const QModelIndex &index)
         messageText = index.data(BannerInfosModel::Text).toString();
     }
     return messageText;
-}
-
-QString BannerInfoListView::selectedText() const
-{
-    return mBannerInfoListViewDelegate->selectedText();
-}
-
-bool BannerInfoListView::hasSelection() const
-{
-    return mBannerInfoListViewDelegate->hasSelection();
 }
 
 #include "moc_bannerinfolistview.cpp"

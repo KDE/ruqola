@@ -14,42 +14,22 @@
 #include <KLocalizedString>
 
 #include <QMenu>
-#include <QMouseEvent>
 
 #include "config-ruqola.h"
 
 using namespace Qt::Literals::StringLiterals;
 DiscussionListView::DiscussionListView(RocketChatAccount *account, QWidget *parent)
-    : MessageListViewBase(parent)
-    , mListDiscussionDelegate(new ListDiscussionDelegate(this, account, this))
+    : MessageListViewDelegateBase(parent)
     , mRocketChatAccount(account)
 {
-    setItemDelegate(mListDiscussionDelegate);
-    connect(mListDiscussionDelegate, &ListDiscussionDelegate::openDiscussion, this, &DiscussionListView::slotOpenDiscussion);
-    connect(mListDiscussionDelegate, &ListDiscussionDelegate::updateView, this, [this](const QModelIndex &index) {
-        update(index);
-    });
+    auto delegate = new ListDiscussionDelegate(this, account, this);
+    setMessageListDelegate(delegate);
+    connect(delegate, &ListDiscussionDelegate::openDiscussion, this, &DiscussionListView::slotOpenDiscussion);
     setContextMenuPolicy(Qt::CustomContextMenu);
     connect(this, &QListView::customContextMenuRequested, this, &DiscussionListView::slotCustomContextMenuRequested);
-    connect(this, &DiscussionListView::needToClearSizeHintCache, mListDiscussionDelegate, &ListDiscussionDelegate::clearSizeHintCache);
 }
 
 DiscussionListView::~DiscussionListView() = default;
-
-void DiscussionListView::setSearchText(const QString &str)
-{
-    mListDiscussionDelegate->setSearchText(str);
-}
-
-bool DiscussionListView::maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mListDiscussionDelegate->maybeStartDrag(event, option, index);
-}
-
-bool DiscussionListView::mouseEvent(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
-{
-    return mListDiscussionDelegate->mouseEvent(event, option, index);
-}
 
 void DiscussionListView::slotOpenDiscussion(const QByteArray &roomDiscussionId)
 {
@@ -63,8 +43,8 @@ void DiscussionListView::slotCustomContextMenuRequested(const QPoint &pos)
     QMenu menu(this);
     const QModelIndex index = indexAt(pos);
     if (index.isValid()) {
-        if (mListDiscussionDelegate->hasSelection()) {
-            addTextPlugins(&menu, mListDiscussionDelegate->selectedText());
+        if (hasSelection()) {
+            addTextPlugins(&menu, selectedText());
         }
 #if HAVE_TEXT_TO_SPEECH
         menu.addSeparator();
@@ -85,18 +65,13 @@ void DiscussionListView::slotCustomContextMenuRequested(const QPoint &pos)
 
 void DiscussionListView::slotTextToSpeech(const QModelIndex &index)
 {
-    QString message = mListDiscussionDelegate->selectedText();
+    QString message = selectedText();
     if (message.isEmpty()) {
         message = index.data(DiscussionsModel::Description).toString();
     }
     if (!message.isEmpty()) {
         Q_EMIT textToSpeech(message);
     }
-}
-
-void DiscussionListView::slotSelectAll(const QModelIndex &index)
-{
-    mListDiscussionDelegate->selectAll(listViewOptions(), index);
 }
 
 #include "moc_discussionlistview.cpp"
