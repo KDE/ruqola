@@ -13,6 +13,9 @@
 
 #include "emoticons/emojimanager.h"
 #include "loadrecenthistorymanager.h"
+#include "messages/messageattachment.h"
+#include "messages/messageurl.h"
+#include "messages/reaction.h"
 #include "messagesmodel.h"
 #include "quicksearch/ruqolaquicksearchmessagesettings.h"
 #include "rocketchataccount.h"

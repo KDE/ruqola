@@ -8,6 +8,7 @@
 
 #include "common/delegatepaintutil.h"
 #include "delegateutils/messagedelegateutils.h"
+#include "delegateutils/textselectionimpl.h"
 #include "messages/messageurl.h"
 #include "rocketchataccount.h"
 #include "ruqolawidgets_selection_debug.h"

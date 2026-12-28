@@ -7,13 +7,14 @@
 #include "messageattachmentdelegatehelperfile.h"
 
 #include "common/delegatepaintutil.h"
-#include "rocketchataccount.h"
 #include "ruqolautils.h"
 
 #include "messageattachmentdelegatehelperopenfilejob.h"
 #include <QMouseEvent>
 #include <QPainter>
 #include <QStyleOptionViewItem>
+
+class RocketChatAccount;
 
 //  Name <download icon>
 //  Description

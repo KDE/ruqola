@@ -5,6 +5,7 @@
 */
 
 #include "downloadappslanguagesparser.h"
+#include "downloadappslanguages/downloadappslanguagesinfo.h"
 
 #include <QJsonArray>
 #include <QJsonObject>

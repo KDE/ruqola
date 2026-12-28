@@ -5,6 +5,7 @@
 */
 
 #include "admininvitemodel.h"
+#include "invite/inviteinfo.h"
 #include <KLocalizedString>
 #include <QDateTime>
 #include <QLocale>

@@ -7,6 +7,7 @@
 #include "downloadappslanguagesmanager.h"
 #include "apps/appinfojob.h"
 #include "connection.h"
+#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "downloadappslanguagesparser.h"
 #include "rocketchataccount.h"
 #include "ruqola_debug.h"

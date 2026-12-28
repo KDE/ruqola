@@ -7,7 +7,6 @@
 #include "memorymanager.h"
 #include "ruqola_memory_management_debug.h"
 #include <QTimer>
-#include <chrono>
 using namespace std::chrono_literals;
 
 MemoryManager::MemoryManager(QObject *parent)

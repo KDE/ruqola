@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "apps/appscategoryinfo.h"
 #include "libruqolacore_export.h"
 #include <QStandardItemModel>
+
+class AppsCategoryInfo;
 
 class LIBRUQOLACORE_EXPORT AppsCategoriesModel : public QStandardItemModel
 {

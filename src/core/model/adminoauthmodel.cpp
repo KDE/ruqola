@@ -5,6 +5,7 @@
 */
 
 #include "adminoauthmodel.h"
+#include "oauth/oauthinfo.h"
 #include <KLocalizedString>
 #include <QLocale>
 

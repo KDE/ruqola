@@ -7,6 +7,7 @@
 #include "messageattachmentdelegatehelpervideo.h"
 
 #include "common/delegatepaintutil.h"
+#include "delegateutils/textselectionimpl.h"
 #include "dialogs/showvideodialog.h"
 #include "misc/messageattachmentdownloadandsavejob.h"
 #include "rocketchataccount.h"

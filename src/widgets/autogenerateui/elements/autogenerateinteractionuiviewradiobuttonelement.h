@@ -5,8 +5,10 @@
 */
 #pragma once
 #include "autogenerateui/autogenerateinteractionuiviewactionable.h"
-#include "autogenerateui/autogenerateinteractionuiviewoption.h"
 #include "libruqolawidgets_private_export.h"
+
+class AutoGenerateInteractionUiViewOption;
+class QDebug;
 class QJsonObject;
 
 // see ./packages/ui-kit/src/blocks/elements/RadioButtonElement.ts

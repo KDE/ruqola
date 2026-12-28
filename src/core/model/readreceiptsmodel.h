@@ -8,8 +8,12 @@
 
 #include "libruqolacore_export.h"
 #include "readreceipts/readreceipts.h"
-#include "utils.h"
 #include <QAbstractListModel>
+
+namespace Utils
+{
+struct AvatarInfo;
+}
 class LIBRUQOLACORE_EXPORT ReadReceiptsModel : public QAbstractListModel
 {
     Q_OBJECT

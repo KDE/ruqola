@@ -5,6 +5,8 @@
 */
 
 #include "teamroomcompletermodel.h"
+#include "teams/teamroomcompleter.h"
+#include "utils.h"
 #include <QModelIndex>
 
 TeamRoomCompleterModel::TeamRoomCompleterModel(QObject *parent)

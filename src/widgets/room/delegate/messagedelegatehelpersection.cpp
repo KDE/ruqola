@@ -9,6 +9,8 @@
 #include "autogenerateui/autogenerateinteractionutil.h"
 #include "common/delegatepaintutil.h"
 #include "connection.h"
+#include "messages/block/block.h"
+#include "messages/block/blockaccessory.h"
 #include "misc/appsuiinteractionjob.h"
 #include "rocketchataccount.h"
 #include "ruqola_autogenerateui_debug.h"

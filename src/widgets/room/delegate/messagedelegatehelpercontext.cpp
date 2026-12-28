@@ -6,12 +6,14 @@
 
 #include "messagedelegatehelpercontext.h"
 #include "common/delegatepaintutil.h"
-#include "rocketchataccount.h"
+#include "messages/block/block.h"
 
 #include <QListView>
 #include <QMouseEvent>
 #include <QPainter>
 #include <QStyleOptionViewItem>
+
+class RocketChatAccount;
 
 MessageDelegateHelperContext::MessageDelegateHelperContext(RocketChatAccount *account, QListView *view, TextSelectionImpl *textSelectionImpl)
     : MessageBlockDelegateHelperBase(account, view, textSelectionImpl)

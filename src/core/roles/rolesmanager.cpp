@@ -6,6 +6,7 @@
 
 #include "rolesmanager.h"
 
+#include "roles/roleinfo.h"
 #include "ruqola_debug.h"
 #include <QJsonArray>
 

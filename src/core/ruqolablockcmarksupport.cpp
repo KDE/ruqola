@@ -7,8 +7,12 @@
 #include "ruqolablockcmarksupport.h"
 #include "colorsandmessageviewstyle.h"
 #include "emoticons/emojimanager.h"
+#include "messages/channels.h"
 #include "ruqola_texttohtml_cmark_debug.h"
+#include "textconverter.h"
+#include "utils.h"
 #include <KSyntaxHighlighting/Theme>
+#include <QMap>
 #include <QTextStream>
 #include <TextUtils/TextUtilsSyntaxHighlighter>
 #include <TextUtils/TextUtilsSyntaxHighlightingManager>

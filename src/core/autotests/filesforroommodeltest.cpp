@@ -6,6 +6,7 @@
 
 #include "filesforroommodeltest.h"
 
+#include "attachments/file.h"
 #include "model/filesforroommodel.h"
 #include <QSignalSpy>
 #include <QTest>

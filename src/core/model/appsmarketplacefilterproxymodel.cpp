@@ -5,6 +5,7 @@
 */
 
 #include "appsmarketplacefilterproxymodel.h"
+#include "apps/appsmarketplaceinstalledinfo.h"
 #include "appsmarketplacemodel.h"
 
 AppsMarketPlaceFilterProxyModel::AppsMarketPlaceFilterProxyModel(QObject *parent)

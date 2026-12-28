@@ -10,7 +10,6 @@
 
 #include "ddpapi/ddpclient.h"
 #include "rocketchataccount.h"
-#include "ruqola.h"
 
 #include "authenticationmanager.h"
 #include "authenticationmanager/restauthenticationmanager.h"

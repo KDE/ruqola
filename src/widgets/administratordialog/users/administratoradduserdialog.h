@@ -8,9 +8,17 @@
 
 #include <QDialog>
 
-#include "createupdateuserinfo.h"
 
 #include "libruqolawidgets_private_export.h"
+
+namespace RocketChatRestApi
+{
+struct CreateUpdateUserInfo;
+}
+namespace RocketChatRestApi
+{
+struct UpdateUserInfo;
+}
 class AdministratorAddUserWidget;
 class User;
 class RocketChatAccount;

@@ -7,8 +7,13 @@
 #pragma once
 
 #include "libruqola_private_export.h"
-#include "utils.h"
 #include <QObject>
+
+class QUrl;
+namespace Utils
+{
+struct AvatarInfo;
+}
 class QTimer;
 class RocketChatAccount;
 class LIBRUQOLACORE_TESTS_EXPORT AvatarManager : public QObject

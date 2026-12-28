@@ -5,6 +5,7 @@
 */
 
 #include "notificationhistorymodel.h"
+#include "notificationinfo.h"
 #include <KLocalizedString>
 #include <QLocale>
 

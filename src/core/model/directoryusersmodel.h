@@ -8,8 +8,9 @@
 
 #include "custombasemodel.h"
 #include "libruqolacore_export.h"
-#include "roles/roleinfo.h"
 #include "users.h"
+
+class RoleInfo;
 
 class LIBRUQOLACORE_EXPORT DirectoryUsersModel : public CustomBaseModel
 {

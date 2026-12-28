@@ -8,7 +8,6 @@
 
 #include "libruqolawidgets_private_export.h"
 #include "misc/pixmapcache.h"
-#include "runninganimatedimage.h"
 
 #include "messages/reaction.h"
 #include <QFont>
@@ -16,6 +15,9 @@
 #include <QSize>
 
 #include <vector>
+
+class QWidget;
+struct RunningAnimatedImage;
 
 class QHelpEvent;
 class QPainter;

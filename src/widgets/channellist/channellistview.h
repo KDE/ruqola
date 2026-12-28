@@ -5,11 +5,12 @@
 */
 
 #pragma once
-#include "categories/category.h"
 #include "room.h"
 #include <QTreeView>
 
 #include "libruqolawidgets_private_export.h"
+
+class Category;
 
 class RoomFilterProxyModel;
 class RoomListHeadingsProxyModel;

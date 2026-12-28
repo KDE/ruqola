@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include "teams/teamroom.h"
 #include <QDialog>
 
 #include "libruqolawidgets_private_export.h"
+
+class TeamRoom;
 class TeamConvertToChannelWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT TeamConvertToChannelDialog : public QDialog
 {

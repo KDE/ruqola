@@ -6,11 +6,15 @@
 
 #pragma once
 
-#include "block.h"
 #include "libruqolacore_export.h"
 #include <QList>
+#include <QMetaType>
 #include <QSharedData>
 #include <memory>
+
+class Block;
+class QDebug;
+class VideoConferenceInfo;
 class QJsonArray;
 class LIBRUQOLACORE_EXPORT Blocks : public QSharedData
 {

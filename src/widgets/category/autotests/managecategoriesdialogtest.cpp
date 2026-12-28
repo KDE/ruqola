@@ -5,6 +5,7 @@
 */
 
 #include "managecategoriesdialogtest.h"
+#include "categories/category.h"
 #include "category/managecategoriesdialog.h"
 #include "category/managecategorieswidget.h"
 #include <QDialogButtonBox>

@@ -8,6 +8,7 @@
 
 #include "chat/getmessagejob.h"
 #include "connection.h"
+#include "model/threadmessagemodel.h"
 #include "rocketchataccount.h"
 #include "ruqola_debug.h"
 #include <QJsonArray>

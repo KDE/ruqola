@@ -8,6 +8,7 @@
 #include "autogenerateui/autogenerateinteractionuidialog.h"
 #include "common/delegatepaintutil.h"
 #include "connection.h"
+#include "messages/block/block.h"
 #include "misc/appsuiinteractionjob.h"
 #include "rocketchataccount.h"
 #include "ruqolawidgets_debug.h"

@@ -8,6 +8,7 @@
  */
 
 #include "rocketchatbackend.h"
+#include "messages/block/block.h"
 #include "ruqola_authentication_debug.h"
 #include "ruqola_backend_debug.h"
 #include "ruqola_reconnect_core_debug.h"

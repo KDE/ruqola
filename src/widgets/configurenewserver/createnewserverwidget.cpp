@@ -9,7 +9,6 @@
 #include "common/authenticationloginwidget.h"
 #include "common/authenticationoauthwidget.h"
 
-#include <KLocalizedString>
 #include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;

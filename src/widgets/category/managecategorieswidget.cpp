@@ -5,6 +5,7 @@
 */
 
 #include "managecategorieswidget.h"
+#include "categories/category.h"
 #include "categorydialog.h"
 #include <KLocalizedString>
 #include <KMessageBox>

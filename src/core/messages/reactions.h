@@ -7,10 +7,14 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "reaction.h"
 #include <QList>
+#include <QMetaType>
 #include <QSharedData>
 #include <memory>
+
+class QDebug;
+class QJsonObject;
+class Reaction;
 class EmojiManager;
 class LIBRUQOLACORE_EXPORT Reactions : public QSharedData
 {

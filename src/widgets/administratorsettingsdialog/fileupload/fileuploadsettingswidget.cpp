@@ -6,7 +6,6 @@
 
 #include "fileuploadsettingswidget.h"
 
-#include <QFormLayout>
 
 #include <KLocalizedString>
 #include <QCheckBox>

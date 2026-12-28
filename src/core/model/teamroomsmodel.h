@@ -7,10 +7,14 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "teams/teamroom.h"
-#include "utils.h"
 #include <QAbstractListModel>
 #include <QList>
+
+class TeamRoom;
+namespace Utils
+{
+struct AvatarInfo;
+}
 class LIBRUQOLACORE_EXPORT TeamRoomsModel : public QAbstractListModel
 {
     Q_OBJECT

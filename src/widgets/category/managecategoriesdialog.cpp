@@ -5,6 +5,7 @@
 */
 
 #include "managecategoriesdialog.h"
+#include "categories/category.h"
 #include "managecategorieswidget.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>

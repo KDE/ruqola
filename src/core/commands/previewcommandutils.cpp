@@ -4,6 +4,7 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "previewcommandutils.h"
+#include "commands/previewcommand.h"
 #include <QJsonArray>
 #include <QJsonObject>
 

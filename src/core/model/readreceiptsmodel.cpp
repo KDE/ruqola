@@ -5,6 +5,7 @@
 */
 
 #include "readreceiptsmodel.h"
+#include "utils.h"
 
 ReadReceiptsModel::ReadReceiptsModel(QObject *parent)
     : QAbstractListModel(parent)

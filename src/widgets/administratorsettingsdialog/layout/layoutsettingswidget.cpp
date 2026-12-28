@@ -8,7 +8,6 @@
 
 #include <KLocalizedString>
 #include <QCheckBox>
-#include <QFormLayout>
 #include <QSpinBox>
 
 using namespace Qt::Literals::StringLiterals;

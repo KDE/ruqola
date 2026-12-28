@@ -8,6 +8,7 @@
 
 #include "common/delegatepaintutil.h"
 #include "delegateutils/messagedelegateutils.h"
+#include "delegateutils/textselectionimpl.h"
 #include "rocketchataccount.h"
 #include "ruqolaserverconfig.h"
 #include "textconverter.h"

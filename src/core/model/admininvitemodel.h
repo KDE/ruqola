@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "invite/inviteinfo.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+
+class InviteInfo;
 
 class LIBRUQOLACORE_EXPORT AdminInviteModel : public QAbstractListModel
 {

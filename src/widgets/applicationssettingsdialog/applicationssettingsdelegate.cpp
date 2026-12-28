@@ -6,6 +6,7 @@
 
 #include "applicationssettingsdelegate.h"
 
+#include "apps/appsmarketplaceinstalledinfo.h"
 #include "common/delegatepaintutil.h"
 #include "config-ruqola.h"
 #include "delegateutils/messagedelegateutils.h"

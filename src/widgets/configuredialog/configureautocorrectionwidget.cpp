@@ -9,7 +9,6 @@
 #if HAVE_TEXT_AUTOCORRECTION_WIDGETS
 #include "ruqola.h"
 #include "textautocorrectioncore/textautocorrectionsettings.h"
-#include <TextAutoCorrectionCore/AutoCorrection>
 #include <TextAutoCorrectionWidgets/AutoCorrectionWidget>
 #endif
 

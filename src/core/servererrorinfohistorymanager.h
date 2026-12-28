@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "servererrorinfo.h"
 #include <QObject>
+
+class ServerErrorInfo;
 class ServerErrorInfoHistoryModel;
 
 class LIBRUQOLACORE_EXPORT ServerErrorInfoHistoryManager : public QObject

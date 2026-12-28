@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include "teams/teamroom.h"
 #include <QWidget>
 
 #include "libruqolawidgets_private_export.h"
+
+class TeamRoom;
 class QListView;
 class QLineEdit;
 class TeamRoomsModel;

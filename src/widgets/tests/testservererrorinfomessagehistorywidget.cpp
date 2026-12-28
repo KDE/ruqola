@@ -6,6 +6,7 @@
 
 #include "testservererrorinfomessagehistorywidget.h"
 
+#include "servererrorinfo.h"
 #include "servererrorinfohistorymanager.h"
 #include <QFormLayout>
 #include <QLineEdit>

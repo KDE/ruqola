@@ -7,10 +7,11 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "messages/message.h"
 #include <QByteArray>
 #include <QObject>
 #include <QPointer>
+
+class Message;
 
 class RocketChatAccount;
 class MessagesModel;

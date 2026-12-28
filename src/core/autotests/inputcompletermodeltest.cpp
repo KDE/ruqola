@@ -6,6 +6,7 @@
 
 #include "inputcompletermodeltest.h"
 
+#include "channelusercompleter.h"
 #include "model/inputcompletermodel.h"
 #include <QJsonDocument>
 #include <QJsonObject>

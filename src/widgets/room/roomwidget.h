@@ -7,11 +7,12 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "messages/message.h"
 #include "rocketchataccount.h"
 #include "room.h"
 #include "roomheaderwidget.h"
 #include <QPointer>
+
+class Message;
 class QVBoxLayout;
 class ShowThreadsDialog;
 class UnbanUsersDialog;

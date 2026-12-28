@@ -7,6 +7,7 @@
 #include "exportdataselectaccountpage.h"
 
 #include "exportdataselectaccountlistwidget.h"
+#include "importexportdata/importexportutils.h"
 #include <KLocalizedString>
 #include <QLabel>
 #include <QVBoxLayout>

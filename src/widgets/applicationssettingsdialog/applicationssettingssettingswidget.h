@@ -5,9 +5,10 @@
 */
 #pragma once
 
-#include "apps/applicationssettingssettingsinfo.h"
 #include "libruqolawidgets_private_export.h"
 #include <QWidget>
+
+class ApplicationsSettingsSettingsInfo;
 class QJsonObject;
 class QVBoxLayout;
 class RocketChatAccount;

@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include "actionbuttons/actionbutton.h"
 #include <QList>
 #include <QObject>
 #include <QPointer>
+
+class ActionButton;
 class QMenu;
 class QAction;
 class QJsonObject;

@@ -6,10 +6,10 @@
 #pragma once
 #include "libruqolacore_export.h"
 #include <QDate>
-#include <QMetaType>
-#include <QObject>
 #include <QTime>
 #include <cstdint>
+
+class QObject;
 class QDebug;
 class LIBRUQOLACORE_EXPORT TimeStampInMessagesUtils
 {

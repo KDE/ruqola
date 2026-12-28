@@ -6,10 +6,20 @@
 
 #pragma once
 
-#include "messageattachmentdelegatehelperbase.h"
+#include "libruqolawidgets_export.h"
+#include "libruqolawidgets_private_export.h"
+#include "messagedelegatehelperbase.h"
 
 #include <QModelIndex>
 #include <QRect>
+
+class MessageAttachmentActions;
+class QListView;
+class QMouseEvent;
+class QPainter;
+class QStyleOptionViewItem;
+class RocketChatAccount;
+class TextSelectionImpl;
 
 class LIBRUQOLAWIDGETS_TESTS_EXPORT MessageAttachmentDelegateHelperActions : public MessageDelegateHelperBase
 {

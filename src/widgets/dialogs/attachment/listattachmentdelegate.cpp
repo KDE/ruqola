@@ -5,6 +5,7 @@
 */
 #include "listattachmentdelegate.h"
 
+#include "attachments/file.h"
 #include "common/delegatepaintutil.h"
 #include "model/filesforroommodel.h"
 #include "rocketchataccount.h"
@@ -13,7 +14,6 @@
 #include <QMimeDatabase>
 #include <QMouseEvent>
 #include <QPainter>
-#include <QStyle>
 #include <TextAddonsWidgets/SaveFileUtils>
 
 using namespace Qt::Literals::StringLiterals;

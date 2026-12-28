@@ -20,9 +20,18 @@
 #include "reactions.h"
 #include "replies.h"
 #include "systemmessagetypeutil.h"
-#include "utils.h"
 #include <QDate>
+#include <QMap>
 #include <QString>
+
+class QJsonArray;
+class QJsonObject;
+class QObject;
+class VideoConferenceInfo;
+namespace Utils
+{
+struct AvatarInfo;
+}
 
 class EmojiManager;
 class LIBRUQOLACORE_EXPORT Message

@@ -14,7 +14,6 @@
 #include <KLocalizedString>
 #include <QDateTime>
 #include <QTimer>
-#include <tuple>
 
 using namespace Qt::Literals::StringLiterals;
 

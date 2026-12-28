@@ -5,9 +5,13 @@
 */
 
 #pragma once
-#include "importexportdata/importexportutils.h"
 #include "libruqolawidgets_private_export.h"
 #include <QWizardPage>
+
+namespace ImportExportUtils
+{
+struct AccountImportExportInfo;
+}
 class ExportDataSelectAccountListWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExportDataSelectAccountPage : public QWizardPage
 {

@@ -8,6 +8,7 @@
 
 #include "channelinfowidget.h"
 #include "room.h"
+#include "teams/teaminfo.h"
 
 #include <KLocalizedString>
 #include <QDialogButtonBox>

@@ -5,6 +5,7 @@
 */
 
 #include "reactionstest.h"
+#include "messages/reaction.h"
 #include "messages/reactions.h"
 #include "ruqola_autotest_helper.h"
 #include <QDebug>

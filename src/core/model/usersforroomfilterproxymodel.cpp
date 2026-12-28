@@ -6,6 +6,7 @@
 
 #include "usersforroomfilterproxymodel.h"
 
+#include "user.h"
 #include "usersforroommodel.h"
 #include <QAbstractProxyModel>
 

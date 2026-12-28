@@ -14,6 +14,7 @@
 #include "roomavatarwidget.h"
 #include "ruqolawidgets_debug.h"
 #include "teams/teamdeletejob.h"
+#include "teams/teaminfo.h"
 #include "teams/teamroom.h"
 #include "teams/teamselectdeletedroomdialog.h"
 #include "teams/teamslistroomsjob.h"

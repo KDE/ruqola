@@ -6,20 +6,18 @@
 
 #pragma once
 
-#include "authenticationinfo.h"
+#include "authenticationmanager.h"
 #include "bannerinfo/bannerinfos.h"
 #include "channelgroupbasejob.h"
 
 #include "customusers/customuserstatuses.h"
 
 #include "ddpapi/ddpclient.h"
-#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "inputtextmanager.h"
 #include "job/adduserinchanneljob.h"
 #include "libruqolacore_export.h"
 #include "licenses/licensesmanager.h"
 #include "model/listmessagesmodel.h"
-#include "notificationinfo.h"
 #include "ownuser/ownuser.h"
 #include "ownuser/ownuserpreferences.h"
 #include "parserocketchaturlutils.h"
@@ -32,6 +30,10 @@
 #include <QObject>
 #include <QRegularExpression>
 #include <TextEmoticonsCore/CustomEmoji>
+
+class AuthenticationInfo;
+class DownloadAppsLanguagesInfo;
+class NotificationInfo;
 class QUrl;
 class TypingNotification;
 class ActionButtonsManager;

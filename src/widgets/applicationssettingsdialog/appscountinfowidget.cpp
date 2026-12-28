@@ -5,6 +5,7 @@
 */
 
 #include "appscountinfowidget.h"
+#include "apps/appscountinfo.h"
 #include <KLocalizedString>
 #include <QHBoxLayout>
 #include <QLabel>

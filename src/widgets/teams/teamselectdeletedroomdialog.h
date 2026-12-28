@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "teams/teamroom.h"
 #include <QDialog>
+
+class TeamRoom;
 class TeamSelectDeletedRoomWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT TeamSelectDeletedRoomDialog : public QDialog
 {

@@ -7,10 +7,14 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "messageattachment.h"
 #include <QList>
+#include <QMetaType>
 #include <QSharedData>
 #include <memory>
+
+class MessageAttachment;
+class QDebug;
+class QJsonArray;
 class LIBRUQOLACORE_EXPORT MessageAttachments : public QSharedData
 {
 public:

@@ -5,6 +5,7 @@
 */
 
 #include "messageurlstest.h"
+#include "messages/messageurl.h"
 #include "messages/messageurls.h"
 #include <QTest>
 QTEST_GUILESS_MAIN(MessageUrlsTest)

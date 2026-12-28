@@ -5,6 +5,7 @@
 */
 
 #include "appscategoriesmodel.h"
+#include "apps/appscategoryinfo.h"
 #include <KLocalizedString>
 
 AppsCategoriesModel::AppsCategoriesModel(QObject *parent)

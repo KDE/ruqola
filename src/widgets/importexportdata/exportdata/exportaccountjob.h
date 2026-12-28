@@ -5,10 +5,14 @@
 */
 
 #pragma once
-#include "importexportdata/importexportutils.h"
 #include "libruqolawidgets_private_export.h"
 
 #include <QThread>
+
+namespace ImportExportUtils
+{
+struct AccountImportExportInfo;
+}
 class KZip;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExportAccountJob : public QThread
 {

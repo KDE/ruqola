@@ -9,7 +9,6 @@
 #include "delegateutils/messagedelegateutils.h"
 #include "model/messagesmodel.h"
 #include "rocketchataccount.h"
-#include "room/delegate/messageattachmentdelegatehelperbase.h"
 #include "room/delegate/messagedelegatehelperreactions.h"
 #include "room/delegate/messagedelegatehelpertext.h"
 #include "room/delegate/messagelistdelegate.h"

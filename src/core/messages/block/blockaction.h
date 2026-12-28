@@ -6,7 +6,10 @@
 
 #pragma once
 #include "libruqolacore_export.h"
-#include <QMetaType>
+#include <QChar>
+#include <QString>
+#include <QStringView>
+#include <QTypeInfo>
 class QDebug;
 class QJsonObject;
 

@@ -10,6 +10,7 @@
 #include "rocketchataccountsettings.h"
 #include "room.h"
 #include "ruqola_autotest_helper.h"
+#include "teams/teaminfo.h"
 #include <QCborValue>
 #include <QJsonDocument>
 #include <QJsonObject>

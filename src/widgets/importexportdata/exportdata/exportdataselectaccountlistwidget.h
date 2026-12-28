@@ -5,10 +5,14 @@
 */
 
 #pragma once
-#include "importexportdata/importexportutils.h"
 #include "libruqolawidgets_private_export.h"
 
 #include <QListWidget>
+
+namespace ImportExportUtils
+{
+struct AccountImportExportInfo;
+}
 
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExportDataSelectAccountListWidget : public QListWidget
 {

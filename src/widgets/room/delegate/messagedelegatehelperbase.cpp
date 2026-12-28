@@ -7,6 +7,7 @@
 #include "messagedelegatehelperbase.h"
 
 #include "delegateutils/messagedelegateutils.h"
+#include "delegateutils/textselectionimpl.h"
 #include "rocketchataccount.h"
 #include "ruqola.h"
 #include "textconverter.h"

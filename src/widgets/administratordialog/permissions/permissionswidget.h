@@ -7,8 +7,10 @@
 #pragma once
 
 #include "libruqolawidgets_private_export.h"
-#include "roles/roleinfo.h"
 #include <QWidget>
+
+class QJsonObject;
+class RoleInfo;
 class PermissionsTreeView;
 class QLineEdit;
 class PermissionsModel;

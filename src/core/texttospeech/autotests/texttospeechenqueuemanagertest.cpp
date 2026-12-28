@@ -4,6 +4,7 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "texttospeechenqueuemanagertest.h"
+#include "texttospeech/texttospeechenqueueinfo.h"
 #include "texttospeech/texttospeechenqueuemanager.h"
 #include <QTest>
 QTEST_GUILESS_MAIN(TextToSpeechEnqueueManagerTest)

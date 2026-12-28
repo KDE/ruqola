@@ -16,6 +16,7 @@
 #include "exploredatabaseroomsubscriptionswidget.h"
 
 #include "exploredatabaseviewmessageswidget.h"
+#include "messages/message.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>
 #include <QTabWidget>

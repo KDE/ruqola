@@ -4,7 +4,9 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "roomcounterinfowidget.h"
+#include "channelcounterinfo.h"
 #include <KLocalizedString>
+#include <QLocale>
 using namespace Qt::Literals::StringLiterals;
 RoomCounterInfoWidget::RoomCounterInfoWidget(QWidget *parent)
     : KMessageWidget(parent)

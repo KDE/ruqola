@@ -6,12 +6,13 @@
 
 #pragma once
 
-#include "roleinfo.h"
 
 #include <QList>
 #include <QObject>
 
 #include "libruqola_private_export.h"
+
+class RoleInfo;
 
 class QJsonArray;
 class QJsonObject;

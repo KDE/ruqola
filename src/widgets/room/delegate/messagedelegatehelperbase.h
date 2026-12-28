@@ -6,9 +6,10 @@
 #pragma once
 
 #include "delegateutils/textselection.h"
-#include "delegateutils/textselectionimpl.h"
 #include "delegateutils/textuibase.h"
 #include "libruqolawidgets_private_export.h"
+
+class TextSelectionImpl;
 
 class QListView;
 class RocketChatAccount;

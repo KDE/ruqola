@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "teams/teamcompleter.h"
 #include <QAbstractListModel>
+
+class TeamCompleter;
 
 class LIBRUQOLACORE_EXPORT TeamCompleterModel : public QAbstractListModel
 {

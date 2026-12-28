@@ -9,7 +9,6 @@
 #include <KLocalizedString>
 #include <QCheckBox>
 #include <QComboBox>
-#include <QFormLayout>
 #include <QLineEdit>
 #include <QSpinBox>
 

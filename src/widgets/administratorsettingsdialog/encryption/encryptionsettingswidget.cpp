@@ -7,7 +7,6 @@
 #include "encryptionsettingswidget.h"
 
 #include <QCheckBox>
-#include <QFormLayout>
 
 #include <KLocalizedString>
 

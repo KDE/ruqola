@@ -6,6 +6,7 @@
 
 #include "servererrorinfohistory/servererrorinfomessagehistorydialog.h"
 
+#include "servererrorinfo.h"
 #include "servererrorinfohistorymanager.h"
 #include "testservererrorinfomessagehistorywidget.h"
 #include <QApplication>

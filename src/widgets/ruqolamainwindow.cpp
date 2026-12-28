@@ -33,6 +33,7 @@
 #include "dialogs/modifystatusdialog.h"
 #include "dialogs/serverinfo/serverinfodialog.h"
 #include "directory/directorydialog.h"
+#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "exploreappstranlationdialog/exploreappstranslationdialog.h"
 #include "importexportdata/exportdata/exportdatawizard.h"
 #include "importexportdata/importdata/importdatawizard.h"
@@ -99,7 +100,6 @@
 #if HAVE_KUSERFEEDBACK
 #include "userfeedback/userfeedbackmanager.h"
 #include <KUserFeedback/NotificationPopup>
-#include <KUserFeedback/Provider>
 #endif
 #include "colorsandmessageviewstyle.h"
 

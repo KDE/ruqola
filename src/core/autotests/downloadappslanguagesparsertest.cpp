@@ -5,6 +5,7 @@
 */
 #include "downloadappslanguagesparsertest.h"
 
+#include "downloadappslanguages/downloadappslanguagesinfo.h"
 #include "downloadappslanguages/downloadappslanguagesparser.h"
 #include "ruqola_autotest_helper.h"
 #include <QJsonObject>

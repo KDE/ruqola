@@ -8,6 +8,7 @@
 
 #include "localdatabaseutils.h"
 #include "messages/message.h"
+#include "messages/messageattachment.h"
 #include "ruqola_database_debug.h"
 #include "ruqolaglobalconfig.h"
 

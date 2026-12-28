@@ -5,9 +5,10 @@
 */
 #pragma once
 #include "libruqolacore_export.h"
-#include "texttospeechenqueueinfo.h"
 #include <QList>
 #include <QObject>
+
+class TextToSpeechEnqueueInfo;
 
 // Stores the message information of each text sent to the speech synthesizer.
 // TextEditTextToSpeech::TextToSpeech identifies an utterance by its position in

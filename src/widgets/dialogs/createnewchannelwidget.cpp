@@ -8,7 +8,6 @@
 
 #include "channelnamevalidlinewidget.h"
 #include "misc/adduserswidget.h"
-#include <KAuthorized>
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
 #include <QCheckBox>

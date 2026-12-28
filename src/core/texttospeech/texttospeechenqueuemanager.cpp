@@ -4,6 +4,7 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #include "texttospeechenqueuemanager.h"
+#include "texttospeech/texttospeechenqueueinfo.h"
 
 TextToSpeechEnqueueManager::TextToSpeechEnqueueManager(QObject *parent)
     : QObject{parent}

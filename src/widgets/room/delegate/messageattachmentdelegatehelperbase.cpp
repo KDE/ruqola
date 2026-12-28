@@ -7,6 +7,7 @@
 #include "messageattachmentdelegatehelperbase.h"
 
 #include "delegateutils/messagedelegateutils.h"
+#include "delegateutils/textselectionimpl.h"
 #include "rocketchataccount.h"
 #include "ruqolawidgets_debug.h"
 #include "ruqolawidgets_selection_debug.h"

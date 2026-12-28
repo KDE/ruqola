@@ -9,8 +9,9 @@
 #include <QAbstractListModel>
 
 #include "libruqolacore_export.h"
-#include "notificationinfo.h"
 #include <QList>
+
+class NotificationInfo;
 
 class LIBRUQOLACORE_EXPORT NotificationHistoryModel : public QAbstractListModel
 {

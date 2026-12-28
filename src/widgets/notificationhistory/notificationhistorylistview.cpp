@@ -16,6 +16,7 @@
 #include <QScrollBar>
 
 #include "config-ruqola.h"
+#include "notificationinfo.h"
 
 using namespace Qt::Literals::StringLiterals;
 NotificationHistoryListView::NotificationHistoryListView(QWidget *parent)

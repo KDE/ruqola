@@ -8,7 +8,6 @@
 #include "rocketchataccount.h"
 #include "ruqola_debug.h"
 #include <QTimer>
-#include <chrono>
 using namespace std::chrono_literals;
 
 AvatarManager::AvatarManager(RocketChatAccount *account, QObject *parent)

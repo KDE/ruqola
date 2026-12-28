@@ -7,7 +7,8 @@
 #include "notificationhistorymanager.h"
 
 #include "model/notificationhistorymodel.h"
-#include "notificationinfo.h"
+
+class NotificationInfo;
 
 NotificationHistoryManager::NotificationHistoryManager(QObject *parent)
     : QObject{parent}

@@ -18,6 +18,7 @@
 #include "teamchannelsdelegate.h"
 #include "teams/teamaddroomsjob.h"
 #include "teams/teamchannelscombobox.h"
+#include "teams/teaminfo.h"
 #include "teams/teamremoveroomjob.h"
 #include "teams/teamroom.h"
 #include "teams/teamsearchroomdialog.h"

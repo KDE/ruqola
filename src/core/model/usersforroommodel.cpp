@@ -6,8 +6,10 @@
 
 #include "usersforroommodel.h"
 
+#include "roles/roleinfo.h"
 #include "ruqola_debug.h"
 #include "usersmodel.h"
+#include "utils.h"
 
 #include <KLocalizedString>
 

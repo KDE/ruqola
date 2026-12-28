@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "videoconference/videoconference.h"
 #include <QObject>
+
+class VideoConference;
 class QJsonArray;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT VideoConferenceManager : public QObject

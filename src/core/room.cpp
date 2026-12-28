@@ -8,13 +8,16 @@
 
 #include "room.h"
 
+#include "channelcounterinfo.h"
 #include "model/messagesmodel.h"
 #include "model/usersforroommodel.h"
 #include "rocketchataccount.h"
+#include "roomextra.h"
 #include "ruqola_debug.h"
 #include "ruqola_encryption_debug.h"
 #include "ruqola_memory_management_debug.h"
 #include "ruqolaserverconfig.h"
+#include "teams/teaminfo.h"
 #include "textconverter.h"
 
 #include <KLocalizedString>

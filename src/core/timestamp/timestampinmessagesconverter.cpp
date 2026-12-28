@@ -8,7 +8,6 @@
 #include <KLocalizedString>
 #include <QDateTime>
 #include <QRegularExpression>
-#include <chrono>
 using namespace std::chrono_literals;
 using namespace Qt::Literals::StringLiterals;
 

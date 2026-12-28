@@ -7,6 +7,7 @@
 #include "teamconverttochanneldialog.h"
 
 #include "teamconverttochannelwidget.h"
+#include "teams/teamroom.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>
 #include <QVBoxLayout>

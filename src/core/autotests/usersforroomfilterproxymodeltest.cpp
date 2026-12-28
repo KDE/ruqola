@@ -8,6 +8,7 @@
 
 #include "model/usersforroomfilterproxymodel.h"
 #include "model/usersforroommodel.h"
+#include "user.h"
 #include <QTest>
 
 using namespace Qt::Literals::StringLiterals;

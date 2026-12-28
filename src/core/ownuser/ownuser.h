@@ -9,7 +9,9 @@
 #include "libruqolacore_export.h"
 #include "ownuserpreferences.h"
 #include "servicepassword.h"
-#include "user.h"
+
+class QJsonObject;
+class User;
 
 class LIBRUQOLACORE_EXPORT OwnUser
 {

@@ -5,6 +5,7 @@
 */
 
 #include "usersinrolemodel.h"
+#include "roles/roleinfo.h"
 #include <KLocalizedString>
 
 UsersInRoleModel::UsersInRoleModel(QObject *parent)

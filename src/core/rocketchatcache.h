@@ -8,10 +8,15 @@
 
 #include "libruqola_private_export.h"
 #include "managerdatapaths.h"
-#include "utils.h"
 #include <QHash>
 #include <QObject>
 #include <QSet>
+
+class QUrl;
+namespace Utils
+{
+struct AvatarInfo;
+}
 
 class Connection;
 class RocketChatAccount;

@@ -6,6 +6,7 @@
 
 #include "inputcompletermodel.h"
 
+#include "channelusercompleter.h"
 #include "model/roommodel.h"
 #include "rocketchataccount.h"
 #include <KLocalizedString>

@@ -5,6 +5,7 @@
 */
 
 #include "servererrorinfohistorymodel.h"
+#include "servererrorinfo.h"
 
 ServerErrorInfoHistoryModel::ServerErrorInfoHistoryModel(QObject *parent)
     : QAbstractListModel{parent}

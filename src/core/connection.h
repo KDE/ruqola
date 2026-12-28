@@ -9,8 +9,8 @@
 #include "channelgroupbasejob.h"
 #include "channels/channelhistoryjob.h"
 #include "chat/encryptedinfo.h"
+
 #include "config-ruqola.h"
-#include "createchannelteaminfo.h"
 #include "job/adduserinchanneljob.h"
 #include "libruqolacore_export.h"
 #include "users/registeruserjob.h"
@@ -19,9 +19,17 @@
 #include "users/userbasejob.h"
 #include "users/usersautocompletejob.h"
 #include "users/userssetpreferencesjob.h"
-#include "utils.h"
 #include <QObject>
 #include <QSslError>
+
+namespace RocketChatRestApi
+{
+struct CreateChannelTeamInfo;
+}
+namespace Utils
+{
+struct ListMessagesInfo;
+}
 
 class QNetworkAccessManager;
 class QNetworkReply;

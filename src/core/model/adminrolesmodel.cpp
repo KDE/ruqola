@@ -5,6 +5,7 @@
 */
 
 #include "adminrolesmodel.h"
+#include "roles/roleinfo.h"
 #include <KLocalizedString>
 
 AdminRolesModel::AdminRolesModel(QObject *parent)

@@ -8,8 +8,16 @@
 
 #include <QWidget>
 
-#include "createupdateuserinfo.h"
 #include "libruqolawidgets_private_export.h"
+
+namespace RocketChatRestApi
+{
+struct CreateUpdateUserInfo;
+}
+namespace RocketChatRestApi
+{
+struct UpdateUserInfo;
+}
 class QLineEdit;
 class QCheckBox;
 class User;

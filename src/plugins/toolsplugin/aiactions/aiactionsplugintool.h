@@ -6,7 +6,6 @@
 #pragma once
 
 #include "room/plugins/plugintool.h"
-#include <QVariant>
 
 class AiActionsPluginTool : public PluginTool
 {

@@ -5,6 +5,7 @@
 */
 
 #include "rolesmanagertest.h"
+#include "roles/roleinfo.h"
 #include "roles/rolesmanager.h"
 #include "ruqola_autotest_helper.h"
 #include <QJsonArray>

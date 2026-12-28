@@ -5,6 +5,7 @@
 */
 
 #include "exploredatabasejsonwidget.h"
+#include "messages/message.h"
 #include "misc/jsonplaintexteditwidget.h"
 #include <QVBoxLayout>
 

@@ -5,8 +5,9 @@
 */
 #pragma once
 #include "libruqolawidgets_private_export.h"
-#include "messages/message.h"
 #include <QWidget>
+
+class Message;
 class JsonPlainTextEditWidget;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT ExploreDatabaseJsonWidget : public QWidget
 {

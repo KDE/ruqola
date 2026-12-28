@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "apps/appscountinfo.h"
 #include "libruqolawidgets_private_export.h"
 #include <QWidget>
+
+class AppsCountInfo;
 class QProgressBar;
 class QLabel;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT AppsCountInfoWidget : public QWidget

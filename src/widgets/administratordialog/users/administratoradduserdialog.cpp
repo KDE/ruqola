@@ -7,6 +7,7 @@
 #include "administratoradduserdialog.h"
 
 #include "administratoradduserwidget.h"
+#include "createupdateuserinfo.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>
 #include <QPushButton>

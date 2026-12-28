@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "oauth/oauthinfo.h"
 #include <QAbstractListModel>
+
+class OauthInfo;
 
 class LIBRUQOLACORE_EXPORT AdminOauthModel : public QAbstractListModel
 {

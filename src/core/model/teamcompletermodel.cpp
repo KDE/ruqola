@@ -5,6 +5,7 @@
 */
 
 #include "teamcompletermodel.h"
+#include "teams/teamcompleter.h"
 #include <QModelIndex>
 
 TeamCompleterModel::TeamCompleterModel(QObject *parent)

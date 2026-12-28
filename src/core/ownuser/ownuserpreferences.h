@@ -9,7 +9,6 @@
 #include "categories/category.h"
 #include "featurepreviewpreferences.h"
 #include "libruqolacore_export.h"
-#include <QMetaType>
 #include <QRegularExpression>
 #include <QStringList>
 class QDebug;

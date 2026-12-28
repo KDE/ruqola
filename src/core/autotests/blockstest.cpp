@@ -5,6 +5,7 @@
 */
 
 #include "blockstest.h"
+#include "messages/block/block.h"
 #include "messages/block/blocks.h"
 #include <QTest>
 QTEST_GUILESS_MAIN(BlocksTest)

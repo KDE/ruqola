@@ -12,6 +12,7 @@
 #include "ruqola_videoconference_core_debug.h"
 #include "ruqolautils.h"
 #include "video-conference/videoconferencejoinjob.h"
+#include "videoconference.h"
 #include "videoconferencenotificationjob.h"
 #include <QJsonArray>
 #include <QJsonObject>

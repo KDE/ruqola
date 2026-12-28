@@ -5,6 +5,8 @@
 */
 
 #include "appsmarketplacemodel.h"
+#include "apps/appsmarketplaceinfo.h"
+#include "apps/appsmarketplaceinstalledinfo.h"
 
 AppsMarketPlaceModel::AppsMarketPlaceModel(QObject *parent)
     : QAbstractListModel(parent)

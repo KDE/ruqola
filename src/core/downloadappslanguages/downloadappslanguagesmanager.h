@@ -6,10 +6,12 @@
 
 #pragma once
 
-#include "downloadappslanguagesinfo.h"
 #include "libruqolacore_export.h"
 #include <QMap>
 #include <QObject>
+
+class DownloadAppsLanguagesInfo;
+class QJsonObject;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT DownloadAppsLanguagesManager : public QObject
 {

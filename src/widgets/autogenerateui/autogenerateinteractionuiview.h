@@ -6,10 +6,18 @@
 
 #pragma once
 
-#include "autogenerateinteractionutil.h"
-#include "autogenerateui/autogenerateinteractionuiviewblocks.h"
-#include "autogenerateui/elements/autogenerateinteractionuiviewbuttonelement.h"
+#include "autogenerateui/autogenerateinteractionuiviewtext.h"
+#include "autogenerateui/blockelement/autogenerateinteractionuiviewblockbase.h"
 #include "libruqolawidgets_private_export.h"
+#include <QMap>
+
+class AutoGenerateInteractionUiViewBlocks;
+class AutoGenerateInteractionUiViewButtonElement;
+class QDebug;
+namespace AutoGenerateInteractionUtil
+{
+struct ViewBlockActionUserInfo;
+}
 class QJsonObject;
 
 // Rocket.Chat/packages/ui-kit/src/surfaces/modal/ModalView.ts

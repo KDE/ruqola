@@ -4,7 +4,9 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "autogenerateinteractionuimanager.h"
-#include "rocketchataccount.h"
+
+class QWidget;
+class RocketChatAccount;
 
 AutoGenerateInteractionUiManager::AutoGenerateInteractionUiManager(RocketChatAccount *account, QObject *parent)
     : QObject{parent}

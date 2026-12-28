@@ -6,6 +6,7 @@
 
 #include "filesforroomfilterproxymodeltest.h"
 
+#include "attachments/file.h"
 #include "model/filesforroomfilterproxymodel.h"
 #include "model/filesforroommodel.h"
 #include <QTest>

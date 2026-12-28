@@ -5,6 +5,7 @@
 */
 #include "administratoradduserwidget.h"
 
+#include "createupdateuserinfo.h"
 #include "misc/rolescombobox.h"
 #include "rocketchataccount.h"
 

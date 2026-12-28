@@ -7,7 +7,6 @@
 #pragma once
 
 #include "room/plugins/plugintext.h"
-#include <QVariant>
 namespace TextAutoGenerateText
 {
 class TextAutoGenerateMenuTextManager;

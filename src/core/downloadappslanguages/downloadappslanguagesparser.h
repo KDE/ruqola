@@ -6,9 +6,11 @@
 
 #pragma once
 
-#include "downloadappslanguagesinfo.h"
 #include "libruqolacore_export.h"
 #include <QMap>
+
+class DownloadAppsLanguagesInfo;
+class QJsonObject;
 class LIBRUQOLACORE_EXPORT DownloadAppsLanguagesParser
 {
 public:

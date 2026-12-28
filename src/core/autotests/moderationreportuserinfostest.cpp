@@ -6,6 +6,7 @@
 
 #include "moderationreportuserinfostest.h"
 #include "moderation/moderationreportuserinfos.h"
+#include "roles/roleinfo.h"
 #include "ruqola_autotest_helper.h"
 #include <QJsonObject>
 #include <QTest>

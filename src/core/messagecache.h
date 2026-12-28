@@ -8,10 +8,11 @@
 
 #include "libruqolacore_export.h"
 #include "misc/methodcalljob.h"
-#include "model/threadmessagemodel.h"
 #include <QCache>
 #include <QHash>
 #include <QObject>
+
+class ThreadMessageModel;
 
 class Message;
 class RocketChatAccount;

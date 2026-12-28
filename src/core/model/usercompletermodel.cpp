@@ -5,6 +5,8 @@
 */
 
 #include "usercompletermodel.h"
+#include "user.h"
+#include "utils.h"
 #include <QIcon>
 #include <QModelIndex>
 

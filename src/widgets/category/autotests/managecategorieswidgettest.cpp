@@ -5,6 +5,7 @@
 */
 
 #include "managecategorieswidgettest.h"
+#include "categories/category.h"
 #include "category/managecategorieswidget.h"
 #include <QHBoxLayout>
 #include <QListView>

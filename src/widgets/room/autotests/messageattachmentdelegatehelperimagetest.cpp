@@ -6,6 +6,7 @@
 
 #include "messageattachmentdelegatehelperimagetest.h"
 
+#include "delegateutils/textselectionimpl.h"
 #include "messages/messageattachment.h"
 #include "room/delegate/messageattachmentdelegatehelperimage.h"
 #include "testdata.h"

@@ -6,6 +6,7 @@
 
 #include "bannedusersmodel.h"
 #include "bannedusers/bannedusers.h"
+#include "utils.h"
 
 BannedUsersModel::BannedUsersModel(QObject *parent)
     : QAbstractListModel(parent)

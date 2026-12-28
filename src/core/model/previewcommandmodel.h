@@ -4,11 +4,12 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #pragma once
-#include "commands/previewcommand.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
 #include <QHash>
 #include <QPointer>
+
+class PreviewCommand;
 class KJob;
 
 class LIBRUQOLACORE_EXPORT PreviewCommandModel : public QAbstractListModel

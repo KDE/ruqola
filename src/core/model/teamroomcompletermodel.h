@@ -7,9 +7,13 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "teams/teamroomcompleter.h"
-#include "utils.h"
 #include <QAbstractListModel>
+
+class TeamRoomCompleter;
+namespace Utils
+{
+struct AvatarInfo;
+}
 
 class LIBRUQOLACORE_EXPORT TeamRoomCompleterModel : public QAbstractListModel
 {

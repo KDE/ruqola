@@ -6,14 +6,15 @@
 
 #pragma once
 
-#include "delegateutils/textselection.h"
-#include "delegateutils/textselectionimpl.h"
 
 #include "messagedelegatehelperbase.h"
 
 #include <QByteArrayList>
 #include <QModelIndex>
 #include <QSize>
+
+class TextSelection;
+class TextSelectionImpl;
 class QTextDocument;
 
 class QListView;

@@ -7,11 +7,16 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "user.h"
-#include "utils.h"
 #include <QAbstractListModel>
 #include <QList>
 #include <QSet>
+
+class QJsonObject;
+class User;
+namespace Utils
+{
+struct AvatarInfo;
+}
 class UsersModel;
 class LIBRUQOLACORE_EXPORT UsersForRoomModel : public QAbstractListModel
 {

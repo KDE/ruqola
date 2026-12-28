@@ -5,11 +5,12 @@
 */
 
 #pragma once
-#include "roles/roleinfo.h"
 #include <QList>
 #include <QWidget>
 
 #include "libruqolawidgets_private_export.h"
+
+class RoleInfo;
 class QFormLayout;
 class QJsonObject;
 class RocketChatAccount;

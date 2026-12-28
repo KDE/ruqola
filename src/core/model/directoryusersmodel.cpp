@@ -5,6 +5,7 @@
 */
 
 #include "directoryusersmodel.h"
+#include "roles/roleinfo.h"
 #include <KLocalizedString>
 #include <QJsonObject>
 #include <QLocale>

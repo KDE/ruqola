@@ -5,6 +5,7 @@
 */
 
 #include "moderationreportuserinfos.h"
+#include "roles/roleinfo.h"
 QT_IMPL_METATYPE_EXTERN_TAGGED(ModerationReportUserInfos, Ruqola_ModerationReportUserInfos)
 
 using namespace Qt::Literals::StringLiterals;

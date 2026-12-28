@@ -5,6 +5,7 @@
 */
 
 #include "previewcommandmodel.h"
+#include "commands/previewcommand.h"
 #include <KIO/TransferJob>
 #include <QPixmap>
 #include <QUrl>

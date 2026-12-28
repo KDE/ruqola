@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "channelusercompleter.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+
+class ChannelUserCompleter;
 
 class LIBRUQOLACORE_EXPORT JoinedChannelModel : public QAbstractListModel
 {

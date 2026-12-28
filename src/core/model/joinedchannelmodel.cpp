@@ -5,6 +5,7 @@
 */
 
 #include "joinedchannelmodel.h"
+#include "channelusercompleter.h"
 
 JoinedChannelModel::JoinedChannelModel(QObject *parent)
     : QAbstractListModel{parent}

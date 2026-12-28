@@ -5,6 +5,7 @@
 */
 
 #include "notificationdesktopsoundpreferencemodel.h"
+#include "customsound/customsoundinfo.h"
 #include "customsound/customsoundsmanager.h"
 
 NotificationDesktopSoundPreferenceModel::NotificationDesktopSoundPreferenceModel(QObject *parent)

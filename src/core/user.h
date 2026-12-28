@@ -7,10 +7,12 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "roles/roleinfo.h"
 #include <QDateTime>
+#include <QJsonArray>
 #include <QString>
 #include <QStringList>
+
+class RoleInfo;
 class QDebug;
 class QJsonObject;
 

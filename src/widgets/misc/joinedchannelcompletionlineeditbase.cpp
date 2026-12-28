@@ -6,6 +6,7 @@
 
 #include "joinedchannelcompletionlineeditbase.h"
 
+#include "channelusercompleter.h"
 #include "joinedchannelcompletiondelegate.h"
 #include "model/joinedchannelmodel.h"
 #include "model/roommodel.h"

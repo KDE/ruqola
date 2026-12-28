@@ -7,6 +7,7 @@
 #include "connection.h"
 
 #include "authenticationmanager/restauthenticationmanager.h"
+#include "chat/getthreadsjob.h"
 #include "im/imblockuserjob.h"
 #include "privateutils.h"
 #include "restapimethod.h"
@@ -75,6 +76,7 @@
 #include "subscriptions/markroomasreadjob.h"
 
 #include "permissions/permissionslistalljob.h"
+#include "utils.h"
 
 #include <QNetworkAccessManager>
 #include <QNetworkCookie>

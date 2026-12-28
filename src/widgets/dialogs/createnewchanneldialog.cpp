@@ -5,6 +5,7 @@
 */
 
 #include "createnewchanneldialog.h"
+#include "createchannelteaminfo.h"
 
 #include <KLocalizedString>
 #include <QDialogButtonBox>

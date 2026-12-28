@@ -7,9 +7,12 @@
 #pragma once
 
 #include "apps/appscountinfo.h"
-#include "apps/appsmarketplaceinfo.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+
+class AppsMarketPlaceInfo;
+class AppsMarketPlaceInstalledInfo;
+class QPixmap;
 
 class LIBRUQOLACORE_EXPORT AppsMarketPlaceModel : public QAbstractListModel
 {

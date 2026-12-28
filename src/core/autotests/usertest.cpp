@@ -5,6 +5,7 @@
 */
 
 #include "usertest.h"
+#include "roles/roleinfo.h"
 #include "ruqola_autotest_helper.h"
 #include "user.h"
 

@@ -6,10 +6,15 @@
 
 #pragma once
 
-#include "bannedusers/banneduser.h"
 #include "libruqolacore_export.h"
-#include "utils.h"
 #include <QAbstractListModel>
+
+class BannedUser;
+class QJsonObject;
+namespace Utils
+{
+struct AvatarInfo;
+}
 class BannedUsers;
 class LIBRUQOLACORE_EXPORT BannedUsersModel : public QAbstractListModel
 {

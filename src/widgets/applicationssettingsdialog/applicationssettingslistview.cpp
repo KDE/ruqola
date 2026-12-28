@@ -8,6 +8,7 @@
 #include "applicationspermissiondialog.h"
 #include "applicationssettingsaskapplicationdialog.h"
 #include "applicationssettingsdelegate.h"
+#include "apps/appsmarketplaceinstalledinfo.h"
 #include "apps/appupdateinfojob.h"
 #include "apps/notifyadminsappsjob.h"
 #include "connection.h"

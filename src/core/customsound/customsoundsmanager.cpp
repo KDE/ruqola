@@ -5,6 +5,7 @@
 */
 
 #include "customsoundsmanager.h"
+#include "customsound/customsoundinfo.h"
 #include "ruqola_custom_sounds_debug.h"
 #include <KLocalizedString>
 #include <QJsonArray>

@@ -6,6 +6,8 @@
 */
 
 #include "messagelistdelegate.h"
+#include "delegateutils/textselectionimpl.h"
+#include "messages/block/block.h"
 #include "room/delegate/messageattachmentdelegatehelperactions.h"
 
 #include "colorsandmessageviewstyle.h"

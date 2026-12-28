@@ -6,13 +6,15 @@
 
 #pragma once
 
-#include "customemoji.h"
 #include "libruqolacore_export.h"
 #include <QObject>
 #include <QRegularExpression>
 #include <QStringView>
 #include <TextEmoticonsCore/EmoticonCategory>
 #include <TextEmoticonsCore/UnicodeEmoticon>
+
+class CustomEmoji;
+class QJsonObject;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT EmojiManager : public QObject
 {

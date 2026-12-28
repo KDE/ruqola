@@ -8,6 +8,7 @@
 
 #include "colorsandmessageviewstyle.h"
 #include "delegateutils/messagedelegateutils.h"
+#include "delegateutils/textselectionimpl.h"
 #include "messagecache.h"
 #include "model/messagesmodel.h"
 #include "model/threadmessagemodel.h"

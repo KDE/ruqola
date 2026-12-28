@@ -6,8 +6,20 @@
 
 #pragma once
 
-#include "autogenerateinteractionuiview.h"
+#include "autogenerateui/blockelement/autogenerateinteractionuiviewblockbase.h"
 #include "libruqolawidgets_private_export.h"
+#include <QByteArray>
+#include <QList>
+#include <QMap>
+#include <QObject>
+#include <QString>
+
+class AutoGenerateInteractionUiView;
+class QDebug;
+namespace AutoGenerateInteractionUtil
+{
+struct ViewBlockActionUserInfo;
+}
 class QJsonObject;
 
 class RocketChatAccount;

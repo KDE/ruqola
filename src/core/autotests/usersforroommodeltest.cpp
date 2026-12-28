@@ -8,6 +8,7 @@
 
 #include "model/usersforroommodel.h"
 #include "test_model_helpers.h"
+#include "user.h"
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QSignalSpy>

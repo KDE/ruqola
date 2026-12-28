@@ -5,6 +5,7 @@
 */
 
 #include "emoticonmodel.h"
+#include "emoticons/customemoji.h"
 #include "emoticons/emojimanager.h"
 #include "rocketchataccount.h"
 #include <KLocalizedString>

@@ -7,6 +7,7 @@
 #include "commandpreviewwidget.h"
 
 #include "commandpreviewimagedelegate.h"
+#include "commands/previewcommand.h"
 #include "commands/previewcommandutils.h"
 #include "connection.h"
 #include "model/previewcommandmodel.h"

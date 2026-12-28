@@ -7,7 +7,6 @@
 #include "enterprisesettingswidget.h"
 
 #include <KLocalizedString>
-#include <QFormLayout>
 #include <QLabel>
 #include <QLineEdit>
 

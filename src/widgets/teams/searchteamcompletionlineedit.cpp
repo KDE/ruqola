@@ -9,6 +9,7 @@
 #include "model/teamcompletermodel.h"
 #include "rocketchataccount.h"
 #include "ruqolawidgets_debug.h"
+#include "teams/teamcompleter.h"
 #include "teams/teamsautocompletejob.h"
 #include <TextAddonsWidgets/CompletionListView>
 

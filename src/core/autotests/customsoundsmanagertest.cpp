@@ -5,6 +5,7 @@
 */
 
 #include "customsoundsmanagertest.h"
+#include "customsound/customsoundinfo.h"
 #include "customsound/customsoundsmanager.h"
 #include "ruqola_autotest_helper.h"
 #include <QJsonArray>

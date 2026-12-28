@@ -7,8 +7,10 @@
 #pragma once
 
 #include "autogenerateinteractionuiviewblockbase.h"
-#include "autogenerateui/autogenerateinteractionuiviewactionable.h"
 #include "libruqolawidgets_private_export.h"
+
+class AutoGenerateInteractionUiViewActionable;
+class QJsonObject;
 class QDebug;
 
 class LIBRUQOLAWIDGETS_TESTS_EXPORT AutoGenerateInteractionUiViewActionsBlock : public AutoGenerateInteractionUiViewBlockBase

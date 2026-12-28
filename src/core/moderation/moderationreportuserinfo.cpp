@@ -8,6 +8,7 @@
 
 #include <QJsonObject>
 
+#include "roles/roleinfo.h"
 #include "utils.h"
 
 QT_IMPL_METATYPE_EXTERN_TAGGED(ModerationReportUserInfo, Ruqola_ModerationReportUserInfo)

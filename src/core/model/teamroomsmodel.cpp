@@ -5,6 +5,8 @@
 */
 
 #include "teamroomsmodel.h"
+#include "teams/teamroom.h"
+#include "utils.h"
 
 #include <KLocalizedString>
 

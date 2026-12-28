@@ -7,6 +7,7 @@
 #include "reactions.h"
 QT_IMPL_METATYPE_EXTERN_TAGGED(Reactions, Ruqola_Reactions)
 
+#include "messages/reaction.h"
 #include "ruqola_message_memory_debug.h"
 #include <QJsonArray>
 #include <QJsonObject>

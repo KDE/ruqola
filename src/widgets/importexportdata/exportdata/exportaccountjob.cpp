@@ -6,6 +6,7 @@
 
 #include "exportaccountjob.h"
 
+#include "importexportdata/importexportutils.h"
 #include "localdatabase/localdatabaseutils.h"
 #include "ruqola_importexport_accounts_debug.h"
 #include <KLocalizedString>

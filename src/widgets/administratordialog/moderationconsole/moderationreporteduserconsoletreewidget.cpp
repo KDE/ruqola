@@ -6,7 +6,6 @@
 
 #include "moderationreporteduserconsoletreewidget.h"
 
-#include "administratordialog/moderationconsole/moderationmessagesdialog.h"
 #include "administratordialog/moderationconsole/moderationusersdialog.h"
 #include "connection.h"
 #include "misc/searchwithdelaylineedit.h"

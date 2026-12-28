@@ -5,6 +5,7 @@
 */
 
 #include "exportdataselectaccountlistwidget.h"
+#include "importexportdata/importexportutils.h"
 #include <QListWidgetItem>
 
 ExportDataSelectAccountListWidget::ExportDataSelectAccountListWidget(QWidget *parent)

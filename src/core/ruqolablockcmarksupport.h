@@ -5,9 +5,13 @@
 */
 
 #pragma once
-#include "textconverter.h"
 #include <QRegularExpression>
 #include <TextUtils/TextUtilsBlockCMarkSupport>
+
+namespace TextConverter
+{
+struct ConvertMessageTextSettings;
+}
 class RuqolaBlockCMarkSupport : public TextUtils::TextUtilsBlockCMarkSupport
 {
 public:

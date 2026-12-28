@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "channelcounterinfo.h"
 #include "libruqolawidgets_private_export.h"
 #include <KMessageWidget>
+
+class ChannelCounterInfo;
 
 class LIBRUQOLAWIDGETS_TESTS_EXPORT RoomCounterInfoWidget : public KMessageWidget
 {

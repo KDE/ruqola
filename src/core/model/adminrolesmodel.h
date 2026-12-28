@@ -7,8 +7,9 @@
 #pragma once
 
 #include "libruqolacore_export.h"
-#include "roles/roleinfo.h"
 #include <QAbstractListModel>
+
+class RoleInfo;
 
 class LIBRUQOLACORE_EXPORT AdminRolesModel : public QAbstractListModel
 {

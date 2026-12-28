@@ -7,6 +7,7 @@
 #include "exportdatafinishpage.h"
 
 #include "exportaccountjob.h"
+#include "importexportdata/importexportutils.h"
 #include <KLocalizedString>
 #include <KMessageWidget>
 #include <QDateTime>

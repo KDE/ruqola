@@ -9,6 +9,7 @@
 #include "emoticons/emojimanager.h"
 #include "model/messagesmodel.h"
 #include "rocketchataccount.h"
+#include "room/delegate/runninganimatedimage.h"
 #include "ruqolaglobalconfig.h"
 #include "utils.h"
 

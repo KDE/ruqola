@@ -7,8 +7,10 @@
 #include "blocks.h"
 QT_IMPL_METATYPE_EXTERN_TAGGED(Blocks, Ruqola_Blocks)
 
+#include "messages/block/block.h"
 #include "ruqola_message_debug.h"
 #include "ruqola_message_memory_debug.h"
+#include "videoconference/videoconferenceinfo.h"
 #include <QJsonArray>
 #include <QJsonObject>
 #include <algorithm>

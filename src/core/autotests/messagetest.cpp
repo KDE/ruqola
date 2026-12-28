@@ -5,8 +5,12 @@
 */
 
 #include "messagetest.h"
+#include "messages/block/block.h"
 #include "messages/message.h"
+#include "messages/messageattachment.h"
 #include "messages/messageencrypted.h"
+#include "messages/messageurl.h"
+#include "messages/reaction.h"
 #include "ruqola_autotest_helper.h"
 #include <QCborValue>
 #include <QJsonArray>

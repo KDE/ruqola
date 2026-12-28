@@ -7,6 +7,7 @@
 #include "autogenerateinteractionuidialog.h"
 #include "autogenerateinteractionui.h"
 #include "ruqola_autogenerateui_debug.h"
+#include <QJsonObject>
 #include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;

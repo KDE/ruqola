@@ -4,6 +4,7 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #include "categoriesmenu.h"
+#include "categories/category.h"
 #include "managecategoriesdialog.h"
 #include "rocketchataccount.h"
 #include <KLocalizedString>

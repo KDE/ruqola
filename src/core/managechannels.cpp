@@ -6,6 +6,7 @@
 
 #include "managechannels.h"
 
+#include "accountmanager.h"
 #include "channels/channeljoinjob.h"
 #include "channels/channelopenjob.h"
 #include "connection.h"
@@ -13,8 +14,8 @@
 #include "directmessage/createdmjob.h"
 #include "groups/groupopenjob.h"
 #include "model/roommodel.h"
-#include "ruqola.h"
 #include "ruqola_channel_management_debug.h"
+#include "ruqolaserverconfig.h"
 
 #include <QTimer>
 

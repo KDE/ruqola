@@ -6,10 +6,14 @@
 
 #pragma once
 
-#include "createchannelteaminfo.h"
 #include "createnewchannelwidget.h"
 #include "libruqolawidgets_private_export.h"
 #include <QDialog>
+
+namespace RocketChatRestApi
+{
+struct CreateChannelTeamInfo;
+}
 class RocketChatAccount;
 class LIBRUQOLAWIDGETS_TESTS_EXPORT CreateNewChannelDialog : public QDialog
 {

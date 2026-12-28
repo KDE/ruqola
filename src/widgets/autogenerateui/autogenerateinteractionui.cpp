@@ -5,6 +5,8 @@
 */
 
 #include "autogenerateinteractionui.h"
+#include "autogenerateui/autogenerateinteractionuiview.h"
+#include "autogenerateui/autogenerateinteractionutil.h"
 #include "connection.h"
 #include "misc/appsuiinteractionjob.h"
 #include "rocketchataccount.h"

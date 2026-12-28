@@ -5,6 +5,9 @@
 */
 
 #include "autogenerateinteractionuiview.h"
+#include "autogenerateui/autogenerateinteractionuiviewblocks.h"
+#include "autogenerateui/autogenerateinteractionutil.h"
+#include "autogenerateui/elements/autogenerateinteractionuiviewbuttonelement.h"
 #include <QDialogButtonBox>
 #include <QJsonArray>
 #include <QJsonObject>

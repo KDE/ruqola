@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "commands/previewcommand.h"
 #include "libruqolacore_export.h"
 #include <QList>
+
+class PreviewCommand;
 class QJsonObject;
 
 namespace PreviewCommandUtils

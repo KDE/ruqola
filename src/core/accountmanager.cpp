@@ -9,6 +9,7 @@
 #include "localdatabase/localdatabasebase.h"
 #include "localdatabase/localdatabaseutils.h"
 #include "managerdatapaths.h"
+#include "texttospeech/texttospeechenqueueinfo.h"
 #if HAVE_TEXT_AUTOGENERATE_MCP_PROTOCOL
 #include "mcpserver/mcpservermanager.h"
 #endif

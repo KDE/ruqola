@@ -5,6 +5,7 @@
 */
 #include "searchuserstool.h"
 #include "mcpserver/common/toolutils.h"
+#include "roles/roleinfo.h"
 #include "users.h"
 #include <KLocalizedString>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerToolCall>

@@ -6,12 +6,13 @@
 
 #pragma once
 
-#include "delegateutils/textselectionimpl.h"
 #include "messageblockdelegatehelperbase.h"
-#include "messages/block/block.h"
 
 #include <QModelIndex>
 #include <QSize>
+
+class Block;
+class TextSelectionImpl;
 
 class QListView;
 class QPainter;

@@ -5,8 +5,10 @@
 */
 
 #include "message.h"
+#include "messages/messageattachment.h"
 #include "ruqola_debug.h"
 #include "ruqola_encryption_debug.h"
+#include "utils.h"
 #include <KLocalizedString>
 #include <QCborValue>
 #include <QDateTime>

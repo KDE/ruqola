@@ -5,6 +5,7 @@
 */
 
 #include "adminusersbasemodel.h"
+#include "roles/roleinfo.h"
 
 #include <QJsonObject>
 

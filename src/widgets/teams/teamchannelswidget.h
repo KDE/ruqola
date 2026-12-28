@@ -6,11 +6,15 @@
 
 #pragma once
 
-#include "createchannelteaminfo.h"
 #include <QPointer>
 #include <QWidget>
 
 #include "libruqolawidgets_private_export.h"
+
+namespace RocketChatRestApi
+{
+struct CreateChannelTeamInfo;
+}
 class QListView;
 class QLineEdit;
 class TeamRoomsModel;

@@ -9,8 +9,9 @@
 #include <QAbstractListModel>
 
 #include "libruqolacore_export.h"
-#include "servererrorinfo.h"
 #include <QList>
+
+class ServerErrorInfo;
 
 class LIBRUQOLACORE_EXPORT ServerErrorInfoHistoryModel : public QAbstractListModel
 {

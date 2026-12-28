@@ -6,6 +6,7 @@
 
 #include "exportaccountjobtest.h"
 #include "importexportdata/exportdata/exportaccountjob.h"
+#include "importexportdata/importexportutils.h"
 #include <QTest>
 
 QTEST_GUILESS_MAIN(ExportAccountJobTest)

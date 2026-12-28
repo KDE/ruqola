@@ -7,9 +7,13 @@
 #pragma once
 
 #include "libruqola_private_export.h"
-#include "user.h"
-#include "utils.h"
 #include <QAbstractListModel>
+
+class User;
+namespace Utils
+{
+struct AvatarInfo;
+}
 
 class LIBRUQOLACORE_TESTS_EXPORT UserCompleterModel : public QAbstractListModel
 {

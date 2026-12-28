@@ -16,7 +16,6 @@
 #include "pendingattachmentwidget.h"
 #include "rocketchataccount.h"
 #include "room/messagelineextratoolbutton.h"
-#include "room/plugins/plugintextinterface.h"
 #include "room/plugins/plugintool.h"
 #include "room/plugins/plugintoolinterface.h"
 #include "ruqolaglobalconfig.h"

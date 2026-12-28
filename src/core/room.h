@@ -13,16 +13,17 @@
 #include <QObject>
 #include <QPointer>
 
-#include "channelcounterinfo.h"
 #include "config-ruqola.h"
 #include "libruqolacore_export.h"
 #include "retentioninfo.h"
 #include "roomencryptionkey.h"
-#include "roomextra.h"
-#include "teams/teaminfo.h"
 #include "utils.h"
 
 #include <memory>
+
+class ChannelCounterInfo;
+class RoomExtra;
+class TeamInfo;
 
 class UsersForRoomModel;
 class MessagesModel;

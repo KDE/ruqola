@@ -6,9 +6,10 @@
 
 #pragma once
 
-#include "customsoundinfo.h"
 #include "libruqolacore_export.h"
 #include <QObject>
+
+class CustomSoundInfo;
 
 class LIBRUQOLACORE_EXPORT CustomSoundsManager : public QObject
 {

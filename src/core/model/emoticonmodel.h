@@ -6,11 +6,12 @@
 
 #pragma once
 
-#include "emoticons/customemoji.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
 #include <TextEmoticonsCore/UnicodeEmoticon>
 #include <utility>
+
+class CustomEmoji;
 
 class RocketChatAccount;
 // Model showing all emojis

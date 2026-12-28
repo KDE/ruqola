@@ -6,6 +6,7 @@
 
 #include "videoconferenceinfo.h"
 
+#include "roles/roleinfo.h"
 #include "ruqola_videoconference_core_debug.h"
 #include "utils.h"
 

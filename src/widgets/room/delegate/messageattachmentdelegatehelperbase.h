@@ -6,13 +6,14 @@
 
 #pragma once
 
-#include "delegateutils/textselectionimpl.h"
 #include "libruqolawidgets_private_export.h"
 #include "messagedelegatehelperbase.h"
-#include "messages/messageattachment.h"
 
 #include <QPersistentModelIndex>
 #include <QSize>
+
+class MessageAttachment;
+class TextSelectionImpl;
 
 class QTextDocument;
 class QPainter;

@@ -8,7 +8,6 @@
 
 #include "explorepermissionswidgetfilterproxymodel.h"
 #include "model/permissionsmodel.h"
-#include "permissions/permission.h"
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
 #include <QHeaderView>
@@ -16,6 +15,8 @@
 #include <QLineEdit>
 #include <QTreeView>
 #include <QVBoxLayout>
+
+class Permission;
 
 using namespace Qt::Literals::StringLiterals;
 ExplorePermissionsWidget::ExplorePermissionsWidget(QWidget *parent)

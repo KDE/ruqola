@@ -9,6 +9,7 @@
 #include "common/delegatepaintutil.h"
 #include "conferencecalldialog/conferenceinfodialog.h"
 #include "config-ruqola.h"
+#include "messages/block/block.h"
 #include "misc/avatarcachemanager.h"
 #include "rocketchataccount.h"
 

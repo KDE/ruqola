@@ -6,9 +6,11 @@
 
 #pragma once
 
-#include "attachments/file.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+
+class File;
+class QJsonObject;
 class FileAttachments;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT FilesForRoomModel : public QAbstractListModel

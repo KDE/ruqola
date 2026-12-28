@@ -8,9 +8,10 @@
 
 #include "ddpapi/ddpmanager.h"
 
-#include "ddpapi/ddpclient.h"
 
 #include <QJsonObject>
+
+class DDPClient;
 
 DDPManager::DDPManager(DDPClient *ddpClient, QObject *parent)
     : AuthenticationManagerBase(parent)

@@ -4,9 +4,10 @@
    SPDX-License-Identifier: LGPL-2.0-or-later
 */
 #pragma once
-#include "categories/category.h"
 #include "libruqolawidgets_private_export.h"
 #include <QMenu>
+
+class Category;
 class RocketChatAccount;
 class QActionGroup;
 /**

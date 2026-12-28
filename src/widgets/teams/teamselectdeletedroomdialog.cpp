@@ -6,6 +6,7 @@
 
 #include "teamselectdeletedroomdialog.h"
 
+#include "teams/teamroom.h"
 #include "teamselectdeletedroomwidget.h"
 #include <KLocalizedString>
 #include <QDialogButtonBox>

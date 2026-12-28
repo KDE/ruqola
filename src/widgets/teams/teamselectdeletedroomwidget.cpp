@@ -8,6 +8,7 @@
 
 #include "model/teamroomsfilterproxymodel.h"
 #include "model/teamroomsmodel.h"
+#include "teams/teamroom.h"
 #include <KLineEditEventHandler>
 #include <KLocalizedString>
 #include <QLineEdit>

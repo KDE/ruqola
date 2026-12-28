@@ -5,6 +5,7 @@
 */
 
 #include "categoriesmenutest.h"
+#include "categories/category.h"
 #include "category/categoriesmenu.h"
 #include <QSignalSpy>
 #include <QTest>

@@ -6,6 +6,7 @@
 
 #include "roomwidget.h"
 #include "autogenerateui/autogenerateinteractionuidialog.h"
+#include "channelcounterinfo.h"
 #include "encryption/e2ecopypassworddialog.h"
 #include "encryption/e2edecodeencryptionkeyfailedwidget.h"
 #include "encryption/e2edecodeencryptionkeywidget.h"

@@ -8,6 +8,7 @@
 
 #include "model/usercompletermodel.h"
 #include "test_model_helpers.h"
+#include "user.h"
 #include <QSignalSpy>
 #include <QTest>
 

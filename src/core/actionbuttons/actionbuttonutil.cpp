@@ -5,6 +5,7 @@
 */
 #include "actionbuttonutil.h"
 #include "room.h"
+#include "teams/teaminfo.h"
 using namespace Qt::Literals::StringLiterals;
 
 ActionButton::RoomTypeFilter ActionButtonUtil::convertRoomTypeToActionButtonRoomTypeFilter(Room *r)

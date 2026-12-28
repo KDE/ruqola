@@ -6,9 +6,11 @@
 
 #pragma once
 
-#include "channelusercompleter.h"
 #include "libruqolacore_export.h"
 #include <QAbstractListModel>
+
+class ChannelUserCompleter;
+class QJsonObject;
 class RocketChatAccount;
 class LIBRUQOLACORE_EXPORT InputCompleterModel : public QAbstractListModel
 {
