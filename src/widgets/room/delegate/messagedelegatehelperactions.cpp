@@ -17,6 +17,8 @@
 #include <QPointer>
 #include <QStyleOptionViewItem>
 
+#include <algorithm>
+
 MessageDelegateHelperActions::MessageDelegateHelperActions(RocketChatAccount *account, QListView *view, TextSelectionImpl *textSelectionImpl)
     : MessageBlockDelegateHelperBase(account, view, textSelectionImpl)
 {
@@ -101,6 +103,14 @@ bool MessageDelegateHelperActions::handleMouseEvent(const Block &block,
         }
     }
     return false;
+}
+
+bool MessageDelegateHelperActions::isClickableAt(const Block &block, QRect blocksRect, QPoint pos, const QStyleOptionViewItem &option) const
+{
+    const ActionsLayout layout = layoutActions(block, option, blocksRect.width());
+    return std::any_of(layout.buttonList.cbegin(), layout.buttonList.cend(), [relativePos = pos - blocksRect.topLeft()](const ButtonLayout &button) {
+        return button.buttonRect.contains(relativePos);
+    });
 }
 
 void MessageDelegateHelperActions::executeBlockAction(const QString &appId,

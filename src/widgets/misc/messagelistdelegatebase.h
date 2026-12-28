@@ -25,6 +25,9 @@ public:
 
     [[nodiscard]] virtual bool mouseEvent(QEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index) = 0;
     [[nodiscard]] virtual bool maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index) = 0;
+    /// Area of the item where the document is painted, in viewport coordinates
+    [[nodiscard]] virtual QRect textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const = 0;
+    [[nodiscard]] virtual Qt::CursorShape cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const;
 
     [[nodiscard]] bool maybeStartDrag(QMouseEvent *mouseEvent, QRect messageRect, const QStyleOptionViewItem &option, const QModelIndex &index);
 

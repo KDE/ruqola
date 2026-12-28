@@ -236,4 +236,9 @@ RocketChatAccount *ServerErrorInfoHistoryDelegate::rocketChatAccount([[maybe_unu
     return nullptr;
 }
 
+QRect ServerErrorInfoHistoryDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
 #include "moc_servererrorinfohistorydelegate.cpp"

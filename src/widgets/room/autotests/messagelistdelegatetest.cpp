@@ -12,6 +12,7 @@
 #include "rocketchataccount.h"
 #include "room/delegate/messagedelegatehelpertext.h"
 #include "room/delegate/messagelistdelegate.h"
+#include "room/messagelistview.h"
 #include "ruqola.h"
 #include "ruqolaglobalconfig.h"
 #include "testdata.h"
@@ -214,6 +215,114 @@ void MessageListDelegateTest::shouldIgnoreUpdatesForInvalidatedMessage()
         Q_EMIT account->messageCache()->messageLoaded("pending-context"_ba);
     }
     QCOMPARE(document.toPlainText(), invalidation == 0 ? u"Updated text"_s : u"Original text"_s);
+}
+
+void MessageListDelegateTest::shouldShowPointingHandOverLinks()
+{
+    // GIVEN a view with a message starting with a link, followed by plain text
+    Message message;
+    message.setMessageId("cursorShapeId"_ba);
+    message.setUserId("dfaureUserId"_ba);
+    message.setUsername(u"dfaure"_s);
+    message.setTimeStamp(QDateTime(QDate(2020, 2, 1), QTime(4, 7, 15)).toMSecsSinceEpoch());
+    message.setMessageType(Message::NormalText);
+    const QString text = u"<a href=\"https://www.kde.org\">a link to kde</a> followed by some plain text"_s;
+    message.setText(text);
+
+    QStandardItemModel model;
+    auto item = new QStandardItem;
+    item->setData(message.username(), MessagesModel::Username);
+    item->setData(message.userId(), MessagesModel::UserId);
+    item->setData(message.displayTime(), MessagesModel::Timestamp);
+    item->setData(QVariant::fromValue(&message), MessagesModel::MessagePointer);
+    item->setData(text, MessagesModel::OriginalMessage);
+    item->setData(text, MessagesModel::MessageConvertedText);
+    model.appendRow(item);
+
+    MessageListView view(Ruqola::self()->rocketChatAccount(), MessageListView::Mode::Viewing);
+    view.setModel(&model);
+    view.resize(800, 300);
+    view.show();
+    QVERIFY(QTest::qWaitForWindowExposed(&view));
+
+    const QModelIndex index = model.index(0, 0);
+    auto delegate = qobject_cast<MessageListDelegate *>(view.itemDelegate());
+    QVERIFY(delegate);
+    QStyleOptionViewItem option;
+    option.initFrom(&view);
+    option.widget = &view;
+    option.rect = view.visualRect(index);
+    const QRect textRect = delegate->doLayout(option, index).textRect;
+    const QPoint linkPos(textRect.left() + 5, textRect.center().y());
+    const QTextDocument *doc = delegate->helperText()->documentForIndex(index);
+    QVERIFY(doc);
+    const QPoint plainTextPos(textRect.left() + qRound(doc->idealWidth()) - 5, textRect.center().y());
+
+    // WHEN hovering the link
+    QTest::mouseMove(view.viewport(), linkPos);
+    // THEN
+    QTRY_COMPARE(view.viewport()->cursor().shape(), Qt::PointingHandCursor);
+
+    // WHEN hovering the plain text
+    QTest::mouseMove(view.viewport(), plainTextPos);
+    // THEN
+    QTRY_COMPARE(view.viewport()->cursor().shape(), Qt::ArrowCursor);
+}
+
+void MessageListDelegateTest::shouldDetectClickableAreas()
+{
+    // GIVEN a message with plain text, a thread and a text attachment whose title is a link
+    Message message;
+    message.setMessageId("clickableAreasId"_ba);
+    message.setUserId("dfaureUserId"_ba);
+    message.setUsername(u"dfaure"_s);
+    message.setTimeStamp(QDateTime(QDate(2020, 2, 1), QTime(4, 7, 15)).toMSecsSinceEpoch());
+    message.setMessageType(Message::NormalText);
+    message.setText(u"plain text"_s);
+    message.setThreadCount(2);
+
+    MessageAttachment attachment;
+    attachment.setAttachmentId("clickableAttachmentId"_ba);
+    attachment.setAttachmentType(MessageAttachment::AttachmentType::NormalText);
+    attachment.setTitle(u"title"_s);
+    attachment.generateTitle();
+    attachment.setLink(u"https://www.kde.org"_s);
+    attachment.setText(u"attachment text"_s);
+    attachment.setShowAttachment(true);
+    MessageAttachments attachments;
+    attachments.setMessageAttachments({attachment});
+    message.setAttachments(attachments);
+
+    QStandardItemModel model;
+    auto item = new QStandardItem;
+    item->setData(message.username(), MessagesModel::Username);
+    item->setData(message.userId(), MessagesModel::UserId);
+    item->setData(message.displayTime(), MessagesModel::Timestamp);
+    item->setData(QVariant::fromValue(&message), MessagesModel::MessagePointer);
+    item->setData(message.text(), MessagesModel::OriginalMessage);
+    item->setData(message.text(), MessagesModel::MessageConvertedText);
+    model.appendRow(item);
+    const QModelIndex index = model.index(0, 0);
+
+    MessageListDelegate delegate(Ruqola::self()->rocketChatAccount(), nullptr);
+    delegate.setRocketChatAccount(Ruqola::self()->rocketChatAccount());
+    const QWidget fakeWidget;
+    QStyleOptionViewItem option;
+    option.widget = &fakeWidget;
+    option.rect = QRect(100, 100, 500, 500);
+
+    // WHEN
+    const MessageListLayoutBase::Layout layout = delegate.doLayout(option, index);
+    const QRect attachmentRect = layout.attachmentsRectList.at(0);
+
+    // THEN
+    QVERIFY(delegate.isClickableAt(option, index, layout.addReactionRect.center()));
+    QVERIFY(delegate.isClickableAt(option, index, layout.replyToThreadRect.center()));
+    QVERIFY(delegate.isClickableAt(option, index, QPoint(layout.usableRect.left() + 3, qRound(layout.repliesY + layout.repliesHeight / 2))));
+    QVERIFY(delegate.isClickableAt(option, index, attachmentRect.topLeft() + QPoint(3, 3)));
+
+    QVERIFY(!delegate.isClickableAt(option, index, layout.textRect.topLeft() + QPoint(3, 3)));
+    QVERIFY(!delegate.isClickableAt(option, index, QPoint(attachmentRect.left() + 3, attachmentRect.bottom() - 6)));
 }
 
 #include "moc_messagelistdelegatetest.cpp"

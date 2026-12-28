@@ -13,6 +13,14 @@ MessageBlockDelegateHelperBase::MessageBlockDelegateHelperBase(RocketChatAccount
 
 MessageBlockDelegateHelperBase::~MessageBlockDelegateHelperBase() = default;
 
+bool MessageBlockDelegateHelperBase::isClickableAt([[maybe_unused]] const Block &block,
+                                                   [[maybe_unused]] QRect blocksRect,
+                                                   [[maybe_unused]] QPoint pos,
+                                                   [[maybe_unused]] const QStyleOptionViewItem &option) const
+{
+    return false;
+}
+
 bool MessageBlockDelegateHelperBase::handleHelpEvent([[maybe_unused]] QHelpEvent *helpEvent,
                                                      [[maybe_unused]] QRect messageRect,
                                                      [[maybe_unused]] const Block &block,

@@ -131,6 +131,14 @@ QSize MessageAttachmentDelegateHelperImage::sizeHint(const MessageAttachment &ms
     return {qMax(qMax(pixmapWidth, layout.titleSize.width()), descriptionWidth), height};
 }
 
+QRect MessageAttachmentDelegateHelperImage::imageRect(const ImageLayout &layout, QRect attachmentsRect)
+{
+    // imageSize is in device pixels (as the cached pixmap is), draw() paints it scaled down by the dpr.
+    const qreal dpr = layout.pixmap.devicePixelRatioF();
+    const int imageY = attachmentsRect.y() + layout.titleSize.height() + DelegatePaintUtil::margin();
+    return QRect(attachmentsRect.x(), imageY, layout.imageSize.width() / dpr, layout.imageSize.height() / dpr);
+}
+
 bool MessageAttachmentDelegateHelperImage::handleMouseEvent(const MessageAttachment &msgAttach,
                                                             QMouseEvent *mouseEvent,
                                                             QRect attachmentsRect,
@@ -162,11 +170,7 @@ bool MessageAttachmentDelegateHelperImage::handleMouseEvent(const MessageAttachm
             job->start();
             return true;
         } else if (layout.isShown && !layout.pixmap.isNull()) {
-            // imageSize is in device pixels (as the cached pixmap is), draw() paints it scaled down by the dpr.
-            const qreal dpr = layout.pixmap.devicePixelRatioF();
-            const int imageY = attachmentsRect.y() + layout.titleSize.height() + DelegatePaintUtil::margin();
-            const QRect imageRect(attachmentsRect.x(), imageY, layout.imageSize.width() / dpr, layout.imageSize.height() / dpr);
-            if (imageRect.contains(pos)) {
+            if (imageRect(layout, attachmentsRect).contains(pos)) {
                 auto parentWidget = const_cast<QWidget *>(option.widget);
                 auto dlg = new ShowImageDialog(mRocketChatAccount, parentWidget);
                 dlg->setAttribute(Qt::WA_DeleteOnClose);
@@ -187,6 +191,22 @@ bool MessageAttachmentDelegateHelperImage::handleMouseEvent(const MessageAttachm
         break;
     }
     return MessageAttachmentDelegateHelperBase::handleMouseEvent(msgAttach, mouseEvent, attachmentsRect, option, index);
+}
+
+bool MessageAttachmentDelegateHelperImage::isClickableAt(const MessageAttachment &msgAttach,
+                                                         QRect attachmentsRect,
+                                                         QPoint pos,
+                                                         const QStyleOptionViewItem &option)
+{
+    const ImageLayout layout = layoutImage(msgAttach, option, attachmentsRect.width(), attachmentsRect.height());
+    const QPoint relativePos = pos - attachmentsRect.topLeft();
+    if (layout.hideShowButtonRect.contains(relativePos) || layout.downloadButtonRect.contains(relativePos)) {
+        return true;
+    }
+    if (layout.isShown && !layout.pixmap.isNull() && imageRect(layout, attachmentsRect).contains(pos)) {
+        return true;
+    }
+    return MessageAttachmentDelegateHelperBase::isClickableAt(msgAttach, attachmentsRect, pos, option);
 }
 
 MessageAttachmentDelegateHelperImage::ImageLayout MessageAttachmentDelegateHelperImage::layoutImage(const MessageAttachment &msgAttach,

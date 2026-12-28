@@ -244,4 +244,9 @@ bool ApplicationsSettingsDelegate::maybeStartDrag(QMouseEvent *event, const QSty
     return false;
 }
 
+QRect ApplicationsSettingsDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
 #include "moc_applicationssettingsdelegate.cpp"

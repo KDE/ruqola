@@ -34,6 +34,7 @@ public:
     [[nodiscard]] bool handleHelpEvent(QHelpEvent *helpEvent, QRect blockRect, const Block &block, const QStyleOptionViewItem &option) override;
 
     void setRocketChatAccount(RocketChatAccount *newRocketChatAccount) override;
+    [[nodiscard]] bool isClickableAt(const Block &block, QRect blocksRect, QPoint pos, const QStyleOptionViewItem &option) const override;
 
 private:
     struct UserLayout {

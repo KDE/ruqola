@@ -312,6 +312,18 @@ QString MessageAttachmentDelegateHelperBase::urlAt(const QStyleOptionViewItem &o
     return document->documentLayout()->anchorAt(relativePos);
 }
 
+bool MessageAttachmentDelegateHelperBase::isClickableAt(const MessageAttachment &msgAttach,
+                                                        QRect attachmentsRect,
+                                                        QPoint pos,
+                                                        const QStyleOptionViewItem &option)
+{
+    if (!attachmentsRect.contains(pos)) {
+        return false;
+    }
+    const auto *doc = documentFromAttachment(msgAttach, attachmentsRect.width());
+    return doc && !doc->documentLayout()->anchorAt(adaptMousePosition(pos, msgAttach, attachmentsRect, option)).isEmpty();
+}
+
 bool MessageAttachmentDelegateHelperBase::contextMenu([[maybe_unused]] const QPoint &pos,
                                                       [[maybe_unused]] const QPoint &globalPos,
                                                       [[maybe_unused]] const MessageAttachment &msgAttach,

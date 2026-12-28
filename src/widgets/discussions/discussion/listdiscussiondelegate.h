@@ -29,6 +29,10 @@ public:
 
     [[nodiscard]] bool maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index) override;
 
+    [[nodiscard]] QRect textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const override;
+
+    [[nodiscard]] Qt::CursorShape cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const override;
+
 Q_SIGNALS:
     void openDiscussion(const QByteArray &discussionRoomId);
 

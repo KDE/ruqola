@@ -137,6 +137,16 @@ bool MessageDelegateHelperConferenceVideo::handleMouseEvent(const Block &block,
     return false;
 }
 
+bool MessageDelegateHelperConferenceVideo::isClickableAt(const Block &block, QRect blocksRect, QPoint pos, const QStyleOptionViewItem &option) const
+{
+    const ConferenceCallLayout layout = layoutConferenceCall(block, option, blocksRect.width());
+    const QPoint relativePos = pos - blocksRect.topLeft();
+    if (layout.infoButtonRect.contains(relativePos)) {
+        return true;
+    }
+    return layout.canJoin && layout.joinButtonRect.contains(relativePos) && !block.videoConferenceInfo().url().isEmpty();
+}
+
 bool MessageDelegateHelperConferenceVideo::handleHelpEvent(QHelpEvent *helpEvent, QRect blockRect, const Block &block, const QStyleOptionViewItem &option)
 {
     const ConferenceCallLayout layout = layoutConferenceCall(block, option, blockRect.width());

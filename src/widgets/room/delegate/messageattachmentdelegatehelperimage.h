@@ -28,6 +28,7 @@ public:
                                         QRect attachmentsRect,
                                         const QStyleOptionViewItem &option,
                                         const QModelIndex &index) override;
+    [[nodiscard]] bool isClickableAt(const MessageAttachment &msgAttach, QRect attachmentsRect, QPoint pos, const QStyleOptionViewItem &option) override;
 
 private:
     friend class MessageDelegateHelperImageTest;
@@ -48,6 +49,7 @@ private:
     };
     [[nodiscard]] ImageLayout
     layoutImage(const MessageAttachment &msgAttach, const QStyleOptionViewItem &option, int attachmentsWidth, int attachmentsHeight) const;
+    [[nodiscard]] static LIBRUQOLAWIDGETS_NO_EXPORT QRect imageRect(const ImageLayout &layout, QRect attachmentsRect);
 
     // A message can hold several image attachments, so an animation is identified by (index, attachment id).
     [[nodiscard]] std::vector<RunningAnimatedImage>::iterator findRunningAnimatedImage(const QModelIndex &index, const QByteArray &identifier) const;

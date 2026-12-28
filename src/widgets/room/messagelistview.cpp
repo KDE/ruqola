@@ -1323,4 +1323,10 @@ void MessageListView::slotShowReportInfo(const ModerationReportInfos &info)
     dlg.setReportInfos(info);
     dlg.exec();
 }
+
+Qt::CursorShape MessageListView::cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return mMessageListDelegate->isClickableAt(option, index, pos) ? Qt::PointingHandCursor : Qt::ArrowCursor;
+}
+
 #include "moc_messagelistview.cpp"

@@ -24,6 +24,8 @@ public:
 
     [[nodiscard]] bool maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index) override;
 
+    [[nodiscard]] QRect textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const override;
+
 private:
     enum class Status : uint8_t {
         Unknown,

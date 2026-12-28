@@ -33,6 +33,7 @@ public:
 
     [[nodiscard]] bool
     maybeStartDrag(const MessageUrl &messageUrl, QMouseEvent *mouseEvent, QRect previewsRect, const QStyleOptionViewItem &option, const QModelIndex &index);
+    [[nodiscard]] bool isClickableAt(const MessageUrl &messageUrl, QRect previewRect, QPoint pos, const QStyleOptionViewItem &option);
 
 private:
     struct PreviewLayout {

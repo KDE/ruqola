@@ -63,6 +63,11 @@ bool MessageListViewDelegateBase::mouseEvent(QMouseEvent *event, const QStyleOpt
     return mMessageListDelegate->mouseEvent(event, option, index);
 }
 
+Qt::CursorShape MessageListViewDelegateBase::cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return mMessageListDelegate->cursorShapeAt(pos, option, index);
+}
+
 void MessageListViewDelegateBase::slotSelectAll(const QModelIndex &index)
 {
     mMessageListDelegate->selectAll(listViewOptions(), index);

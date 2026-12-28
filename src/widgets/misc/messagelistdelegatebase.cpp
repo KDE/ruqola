@@ -162,6 +162,23 @@ bool MessageListDelegateBase::handleMouseEvent(QMouseEvent *mouseEvent,
     return false;
 }
 
+Qt::CursorShape MessageListDelegateBase::cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    // Links can't be opened without an account
+    if (!rocketChatAccount(index)) {
+        return Qt::ArrowCursor;
+    }
+    const QRect rect = textRect(option, index);
+    if (!rect.contains(pos)) {
+        return Qt::ArrowCursor;
+    }
+    const auto *doc = documentForModelIndex(index, rect.width());
+    if (doc && !doc->documentLayout()->anchorAt(pos - rect.topLeft()).isEmpty()) {
+        return Qt::PointingHandCursor;
+    }
+    return Qt::ArrowCursor;
+}
+
 QTextDocument *MessageListDelegateBase::documentForIndex(const QModelIndex &index) const
 {
     return documentForModelIndex(index, -1);

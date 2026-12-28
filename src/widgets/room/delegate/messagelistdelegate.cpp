@@ -399,8 +399,9 @@ QString MessageListDelegate::urlAt(const QStyleOptionViewItem &option, const QMo
             int attachmentIdx = 0;
             for (const MessageAttachment &msgAttach : attachments) {
                 MessageAttachmentDelegateHelperBase *helper = attachmentsHelper(msgAttach);
-                if (helper) {
-                    url = helper->urlAt(option, msgAttach, layout.attachmentsRectList.at(attachmentIdx), pos);
+                const QRect attachmentRect = layout.attachmentsRectList.at(attachmentIdx);
+                if (helper && attachmentRect.contains(pos)) {
+                    url = helper->urlAt(option, msgAttach, attachmentRect, pos);
                     if (!url.isEmpty()) {
                         return url;
                     }
@@ -414,9 +415,12 @@ QString MessageListDelegate::urlAt(const QStyleOptionViewItem &option, const QMo
                 const auto &urlsMessage = message->urls()->messageUrls();
                 int messageUrlIndex = 0;
                 for (const MessageUrl &messageUrl : urlsMessage) {
-                    url = mHelperUrlPreview->urlAt(option, messageUrl, layout.messageUrlsRectList.at(messageUrlIndex), pos);
-                    if (!url.isEmpty()) {
-                        return url;
+                    const QRect previewRect = layout.messageUrlsRectList.at(messageUrlIndex);
+                    if (previewRect.contains(pos)) {
+                        url = mHelperUrlPreview->urlAt(option, messageUrl, previewRect, pos);
+                        if (!url.isEmpty()) {
+                            return url;
+                        }
                     }
                     messageUrlIndex++;
                 }
@@ -727,8 +731,7 @@ void MessageListDelegate::paint(QPainter *painter, const QStyleOptionViewItem &o
     }
 
     // Reactions
-    const QRect reactionsRect(layout.senderRect.x(), layout.reactionsY, layout.usableRect.width(), layout.reactionsHeight);
-    mHelperReactions->draw(painter, reactionsRect, index, option);
+    mHelperReactions->draw(painter, reactionsRect(layout), index, option);
 
     // Replies
     const int threadCount = message->threadCount();
@@ -819,6 +822,105 @@ bool MessageListDelegate::isSystemMessage(const Message *message)
     return isEncrypted || isSystemMessage || message->privateMessage();
 }
 
+QRect MessageListDelegate::reactionsRect(const MessageListLayoutBase::Layout &layout)
+{
+    return QRect(layout.senderRect.x(), layout.reactionsY, layout.usableRect.width(), layout.reactionsHeight);
+}
+
+QRect MessageListDelegate::threadRect(const MessageListLayoutBase::Layout &layout)
+{
+    return QRect(layout.usableRect.x(), layout.repliesY, layout.usableRect.width(), layout.repliesHeight);
+}
+
+QRect MessageListDelegate::discussionRect(const MessageListLayoutBase::Layout &layout)
+{
+    return QRect(layout.usableRect.x(), layout.repliesY + layout.repliesHeight, layout.usableRect.width(), layout.discussionsHeight);
+}
+
+bool MessageListDelegate::isClickableAt(const QStyleOptionViewItem &option, const QModelIndex &index, QPoint pos) const
+{
+    const Message *message = index.data(MessagesModel::MessagePointer).value<Message *>();
+    if (!message) {
+        return false;
+    }
+    const MessageListLayoutBase::Layout layout = doLayout(option, index);
+    const bool offline = !mRocketChatAccount || mRocketChatAccount->offlineMode();
+
+    if (!isSystemMessage(message) && mEmojiMenuEnabled && !offline) {
+        if (layout.addReactionRect.contains(pos) || layout.replyToThreadRect.contains(pos)) {
+            return true;
+        }
+#if HAVE_TEXT_TO_SPEECH
+        if (RuqolaGlobalConfig::self()->enableTextToSpeech() && layout.textToSpeechIconRect.contains(pos)) {
+            return true;
+        }
+#endif
+    }
+    if (const auto *reactions = message->reactions();
+        reactions && !offline && mHelperReactions->isClickableAt(reactions->reactions(), reactionsRect(layout), pos, option)) {
+        return true;
+    }
+    if (message->threadCount() > 0 && !offline && threadRect(layout).contains(pos)) {
+        return true;
+    }
+    if (!message->discussionRoomId().isEmpty() && discussionRect(layout).contains(pos)) {
+        return true;
+    }
+    if (MessageDelegateUtils::showIgnoreMessages(index) && layout.showIgnoredMessageIconRect.contains(pos)) {
+        return true;
+    }
+    if (layout.textRect.contains(pos) && !mHelperText->urlAt(index, pos - layout.textRect.topLeft()).isEmpty()) {
+        return true;
+    }
+
+    if (message->attachments()) {
+        const auto &attachments = message->attachments()->messageAttachments();
+        int attachmentIdx = 0;
+        int attachmentActionsIdx = 0;
+        for (const MessageAttachment &att : attachments) {
+            MessageAttachmentDelegateHelperBase *helper = attachmentsHelper(att);
+            if (helper && helper->isClickableAt(att, layout.attachmentsRectList.at(attachmentIdx), pos, option)) {
+                return true;
+            }
+            ++attachmentIdx;
+
+            if (att.hasMessageAttachmentActions()) {
+                if (mHelperAttachmentActions->isClickableAt(att.messageAttachmentActions(),
+                                                            layout.attachmentsActionRectList.at(attachmentActionsIdx),
+                                                            pos,
+                                                            option)) {
+                    return true;
+                }
+                ++attachmentActionsIdx;
+            }
+        }
+    }
+
+    if (message->blocks()) {
+        const auto &blocks = message->blocks()->blocks();
+        int blockIndex = 0;
+        for (const Block &block : blocks) {
+            const MessageBlockDelegateHelperBase *helper = blocksHelper(block);
+            if (helper && helper->isClickableAt(block, layout.blocksRectList.at(blockIndex), pos, option)) {
+                return true;
+            }
+            ++blockIndex;
+        }
+    }
+
+    if (mPreviewEmbed && message->urls()) {
+        const auto &messageUrls = message->urls()->messageUrls();
+        int messageUrlIndex = 0;
+        for (const MessageUrl &url : messageUrls) {
+            if (mHelperUrlPreview->isClickableAt(url, layout.messageUrlsRectList.at(messageUrlIndex), pos, option)) {
+                return true;
+            }
+            ++messageUrlIndex;
+        }
+    }
+    return false;
+}
+
 bool MessageListDelegate::mouseEvent(QEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index)
 {
     const QEvent::Type eventType = event->type();
@@ -859,16 +961,14 @@ bool MessageListDelegate::mouseEvent(QEvent *event, const QStyleOptionViewItem &
 
         if (auto react = message->reactions()) {
             if (!react->isEmpty() && !mRocketChatAccount->offlineMode()) {
-                const QRect reactionsRect(layout.senderRect.x(), layout.reactionsY, layout.usableRect.width(), layout.reactionsHeight);
-                if (mHelperReactions->handleMouseEvent(mev, reactionsRect, option, message)) {
+                if (mHelperReactions->handleMouseEvent(mev, reactionsRect(layout), option, message)) {
                     return true;
                 }
             }
         }
         if (message->threadCount() > 0 && !mRocketChatAccount->offlineMode()) {
             qCDebug(RUQOLA_THREAD_MESSAGE_WIDGETS_LOG) << "Click on thread area";
-            const QRect threadRect(layout.usableRect.x(), layout.repliesY, layout.usableRect.width(), layout.repliesHeight);
-            if (threadRect.contains(mev->pos())) {
+            if (threadRect(layout).contains(mev->pos())) {
                 const QString threadMessagePreview = index.data(MessagesModel::ThreadMessagePreview).toString();
                 qCDebug(RUQOLA_THREAD_MESSAGE_WIDGETS_LOG) << "Click on thread area: " << message->messageId();
                 const bool threadIsFollowing = message->replies() ? message->replies()->replies().contains(mRocketChatAccount->userId()) : false;
@@ -883,8 +983,7 @@ bool MessageListDelegate::mouseEvent(QEvent *event, const QStyleOptionViewItem &
             }
         }
         if (!message->discussionRoomId().isEmpty()) {
-            const QRect discussionRect(layout.usableRect.x(), layout.repliesY + layout.repliesHeight, layout.usableRect.width(), layout.discussionsHeight);
-            if (discussionRect.contains(mev->pos())) {
+            if (discussionRect(layout).contains(mev->pos())) {
                 // qDebug() << " message->discussionRoomId()*****************" << message->discussionRoomId();
                 // We need to fix rest api first
                 mRocketChatAccount->getRoomByTypeAndName(message->discussionRoomId(), u"c"_s);
@@ -1043,8 +1142,7 @@ bool MessageListDelegate::helpEvent(QHelpEvent *helpEvent, QAbstractItemView *vi
         const MessageListLayoutBase::Layout layout = doLayout(option, index);
         if (auto react = message->reactions()) {
             if (!react->isEmpty()) {
-                const QRect reactionsRect(layout.senderRect.x(), layout.reactionsY, layout.usableRect.width(), layout.reactionsHeight);
-                if (mHelperReactions->handleHelpEvent(helpEvent, view, reactionsRect, option, message)) {
+                if (mHelperReactions->handleHelpEvent(helpEvent, view, reactionsRect(layout), option, message)) {
                     return true;
                 }
             }

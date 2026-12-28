@@ -254,4 +254,9 @@ RocketChatAccount *ModerationReportInfoDelegate::rocketChatAccount([[maybe_unuse
     return mRocketChatAccount;
 }
 
+QRect ModerationReportInfoDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
 #include "moc_moderationreportinfodelegate.cpp"

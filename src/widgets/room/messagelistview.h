@@ -76,6 +76,7 @@ Q_SIGNALS:
 protected:
     [[nodiscard]] QString selectedText(const QModelIndex &index) override;
     [[nodiscard]] bool hasSelection() const override;
+    [[nodiscard]] Qt::CursorShape cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const override;
 
 private:
     LIBRUQOLAWIDGETS_NO_EXPORT void slotEditMessage(const QModelIndex &index);

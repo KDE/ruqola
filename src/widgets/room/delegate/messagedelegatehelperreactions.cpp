@@ -20,6 +20,8 @@
 #include <QStyleOptionViewItem>
 #include <QToolTip>
 
+#include <algorithm>
+
 MessageDelegateHelperReactions::MessageDelegateHelperReactions(RocketChatAccount *account)
     : mEmojiFont(Utils::emojiFontName())
     , mRocketChatAccount(account)
@@ -236,6 +238,14 @@ bool MessageDelegateHelperReactions::handleMouseEvent(QMouseEvent *mouseEvent, Q
         }
     }
     return false;
+}
+
+bool MessageDelegateHelperReactions::isClickableAt(const QList<Reaction> &reactions, QRect reactionsRect, QPoint pos, const QStyleOptionViewItem &option) const
+{
+    const QList<ReactionLayout> layouts = layoutReactions(reactions, reactionsRect, option);
+    return std::any_of(layouts.cbegin(), layouts.cend(), [pos](const ReactionLayout &layout) {
+        return layout.reactionRect.contains(pos);
+    });
 }
 
 bool MessageDelegateHelperReactions::handleHelpEvent(QHelpEvent *helpEvent,

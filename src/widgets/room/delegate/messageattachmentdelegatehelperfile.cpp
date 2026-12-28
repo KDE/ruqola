@@ -110,6 +110,12 @@ QPoint MessageAttachmentDelegateHelperFile::adaptMousePosition(const QPoint &pos
     return relativePos;
 }
 
+QRect MessageAttachmentDelegateHelperFile::linkRect(const FileLayout &layout, QRect attachmentsRect, const QStyleOptionViewItem &option)
+{
+    const QSize linkSize = option.fontMetrics.size(Qt::TextSingleLine, layout.title);
+    return {QPoint(attachmentsRect.x(), attachmentsRect.y() + layout.y), linkSize};
+}
+
 bool MessageAttachmentDelegateHelperFile::handleMouseEvent(const MessageAttachment &msgAttach,
                                                            QMouseEvent *mouseEvent,
                                                            QRect attachmentsRect,
@@ -127,10 +133,7 @@ bool MessageAttachmentDelegateHelperFile::handleMouseEvent(const MessageAttachme
             return true;
         }
         if (!layout.link.isEmpty()) {
-            const int y = attachmentsRect.y() + layout.y;
-            const QSize linkSize = option.fontMetrics.size(Qt::TextSingleLine, layout.title);
-            const QRect linkRect(attachmentsRect.x(), y, linkSize.width(), linkSize.height());
-            if (linkRect.contains(pos)) {
+            if (linkRect(layout, attachmentsRect, option).contains(pos)) {
                 if (layout.downloadButtonRect.isValid()) {
                     handleDownloadClicked(layout.link, const_cast<QWidget *>(option.widget));
                 } else {
@@ -146,4 +149,19 @@ bool MessageAttachmentDelegateHelperFile::handleMouseEvent(const MessageAttachme
     }
 
     return MessageAttachmentDelegateHelperBase::handleMouseEvent(msgAttach, mouseEvent, attachmentsRect, option, index);
+}
+
+bool MessageAttachmentDelegateHelperFile::isClickableAt(const MessageAttachment &msgAttach,
+                                                        QRect attachmentsRect,
+                                                        QPoint pos,
+                                                        const QStyleOptionViewItem &option)
+{
+    const FileLayout layout = doLayout(msgAttach, option, attachmentsRect.width());
+    if (layout.downloadButtonRect.translated(attachmentsRect.topLeft()).contains(pos)) {
+        return true;
+    }
+    if (!layout.link.isEmpty() && linkRect(layout, attachmentsRect, option).contains(pos)) {
+        return true;
+    }
+    return MessageAttachmentDelegateHelperBase::isClickableAt(msgAttach, attachmentsRect, pos, option);
 }

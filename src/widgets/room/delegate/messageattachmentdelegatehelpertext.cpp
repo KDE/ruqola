@@ -147,6 +147,25 @@ bool MessageAttachmentDelegateHelperText::handleMouseEvent(const MessageAttachme
     return MessageAttachmentDelegateHelperBase::handleMouseEvent(msgAttach, mouseEvent, attachmentsRect, option, index);
 }
 
+bool MessageAttachmentDelegateHelperText::isClickableAt(const MessageAttachment &msgAttach,
+                                                        QRect attachmentsRect,
+                                                        QPoint pos,
+                                                        const QStyleOptionViewItem &option)
+{
+    const TextLayout layout = layoutText(msgAttach, option, attachmentsRect.width(), attachmentsRect.height());
+    const QPoint relativeToAttachment = pos - attachmentsRect.topLeft();
+    if (layout.hideShowButtonRect.contains(relativeToAttachment)) {
+        return true;
+    }
+    if (!msgAttach.link().isEmpty() && layout.titleRect.contains(relativeToAttachment)) {
+        return true;
+    }
+    if (!documentIsShown(layout)) {
+        return false;
+    }
+    return MessageAttachmentDelegateHelperBase::isClickableAt(msgAttach, attachmentsRect, pos, option);
+}
+
 MessageAttachmentDelegateHelperText::TextLayout MessageAttachmentDelegateHelperText::layoutText(const MessageAttachment &msgAttach,
                                                                                                 const QStyleOptionViewItem &option,
                                                                                                 int attachmentsWidth,

@@ -17,6 +17,8 @@
 #include <QPainter>
 #include <QStyleOptionViewItem>
 
+#include <algorithm>
+
 using namespace Qt::Literals::StringLiterals;
 MessageAttachmentDelegateHelperActions::MessageAttachmentDelegateHelperActions(RocketChatAccount *account,
                                                                                QListView *view,
@@ -141,6 +143,17 @@ bool MessageAttachmentDelegateHelperActions::handleMouseEvent(const MessageAttac
         }
     }
     return false;
+}
+
+bool MessageAttachmentDelegateHelperActions::isClickableAt(const MessageAttachmentActions &act,
+                                                           QRect attachmentsRect,
+                                                           QPoint pos,
+                                                           const QStyleOptionViewItem &option) const
+{
+    const ActionsLayout layout = layoutActions(act, option, attachmentsRect.width());
+    return std::any_of(layout.buttonList.cbegin(), layout.buttonList.cend(), [relativePos = pos - attachmentsRect.topLeft()](const ButtonLayout &button) {
+        return button.buttonRect.contains(relativePos);
+    });
 }
 
 MessageAttachmentDelegateHelperActions::ActionsLayout MessageAttachmentDelegateHelperActions::layoutActions(const MessageAttachmentActions &act,

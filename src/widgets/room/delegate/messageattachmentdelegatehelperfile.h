@@ -28,6 +28,7 @@ public:
                                         QRect attachmentsRect,
                                         const QStyleOptionViewItem &option,
                                         const QModelIndex &index) override;
+    [[nodiscard]] bool isClickableAt(const MessageAttachment &msgAttach, QRect attachmentsRect, QPoint pos, const QStyleOptionViewItem &option) override;
 
 private:
     struct FileLayout {
@@ -44,6 +45,7 @@ private:
     [[nodiscard]] LIBRUQOLAWIDGETS_NO_EXPORT FileLayout doLayout(const MessageAttachment &msgAttach,
                                                                  const QStyleOptionViewItem &option,
                                                                  int attachmentsWidth) const;
+    [[nodiscard]] static LIBRUQOLAWIDGETS_NO_EXPORT QRect linkRect(const FileLayout &layout, QRect attachmentsRect, const QStyleOptionViewItem &option);
     LIBRUQOLAWIDGETS_NO_EXPORT void handleDownloadClicked(const QString &link, QWidget *widget);
     friend class MessageDelegateHelperFileTest;
     [[nodiscard]] LIBRUQOLAWIDGETS_NO_EXPORT QPoint adaptMousePosition(const QPoint &pos,

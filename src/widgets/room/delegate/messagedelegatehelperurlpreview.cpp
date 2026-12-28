@@ -322,6 +322,23 @@ bool MessageDelegateHelperUrlPreview::handleMouseEvent(const MessageUrl &message
     return false;
 }
 
+bool MessageDelegateHelperUrlPreview::isClickableAt(const MessageUrl &messageUrl, QRect previewRect, QPoint pos, const QStyleOptionViewItem &option)
+{
+    // The rect is null for a url without preview
+    if (!previewRect.contains(pos)) {
+        return false;
+    }
+    const PreviewLayout layout = layoutPreview(messageUrl, option, previewRect.width(), previewRect.height());
+    const QPoint posInPreview = pos - previewRect.topLeft();
+    if (layout.hideShowButtonRect.contains(posInPreview)) {
+        return true;
+    }
+    if (!layout.isShown) {
+        return layout.collapsedTitleRect.contains(posInPreview);
+    }
+    return !urlAt(option, messageUrl, previewRect, pos).isEmpty();
+}
+
 int MessageDelegateHelperUrlPreview::charPosition(const QTextDocument *doc, const PreviewLayout &layout, QRect previewRect, const QPoint &pos)
 {
     return doc->documentLayout()->hitTest(relativePos(pos, layout, previewRect), Qt::FuzzyHit);

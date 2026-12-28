@@ -329,4 +329,9 @@ RocketChatAccount *NotificationHistoryDelegate::rocketChatAccount(const QModelIn
     return Ruqola::self()->accountManager()->accountFromName(accountName);
 }
 
+QRect NotificationHistoryDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
 #include "moc_notificationhistorydelegate.cpp"

@@ -25,6 +25,7 @@ public:
                                         QRect attachmentsRect,
                                         const QStyleOptionViewItem &option,
                                         const QModelIndex &index) override;
+    [[nodiscard]] bool isClickableAt(const MessageAttachment &msgAttach, QRect attachmentsRect, QPoint pos, const QStyleOptionViewItem &option) override;
 
 private:
     struct VideoLayout {

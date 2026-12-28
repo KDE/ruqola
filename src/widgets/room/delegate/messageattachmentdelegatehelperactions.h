@@ -23,6 +23,7 @@ public:
                                                 QRect attachmentsRect,
                                                 const QStyleOptionViewItem &option,
                                                 const QModelIndex &index);
+    [[nodiscard]] bool isClickableAt(const MessageAttachmentActions &act, QRect attachmentsRect, QPoint pos, const QStyleOptionViewItem &option) const;
 
 private:
     struct ButtonLayout {

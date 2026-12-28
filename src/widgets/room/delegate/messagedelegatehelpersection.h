@@ -30,6 +30,7 @@ public:
 
     [[nodiscard]] bool
     handleMouseEvent(const Block &block, QMouseEvent *mouseEvent, QRect blocksRect, const QStyleOptionViewItem &option, const QModelIndex &index) override;
+    [[nodiscard]] bool isClickableAt(const Block &block, QRect blocksRect, QPoint pos, const QStyleOptionViewItem &option) const override;
 
 private:
     struct SectionLayout {

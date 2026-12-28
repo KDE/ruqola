@@ -47,6 +47,9 @@ public:
     [[nodiscard]] virtual bool
     handleHelpEvent(QHelpEvent *helpEvent, QRect messageRect, const MessageAttachment &msgAttach, const QStyleOptionViewItem &option);
 
+    /// Whether a click at @p pos (in viewport coordinates) triggers an action
+    [[nodiscard]] virtual bool isClickableAt(const MessageAttachment &msgAttach, QRect attachmentsRect, QPoint pos, const QStyleOptionViewItem &option);
+
     [[nodiscard]] QString urlAt(const QStyleOptionViewItem &option, const MessageAttachment &msgAttach, QRect attachmentsRect, QPoint pos);
 
     [[nodiscard]] virtual bool contextMenu(const QPoint &pos,

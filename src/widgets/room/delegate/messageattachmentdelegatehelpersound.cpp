@@ -116,6 +116,20 @@ bool MessageAttachmentDelegateHelperSound::handleMouseEvent(const MessageAttachm
     return MessageAttachmentDelegateHelperBase::handleMouseEvent(msgAttach, mouseEvent, attachmentsRect, option, index);
 }
 
+bool MessageAttachmentDelegateHelperSound::isClickableAt(const MessageAttachment &msgAttach,
+                                                         QRect attachmentsRect,
+                                                         QPoint pos,
+                                                         const QStyleOptionViewItem &option)
+{
+    const SoundLayout layout = layoutSound(msgAttach, option, attachmentsRect.width());
+    const QPoint relativePos = pos - attachmentsRect.topLeft();
+    if (layout.downloadButtonRect.contains(relativePos) || layout.playerVolumeButtonRect.contains(relativePos)
+        || QRect(QPoint(), layout.titleSize).contains(relativePos)) {
+        return true;
+    }
+    return MessageAttachmentDelegateHelperBase::isClickableAt(msgAttach, attachmentsRect, pos, option);
+}
+
 MessageAttachmentDelegateHelperSound::SoundLayout
 MessageAttachmentDelegateHelperSound::layoutSound(const MessageAttachment &msgAttach, const QStyleOptionViewItem &option, int attachmentsWidth) const
 {

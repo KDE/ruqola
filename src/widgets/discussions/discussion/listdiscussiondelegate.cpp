@@ -285,4 +285,17 @@ RocketChatAccount *ListDiscussionDelegate::rocketChatAccount([[maybe_unused]] co
     return mRocketChatAccount;
 }
 
+QRect ListDiscussionDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
+Qt::CursorShape ListDiscussionDelegate::cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    if (openDiscussionRect(doLayout(option, index), option).contains(pos)) {
+        return Qt::PointingHandCursor;
+    }
+    return MessageListDelegateBase::cursorShapeAt(pos, option, index);
+}
+
 #include "moc_listdiscussiondelegate.cpp"

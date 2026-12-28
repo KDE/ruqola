@@ -20,4 +20,6 @@ private Q_SLOTS:
     void shouldIgnoreUpdatesForInvalidatedMessage();
     void layoutChecks_data();
     void layoutChecks();
+    void shouldShowPointingHandOverLinks();
+    void shouldDetectClickableAreas();
 };

@@ -202,4 +202,9 @@ RocketChatAccount *BannerInfoListViewDelegate::rocketChatAccount([[maybe_unused]
     return mRocketChatAccount;
 }
 
+QRect BannerInfoListViewDelegate::textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const
+{
+    return doLayout(option, index).textRect;
+}
+
 #include "moc_bannerinfolistviewdelegate.cpp"

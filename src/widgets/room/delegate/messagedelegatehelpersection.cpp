@@ -156,6 +156,13 @@ bool MessageDelegateHelperSection::handleMouseEvent(const Block &block,
     return false;
 }
 
+bool MessageDelegateHelperSection::isClickableAt(const Block &block, QRect blocksRect, QPoint pos, const QStyleOptionViewItem &option) const
+{
+    const SectionLayout layout = layoutSection(block, option);
+    const QPoint relativePos = pos - blocksRect.topLeft();
+    return layout.buttonRect.contains(relativePos) || layout.menuRect.contains(relativePos);
+}
+
 MessageDelegateHelperSection::SectionLayout
 MessageDelegateHelperSection::layoutSection(const Block &block, const QStyleOptionViewItem &option, [[maybe_unused]] int blockRectWidth)
 {

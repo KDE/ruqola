@@ -26,6 +26,8 @@ public:
 
     [[nodiscard]] bool maybeStartDrag(QMouseEvent *event, const QStyleOptionViewItem &option, const QModelIndex &index) override;
 
+    [[nodiscard]] QRect textRect(const QStyleOptionViewItem &option, const QModelIndex &index) const override;
+
 protected:
     [[nodiscard]] RocketChatAccount *rocketChatAccount(const QModelIndex &index) const override;
 

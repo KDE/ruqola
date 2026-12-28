@@ -36,6 +36,7 @@ public:
     [[nodiscard]] bool handleHelpEvent(QHelpEvent *helpEvent, QWidget *view, QRect reactionsRect, const QStyleOptionViewItem &option, const Message *message);
 
     void setRocketChatAccount(RocketChatAccount *newRocketChatAccount);
+    [[nodiscard]] bool isClickableAt(const QList<Reaction> &reactions, QRect reactionsRect, QPoint pos, const QStyleOptionViewItem &option) const;
 
 private:
     Q_DISABLE_COPY(MessageDelegateHelperReactions)
