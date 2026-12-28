@@ -61,6 +61,8 @@ protected:
 
     QList<PluginTextInterface *> mPluginTextInterface;
 
+    [[nodiscard]] virtual Qt::CursorShape cursorShapeAt(QPoint pos, const QStyleOptionViewItem &option, const QModelIndex &index) const;
+
 private:
     LIBRUQOLAWIDGETS_NO_EXPORT bool handleMouseEvent(QMouseEvent *event);
     bool mAtBottom = true;

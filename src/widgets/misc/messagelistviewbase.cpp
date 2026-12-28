@@ -91,7 +91,10 @@ void MessageListViewBase::updateVerticalPageStep()
 
 bool MessageListViewBase::handleMouseEvent(QMouseEvent *event)
 {
+    const bool isHovering = event->type() == QEvent::MouseMove && event->buttons() == Qt::NoButton;
+    Qt::CursorShape shape = Qt::ArrowCursor;
     const QPersistentModelIndex index = indexAt(event->pos());
+    bool mouseEventSuccess = true;
     if (index.isValid()) {
         // When the cursor hovers another message, hide/show the reaction icon accordingly
         if (mCurrentIndex != index) {
@@ -106,13 +109,25 @@ bool MessageListViewBase::handleMouseEvent(QMouseEvent *event)
 
         QStyleOptionViewItem options = listViewOptions();
         options.rect = visualRect(mCurrentIndex);
-        if (mouseEvent(event, options, mCurrentIndex)) {
+        mouseEventSuccess = mouseEvent(event, options, mCurrentIndex);
+        if (mouseEventSuccess) {
             update(mCurrentIndex);
-        } else {
-            return false;
+        }
+        if (isHovering) {
+            shape = cursorShapeAt(event->pos(), options, mCurrentIndex);
         }
     }
-    return true;
+    if (isHovering && viewport()->cursor().shape() != shape) {
+        viewport()->setCursor(shape);
+    }
+    return mouseEventSuccess;
+}
+
+Qt::CursorShape MessageListViewBase::cursorShapeAt([[maybe_unused]] QPoint pos,
+                                                   [[maybe_unused]] const QStyleOptionViewItem &option,
+                                                   [[maybe_unused]] const QModelIndex &index) const
+{
+    return Qt::ArrowCursor;
 }
 
 void MessageListViewBase::mouseReleaseEvent(QMouseEvent *event)
