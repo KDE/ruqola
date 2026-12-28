@@ -1,12 +1,6 @@
 # SPDX-FileCopyrightText: 2020-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
-add_library(
-    libruqolawidgets
-    misc/clearaftercombobox.h
-    misc/clearaftercombobox.cpp
-    dialogs/viewhistorymessagewidget.h
-    dialogs/viewhistorymessagewidget.cpp
-)
+add_library(libruqolawidgets)
 
 if(TARGET KF6::UserFeedbackWidgets)
     target_sources(
@@ -464,6 +458,8 @@ target_sources(
         dialogs/unbanuserswidget.cpp
         dialogs/showbannedusersdelegate.h
         dialogs/showbannedusersdelegate.cpp
+        dialogs/viewhistorymessagewidget.h
+        dialogs/viewhistorymessagewidget.cpp
         category/categorydialog.h
         category/categorydialog.cpp
         category/categorywidget.h
@@ -559,6 +555,8 @@ target_sources(
         misc/passwordvalidatewidget.cpp
         misc/jsonplaintexteditwidget.h
         misc/jsonplaintexteditwidget.cpp
+        misc/clearaftercombobox.h
+        misc/clearaftercombobox.cpp
         myaccount/myaccount2e2configurewidget.cpp
         myaccount/myaccount2e2configurewidget.h
         myaccount/myaccount2faconfigurewidget.cpp
