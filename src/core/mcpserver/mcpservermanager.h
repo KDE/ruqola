@@ -19,6 +19,6 @@ public:
     void reloadConfig();
 
 private:
-    void loadConfig();
+    void startServer(const TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings &settings);
     AccountManager *const mAccountManager;
 };

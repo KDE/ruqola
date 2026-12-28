@@ -33,6 +33,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KSharedConfig>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolServerUtils>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolSettings>
 namespace
 {
@@ -84,21 +85,34 @@ void McpServerManager::reloadConfig()
     if (isRunning()) {
         stop();
     }
-    loadConfig();
+    if (!RuqolaGlobalConfig::self()->enableMcpServer()) {
+        return;
+    }
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::loadSettings(KSharedConfig::openConfig(),
+                                                                              this,
+                                                                              [this](const TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings &settings) {
+                                                                                  startServer(settings);
+                                                                              });
 }
 
-void McpServerManager::loadConfig()
+void McpServerManager::startServer(const TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings &settings)
 {
-    if (RuqolaGlobalConfig::self()->enableMcpServer()) {
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings settings;
-        const KConfigGroup group(KSharedConfig::openConfig(), u"mcpserver"_s);
-        settings.load(group);
-        if (!settings.isValid()) {
-            qCWarning(RUQOLA_MCP_SERVER_LOG) << "MCP Server settings is invalid";
-            return; // TODO return or opening settings ?
-        }
-        setSettings(settings);
-        start();
+    if (!RuqolaGlobalConfig::self()->enableMcpServer()) {
+        return;
     }
+    if (isRunning()) {
+        stop();
+    }
+    if (!settings.hasValidServerUrl()) {
+        qCWarning(RUQOLA_MCP_SERVER_LOG) << "MCP server settings are invalid";
+        return;
+    }
+    const KConfigGroup group(KSharedConfig::openConfig(), u"Local Server"_s);
+    if (settings.authToken().isEmpty() && group.readEntry("HasAuthToken", false)) {
+        qCWarning(RUQOLA_MCP_SERVER_LOG) << "Authentication token can not be read: MCP server is not started";
+        return;
+    }
+    setSettings(settings);
+    start();
 }
 #include "moc_mcpservermanager.cpp"

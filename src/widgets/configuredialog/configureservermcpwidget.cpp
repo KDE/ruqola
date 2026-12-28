@@ -45,7 +45,11 @@ ConfigureServerMcpWidget::~ConfigureServerMcpWidget() = default;
 
 void ConfigureServerMcpWidget::save()
 {
-    TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::saveSettings(KSharedConfig::openConfig(), mMcpProtocolServerConfigureWidget->settings());
+    // Don't remove the stored token when it's not loaded yet or can't be read
+    if (const auto settings = mMcpProtocolServerConfigureWidget->settings(); mLoadedSettings && settings != *mLoadedSettings) {
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolServerUtils::saveSettings(KSharedConfig::openConfig(), settings);
+        mLoadedSettings = settings;
+    }
     RuqolaGlobalConfig::self()->setEnableMcpServer(mEnabled->isChecked());
     RuqolaGlobalConfig::self()->setAskModify(mConfirmModify->isChecked());
     RuqolaGlobalConfig::self()->save();
@@ -59,6 +63,7 @@ void ConfigureServerMcpWidget::load()
                                                                               this,
                                                                               [this](const TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings &settings) {
                                                                                   mMcpProtocolServerConfigureWidget->setSettings(settings);
+                                                                                  mLoadedSettings = mMcpProtocolServerConfigureWidget->settings();
                                                                               });
 }
 

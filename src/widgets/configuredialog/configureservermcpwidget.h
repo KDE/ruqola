@@ -8,6 +8,8 @@
 
 #include "libruqolawidgets_private_export.h"
 #include <QWidget>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolSettings>
+#include <optional>
 namespace TextAutoGenerateTextMcpProtocolWidgets
 {
 class McpProtocolServerConfigureWidget;
@@ -28,4 +30,5 @@ private:
     TextAutoGenerateTextMcpProtocolWidgets::McpProtocolServerConfigureWidget *const mMcpProtocolServerConfigureWidget;
     QCheckBox *const mEnabled;
     QCheckBox *const mConfirmModify;
+    std::optional<TextAutoGenerateTextMcpProtocolCore::McpProtocolSettings> mLoadedSettings;
 };
