@@ -8,7 +8,6 @@
 
 #include "ddpapi/ddpmanager.h"
 
-
 #include <QJsonObject>
 
 class DDPClient;

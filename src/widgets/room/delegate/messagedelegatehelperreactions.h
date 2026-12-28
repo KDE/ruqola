@@ -10,6 +10,7 @@
 #include "misc/pixmapcache.h"
 
 #include "messages/reaction.h"
+#include "runninganimatedimage.h"
 #include <QFont>
 #include <QRectF>
 #include <QSize>
@@ -17,8 +18,6 @@
 #include <vector>
 
 class QWidget;
-struct RunningAnimatedImage;
-
 class QHelpEvent;
 class QPainter;
 class QRect;

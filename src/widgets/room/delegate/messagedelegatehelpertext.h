@@ -6,7 +6,6 @@
 
 #pragma once
 
-
 #include "messagedelegatehelperbase.h"
 
 #include <QByteArrayList>

@@ -8,7 +8,6 @@
 
 #include <QDialog>
 
-
 #include "libruqolawidgets_private_export.h"
 
 namespace RocketChatRestApi
