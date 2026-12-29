@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2026-09-27 14:59+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -162,12 +162,12 @@ msgstr "Ny funktion"
 msgid "The following accounts are available:"
 msgstr "Följande konton är tillgängliga:"
 
-#: core/accountmanager.cpp:361
+#: core/accountmanager.cpp:362
 #, kde-format
 msgid "Invalid invite token"
 msgstr "Ogiltig inbjudningssymbol"
 
-#: core/accountmanager.cpp:362
+#: core/accountmanager.cpp:363
 #, kde-format
 msgid "Invite Token is invalid. Creating account canceled."
 msgstr "Inbjudningssymbolen är ogiltig. Skapa konto avbröts."
@@ -187,8 +187,8 @@ msgstr "månad"
 msgid "year"
 msgstr "år"
 
-#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:40
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:51
+#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:41
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:50
 #: widgets/applicationssettingsdialog/applicationssettingsdescriptiontabwidget.cpp:36
 #, kde-format
 msgid "Description"
@@ -200,7 +200,7 @@ msgstr "Beskrivning"
 msgid "Version"
 msgstr "Version"
 
-#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:35
+#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:36
 #, kde-format
 msgid "Categories"
 msgstr "Kategorier"
@@ -697,12 +697,12 @@ msgstr "Ange ämne"
 msgid "Unarchive"
 msgstr "Packa upp"
 
-#: core/customsound/customsoundsmanager.cpp:25
+#: core/customsound/customsoundsmanager.cpp:26
 #, kde-format
 msgid "None"
 msgstr "Ingen"
 
-#: core/customsound/customsoundsmanager.cpp:33
+#: core/customsound/customsoundsmanager.cpp:34
 #: core/model/notificationdesktopdurationpreferencemodel.cpp:53
 #: core/model/notificationpreferencemodel.cpp:48
 #: widgets/dialogs/createsoundmessagewidget.cpp:97
@@ -715,67 +715,67 @@ msgstr "Ingen"
 msgid "Default"
 msgstr "Förval"
 
-#: core/customsound/customsoundsmanager.cpp:43
+#: core/customsound/customsoundsmanager.cpp:44
 #, kde-format
 msgid "Chime"
 msgstr "Klockringning"
 
-#: core/customsound/customsoundsmanager.cpp:51
+#: core/customsound/customsoundsmanager.cpp:52
 #, kde-format
 msgid "Door"
 msgstr "Dörr"
 
-#: core/customsound/customsoundsmanager.cpp:59
+#: core/customsound/customsoundsmanager.cpp:60
 #, kde-format
 msgid "Beep"
 msgstr "Ljudsignal"
 
-#: core/customsound/customsoundsmanager.cpp:67
+#: core/customsound/customsoundsmanager.cpp:68
 #, kde-format
 msgid "Chelle"
 msgstr "Chelle"
 
-#: core/customsound/customsoundsmanager.cpp:75
+#: core/customsound/customsoundsmanager.cpp:76
 #, kde-format
 msgid "Ding"
 msgstr "Ding"
 
-#: core/customsound/customsoundsmanager.cpp:83
+#: core/customsound/customsoundsmanager.cpp:84
 #, kde-format
 msgid "Droplet"
 msgstr "Liten droppe"
 
-#: core/customsound/customsoundsmanager.cpp:91
+#: core/customsound/customsoundsmanager.cpp:92
 #, kde-format
 msgid "Highbell"
 msgstr "Klockcymbal"
 
-#: core/customsound/customsoundsmanager.cpp:99
+#: core/customsound/customsoundsmanager.cpp:100
 #, kde-format
 msgid "Seasons"
 msgstr "Årstider"
 
-#: core/customsound/customsoundsmanager.cpp:106
+#: core/customsound/customsoundsmanager.cpp:107
 #, kde-format
 msgid "Telephone"
 msgstr "Telefon"
 
-#: core/customsound/customsoundsmanager.cpp:114
+#: core/customsound/customsoundsmanager.cpp:115
 #, kde-format
 msgid "Outbound Call Ringing"
 msgstr "Utgående samtal ringer"
 
-#: core/customsound/customsoundsmanager.cpp:122
+#: core/customsound/customsoundsmanager.cpp:123
 #, kde-format
 msgid "Call Ended"
 msgstr "Samtal avslutat"
 
-#: core/customsound/customsoundsmanager.cpp:130
+#: core/customsound/customsoundsmanager.cpp:131
 #, kde-format
 msgid "Dialtone"
 msgstr "Rington"
 
-#: core/customsound/customsoundsmanager.cpp:138
+#: core/customsound/customsoundsmanager.cpp:139
 #, kde-format
 msgid "Ringtone"
 msgstr "Rington"
@@ -871,7 +871,7 @@ msgid "Impossible to start search"
 msgstr "Omöjligt att exportera data."
 
 #: core/mcpserver/common/toolutils.cpp:30 core/model/directoryteamsmodel.cpp:95
-#: core/model/roommodel.cpp:696
+#: core/model/roommodel.cpp:697
 #: widgets/administratordialog/administratorwidget.cpp:57
 #: widgets/administratordialog/roles/rolescopecombobox.cpp:15
 #, kde-format
@@ -879,7 +879,7 @@ msgid "Rooms"
 msgstr "Rum"
 
 #: core/mcpserver/common/toolutils.cpp:32
-#: widgets/databasedialog/exploredatabasedialog.cpp:52
+#: widgets/databasedialog/exploredatabasedialog.cpp:53
 #, kde-format
 msgid "Messages"
 msgstr "Meddelanden"
@@ -927,7 +927,7 @@ msgstr "Skapa direktmeddelande…"
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:45
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:57
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
-#: core/mcpserver/searchusers/searchuserstool.cpp:42
+#: core/mcpserver/searchusers/searchuserstool.cpp:43
 #: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
@@ -1235,7 +1235,7 @@ msgstr "Nerladdning misslyckades: %1"
 msgid "Impossible to start mark room as read job"
 msgstr "Omöjligt att exportera data."
 
-#: core/mcpserver/mcpservermanager.cpp:52
+#: core/mcpserver/mcpservermanager.cpp:53
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr ""
@@ -1304,13 +1304,13 @@ msgstr "Inga meddelanden hittades"
 msgid "Search Rooms"
 msgstr "Sök rum"
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:25
+#: core/mcpserver/searchusers/searchuserstool.cpp:26
 #, fuzzy, kde-format
 #| msgid "Search Users..."
 msgid "Search Users"
 msgstr "Sök användare..."
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:49
+#: core/mcpserver/searchusers/searchuserstool.cpp:50
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No users found"
@@ -1386,120 +1386,120 @@ msgstr ""
 msgid "Impossible to start update room settings job"
 msgstr "Omöjligt att exportera data."
 
-#: core/messages/block/block.cpp:160 core/messages/message.cpp:900
-#: core/model/notificationhistorymodel.cpp:70
+#: core/messages/block/block.cpp:160 core/messages/message.cpp:902
+#: core/model/notificationhistorymodel.cpp:71
 #: widgets/administratorsettingsdialog/administratorsettingswidget.cpp:132
 #, kde-format
 msgid "Conference Call"
 msgstr "Flerpartssamtal"
 
-#: core/messages/message.cpp:800
+#: core/messages/message.cpp:802
 #, kde-format
 msgid "%1 has joined the channel"
 msgstr "%1 har gått med i kanalen"
 
-#: core/messages/message.cpp:802
+#: core/messages/message.cpp:804
 #, kde-format
 msgid "%1 has left the channel"
 msgstr "%1 har lämnat kanalen"
 
-#: core/messages/message.cpp:804
+#: core/messages/message.cpp:806
 #, kde-format
 msgid "%1 left this Team"
 msgstr "%1 lämnade laget"
 
-#: core/messages/message.cpp:807
+#: core/messages/message.cpp:809
 #, kde-format
 msgid "Topic was cleared by: %1"
 msgstr "Ämnet tömdes av: %1"
 
-#: core/messages/message.cpp:809
+#: core/messages/message.cpp:811
 #, kde-format
 msgid "%2 changed topic to: <i>%1</i>"
 msgstr "%2 ändrade ämne till: <i>%1</i>"
 
-#: core/messages/message.cpp:812
+#: core/messages/message.cpp:814
 #, kde-format
 msgid "%2 added %1 to the conversation"
 msgstr "%2 lade till %1 till konversationen"
 
-#: core/messages/message.cpp:814
+#: core/messages/message.cpp:816
 #, kde-format
 msgid "%2 changed room name to <a href=\"ruqola:/room/%1\">#%1</a>"
 msgstr "%2 ändrade rumsnamn till <a href=\"ruqola:/room/%1\">#%1</a>"
 
-#: core/messages/message.cpp:816
+#: core/messages/message.cpp:818
 #, kde-format
 msgid "%2 removed user %1"
 msgstr "%2 tog bort användare %1"
 
-#: core/messages/message.cpp:819
+#: core/messages/message.cpp:821
 #, kde-format
 msgid "Description was cleared by %1"
 msgstr "Beskrivning tömdes av %1"
 
-#: core/messages/message.cpp:821
+#: core/messages/message.cpp:823
 #, kde-format
 msgid "%2 changed room description to %1"
 msgstr "%2 ändrade rumsbeskrivning till %1"
 
-#: core/messages/message.cpp:825
+#: core/messages/message.cpp:827
 #, kde-format
 msgid "Announcement was cleared by %1"
 msgstr "Tillkännagivande tömdes av %1"
 
-#: core/messages/message.cpp:827
+#: core/messages/message.cpp:829
 #, kde-format
 msgid "%2 changed room announcement to %1"
 msgstr "%2 ändrade rummets tillkännagivande till %1"
 
-#: core/messages/message.cpp:830
+#: core/messages/message.cpp:832
 #, kde-format
 msgid "%2 changed room privacy to %1"
 msgstr "%2 ändrade rummets avskildhet till %1"
 
-#: core/messages/message.cpp:832
+#: core/messages/message.cpp:834
 #, kde-format
 msgid "Click to join to video"
 msgstr "Klicka för att gå med i video"
 
-#: core/messages/message.cpp:835
+#: core/messages/message.cpp:837
 #, kde-format
 msgid "Message Deleted"
 msgstr "Meddelande borttaget"
 
-#: core/messages/message.cpp:837
+#: core/messages/message.cpp:839
 #, kde-format
 msgid "Message Pinned"
 msgstr "Meddelande uppsatt"
 
-#: core/messages/message.cpp:839
+#: core/messages/message.cpp:841
 #, kde-format
 msgid "Message Pinned by %1"
 msgstr "Meddelande uppsatt av %1"
 
-#: core/messages/message.cpp:841
+#: core/messages/message.cpp:843
 #, kde-format
 msgid "%1 was unmuted by %2"
 msgstr "%1 slutade tystas av %2"
 
-#: core/messages/message.cpp:843
+#: core/messages/message.cpp:845
 #, kde-format
 msgid "%1 was muted by %2"
 msgstr "%1 tystades av %2"
 
-#: core/messages/message.cpp:845
+#: core/messages/message.cpp:847
 #, kde-format
 msgid "Role '%3' was added to %1 by %2"
 msgstr "Rollen '%3' lades till för %1 av %2"
 
-#: core/messages/message.cpp:847
+#: core/messages/message.cpp:849
 #, kde-format
 msgid "Role '%3' was removed to %1 by %2"
 msgstr "Rollen '%3' togs bort för %1 av %2"
 
 #. i18n("Encrypted message: %1", mText);
-#: core/messages/message.cpp:851
+#: core/messages/message.cpp:853
 #, kde-format
 msgid ""
 "This message is end-to-end encrypted. To view it, you must enter your "
@@ -1508,122 +1508,122 @@ msgstr ""
 "Meddelandet är krypterat från början till slut. För att visa det måste du "
 "skriva in din krypteringsnyckel i dina kontoinställningar."
 
-#: core/messages/message.cpp:853
+#: core/messages/message.cpp:855
 #, kde-format
 msgid "Discussion created about \"%1\""
 msgstr "Diskussion skapad om \"%1\""
 
-#: core/messages/message.cpp:855
+#: core/messages/message.cpp:857
 #, kde-format
 msgid "%1 has joined the conversation"
 msgstr "%1 har gått med i konversationen"
 
-#: core/messages/message.cpp:857
+#: core/messages/message.cpp:859
 #, kde-format
 msgid "This room has been archived by %1"
 msgstr "Rummet har arkiverats av %1"
 
-#: core/messages/message.cpp:859
+#: core/messages/message.cpp:861
 #, kde-format
 msgid "This room has been unarchived by %1"
 msgstr "Rummet har packats upp av %1"
 
-#: core/messages/message.cpp:862 core/messages/message.cpp:909
+#: core/messages/message.cpp:864 core/messages/message.cpp:911
 #, kde-format
 msgid "Unknown action!"
 msgstr "Okänd åtgärd."
 
-#: core/messages/message.cpp:866
+#: core/messages/message.cpp:868
 #, kde-format
 msgid "Welcome %1!"
 msgstr "Välkommen %1!"
 
-#: core/messages/message.cpp:868
+#: core/messages/message.cpp:870
 #, kde-format
 msgid "Room avatar changed by %1"
 msgstr "Rummets avatar ändrad av %1"
 
-#: core/messages/message.cpp:870
+#: core/messages/message.cpp:872
 #, kde-format
 msgid "This room's encryption has been enabled by %1"
 msgstr "Rummets kryptering har aktiverats av %1"
 
-#: core/messages/message.cpp:872
+#: core/messages/message.cpp:874
 #, kde-format
 msgid "This room's encryption has been disabled by %1"
 msgstr "Rummets kryptering har inaktiverats av %1"
 
-#: core/messages/message.cpp:874
+#: core/messages/message.cpp:876
 #, kde-format
 msgid "Room set as Read Only by  %1"
 msgstr "Rummet skrivskyddat av %1"
 
-#: core/messages/message.cpp:876
+#: core/messages/message.cpp:878
 #, kde-format
 msgid "Room added writing permission by %1"
 msgstr "Skrivrättigheter tillagda för rummet av %1"
 
-#: core/messages/message.cpp:878
+#: core/messages/message.cpp:880
 #, kde-format
 msgid "%1 added @%2 to this Team"
 msgstr "%1 lade till @%2 till laget"
 
-#: core/messages/message.cpp:880
+#: core/messages/message.cpp:882
 #, kde-format
 msgid "%1 removed @%2 from this Team"
 msgstr "%1 tog bort @%2 från laget"
 
-#: core/messages/message.cpp:882
+#: core/messages/message.cpp:884
 #, kde-format
 msgid "%1 converted #%2 to a Team"
 msgstr "%1 konverterade #%2 till ett lag"
 
-#: core/messages/message.cpp:884
+#: core/messages/message.cpp:886
 #, kde-format
 msgid "%1 converted #%2 to a Channel"
 msgstr "%1 konverterade #%2 till en kanal"
 
-#: core/messages/message.cpp:886
+#: core/messages/message.cpp:888
 #, kde-format
 msgid "%1 removed #%2 from this Team"
 msgstr "%1 tog bort #%2 från laget"
 
-#: core/messages/message.cpp:888
+#: core/messages/message.cpp:890
 #, kde-format
 msgid "%1 deleted #%2"
 msgstr "%1 tog bort #%2"
 
-#: core/messages/message.cpp:890
+#: core/messages/message.cpp:892
 #, kde-format
 msgid "%1 added #%2 to this Team"
 msgstr "%1 lade till #%2 till laget"
 
-#: core/messages/message.cpp:892
+#: core/messages/message.cpp:894
 #, kde-format
 msgid "Room allowed reacting by %1"
 msgstr "Reaktioner tillåtna för rummet av %1"
 
-#: core/messages/message.cpp:894
+#: core/messages/message.cpp:896
 #, kde-format
 msgid "Room disallowed reacting by %1"
 msgstr "Reaktioner inte tillåtna för rummet av %1"
 
-#: core/messages/message.cpp:896
+#: core/messages/message.cpp:898
 #, kde-format
 msgid "%1 joined this Team"
 msgstr "%1 gick med i laget"
 
-#: core/messages/message.cpp:898
+#: core/messages/message.cpp:900
 #, kde-format
 msgid "%1 key refreshed successfully"
 msgstr "%1 nyckeluppdatering lyckades"
 
-#: core/messages/message.cpp:902
+#: core/messages/message.cpp:904
 #, kde-format
 msgid "%1 banned %2"
 msgstr "%1 bannlyste %2"
 
-#: core/messages/message.cpp:904
+#: core/messages/message.cpp:906
 #, kde-format
 msgid "%1 unbanned %2"
 msgstr "%1 tog bort bannlysning av %2"
@@ -1644,27 +1644,27 @@ msgid "%1 and %2"
 msgstr "%1 och %2"
 
 #: core/model/admincustomemojimodel.cpp:35
-#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:33
-#: core/model/adminrolesmodel.cpp:32 core/model/adminroomsmodel.cpp:32
+#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:33 core/model/adminroomsmodel.cpp:32
 #: core/model/adminusersallmodel.cpp:71
 #: core/model/adminuserspendingmodel.cpp:66
 #: core/model/adminusersstatusmodel.cpp:24
 #: core/model/directoryroomsmodel.cpp:119 core/model/directoryteamsmodel.cpp:93
-#: core/model/directoryusersmodel.cpp:104
+#: core/model/directoryusersmodel.cpp:105
 #: core/model/moderationreportedmessagemodel.cpp:31
 #: core/model/moderationreportedusermodel.cpp:39
 #: core/model/permissionsmodel.cpp:31
 #: core/model/personalaccesstokeninfosmodel.cpp:82
-#: core/model/usersinrolemodel.cpp:89
+#: core/model/usersinrolemodel.cpp:90
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:46
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:48
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:47
 #, kde-format
 msgid "Name"
 msgstr "Namn"
 
 #: core/model/admincustomemojimodel.cpp:37
-#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:31
-#: core/model/adminrolesmodel.cpp:30 core/model/adminroomsmodel.cpp:40
+#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:32
+#: core/model/adminrolesmodel.cpp:31 core/model/adminroomsmodel.cpp:40
 #: core/model/directoryroomsmodel.cpp:125 core/model/directoryteamsmodel.cpp:97
 #: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:41
 #, kde-format
@@ -1676,50 +1676,50 @@ msgstr "Identifierare"
 msgid "Aliases"
 msgstr "Alias"
 
-#: core/model/admininvitemodel.cpp:36
+#: core/model/admininvitemodel.cpp:37
 #, kde-format
 msgid "Token"
 msgstr "Symbol"
 
-#: core/model/admininvitemodel.cpp:38
+#: core/model/admininvitemodel.cpp:39
 #, kde-format
 msgid "Created at"
 msgstr "Skapad"
 
-#: core/model/admininvitemodel.cpp:40
+#: core/model/admininvitemodel.cpp:41
 #, kde-format
 msgid "Uses"
 msgstr "Användningar"
 
-#: core/model/admininvitemodel.cpp:42
+#: core/model/admininvitemodel.cpp:43
 #, fuzzy, kde-format
 #| msgid "Max number of uses"
 msgid "Max uses"
 msgstr "Maximalt antal användningar"
 
-#: core/model/admininvitemodel.cpp:44
+#: core/model/admininvitemodel.cpp:45
 #, kde-format
 msgid "Expiration"
 msgstr "Utgångstid"
 
-#: core/model/admininvitemodel.cpp:105
+#: core/model/admininvitemodel.cpp:106
 #, kde-format
 msgid "Unlimited"
 msgstr "Obegränsad"
 
-#: core/model/admininvitemodel.cpp:114
+#: core/model/admininvitemodel.cpp:115
 #: widgets/dialogs/inviteuserswidget.cpp:152
 #, kde-format
 msgid "Never"
 msgstr "Aldrig"
 
-#: core/model/admininvitemodel.cpp:120
+#: core/model/admininvitemodel.cpp:121
 #, fuzzy, kde-format
 #| msgid "Expired"
 msgid "Expires today"
 msgstr "Utgånget"
 
-#: core/model/admininvitemodel.cpp:122
+#: core/model/admininvitemodel.cpp:123
 #, fuzzy, kde-format
 #| msgid "Expire in %1 days"
 msgid "Expires in 1 day"
@@ -1727,54 +1727,54 @@ msgid_plural "Expires in %1 days"
 msgstr[0] "Går ut om %1 dagar"
 msgstr[1] "Går ut om %1 dagar"
 
-#: core/model/admininvitemodel.cpp:124
+#: core/model/admininvitemodel.cpp:125
 #, kde-format
 msgid "Expired"
 msgstr "Utgånget"
 
-#: core/model/adminoauthmodel.cpp:35
+#: core/model/adminoauthmodel.cpp:36
 #, kde-format
 msgid "Client Id"
 msgstr "Klientidentifikation"
 
-#: core/model/adminoauthmodel.cpp:37
+#: core/model/adminoauthmodel.cpp:38
 #, kde-format
 msgid "Client Secret"
 msgstr "Klienthemlighet"
 
-#: core/model/adminoauthmodel.cpp:39
+#: core/model/adminoauthmodel.cpp:40
 #, kde-format
 msgid "Redirect Url"
 msgstr "Omdirigera webbadress"
 
-#: core/model/adminoauthmodel.cpp:41 core/model/adminusersallmodel.cpp:59
+#: core/model/adminoauthmodel.cpp:42 core/model/adminusersallmodel.cpp:59
 #: core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:130
 #, kde-format
 msgid "Active"
 msgstr "Aktiv"
 
-#: core/model/adminoauthmodel.cpp:44
+#: core/model/adminoauthmodel.cpp:45
 #, kde-format
 msgid "Created At"
 msgstr "Skapad"
 
-#: core/model/adminoauthmodel.cpp:46
+#: core/model/adminoauthmodel.cpp:47
 #, kde-format
 msgid "Created By"
 msgstr "Skapad av "
 
-#: core/model/adminrolesmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:35
 #, kde-format
 msgid "Scope"
 msgstr "Omfattning"
 
-#: core/model/adminrolesmodel.cpp:36
+#: core/model/adminrolesmodel.cpp:37
 #, kde-format
 msgid "Protected"
 msgstr "Skyddad"
 
-#: core/model/adminrolesmodel.cpp:38
+#: core/model/adminrolesmodel.cpp:39
 #, kde-format
 msgid "Two Factors Authentication"
 msgstr "Tvåfaktorsbehörighet"
@@ -1847,7 +1847,7 @@ msgstr "Roll"
 #: core/model/adminusersallmodel.cpp:79 core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:74
 #: core/model/adminuserspendingmodel.cpp:130
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:164
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:165
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:15
 #: widgets/myaccount/myaccountpreferenceconfigurewidget.cpp:292
 #, kde-format
@@ -1856,7 +1856,7 @@ msgstr "Inaktiverad"
 
 #: core/model/adminusersallmodel.cpp:81
 #: core/model/adminuserspendingmodel.cpp:76
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:26
 #, kde-format
 msgid "Status"
 msgstr "Status"
@@ -1898,7 +1898,7 @@ msgstr "länk"
 
 #: core/model/deviceinfomodel.cpp:32
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:59
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:40
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:39
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:42
 #, kde-format
 msgid "Host"
@@ -1954,47 +1954,47 @@ msgstr "Kanaltyp"
 msgid "Belongs To"
 msgstr "Tillhör"
 
-#: core/model/directoryusersmodel.cpp:106 core/model/usersinrolemodel.cpp:91
+#: core/model/directoryusersmodel.cpp:107 core/model/usersinrolemodel.cpp:92
 #, kde-format
 msgid "Emails"
 msgstr "E-post"
 
-#: core/model/directoryusersmodel.cpp:108
+#: core/model/directoryusersmodel.cpp:109
 #, kde-format
 msgid "Join At"
 msgstr "Gå med"
 
-#: core/model/emoticonmodel.cpp:87
+#: core/model/emoticonmodel.cpp:88
 #, kde-format
 msgid "Custom"
 msgstr "Egen"
 
-#: core/model/inputcompletermodel.cpp:40
+#: core/model/inputcompletermodel.cpp:41
 #, kde-format
 msgid "Notify active users in this room"
 msgstr "Underrätta aktiva användare i det här rummet"
 
-#: core/model/inputcompletermodel.cpp:48
+#: core/model/inputcompletermodel.cpp:49
 #, kde-format
 msgid "No result found."
 msgstr "Inga resultat hittades."
 
-#: core/model/inputcompletermodel.cpp:57
+#: core/model/inputcompletermodel.cpp:58
 #, kde-format
 msgid "Notify all in this room"
 msgstr "Underrätta alla i det här rummet"
 
-#: core/model/messagesmodel.cpp:352
+#: core/model/messagesmodel.cpp:355
 #, kde-format
 msgid "Edited at %1 by %2"
 msgstr "Redigerad %1 av %2"
 
-#: core/model/messagesmodel.cpp:564
+#: core/model/messagesmodel.cpp:567
 #, kde-format
 msgid "Ignored Message"
 msgstr "Ignorerat meddelande"
 
-#: core/model/messagesmodel.cpp:574
+#: core/model/messagesmodel.cpp:577
 #, kde-format
 msgid "Only you can see this message"
 msgstr "Bara du kan se meddelandet"
@@ -2035,7 +2035,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: core/model/notificationhistorymodel.cpp:72
+#: core/model/notificationhistorymodel.cpp:73
 #, kde-format
 msgid "Room \"%1\" was added"
 msgstr "Rum \"%1\" tillagt"
@@ -2090,107 +2090,107 @@ msgstr "Tvåfaktorsbehörighet"
 msgid "Last token part"
 msgstr "Sista symboldel"
 
-#: core/model/roommodel.cpp:626
+#: core/model/roommodel.cpp:627
 #, kde-format
 msgid "%1 Mention"
 msgid_plural "%1 Mentions"
 msgstr[0] "%1 omnämnande"
 msgstr[1] "%1 omnämnanden"
 
-#: core/model/roommodel.cpp:630
+#: core/model/roommodel.cpp:631
 #, kde-format
 msgid "%1 Group Mention"
 msgid_plural "%1 Group Mentions"
 msgstr[0] "%1 gruppomnämnande"
 msgstr[1] "%1 gruppomnämnanden"
 
-#: core/model/roommodel.cpp:634
+#: core/model/roommodel.cpp:635
 #, kde-format
 msgid "%1 Unread Threaded Message"
 msgid_plural "%1 Unread Threaded Messages"
 msgstr[0] "%1 oläst meddelande i tråd"
 msgstr[1] "%1 olästa meddelanden i tråd"
 
-#: core/model/roommodel.cpp:638
+#: core/model/roommodel.cpp:639
 #, kde-format
 msgid "%1 Unread Message"
 msgid_plural "%1 Unread Messages"
 msgstr[0] "%1 oläst meddelande"
 msgstr[1] "%1 olästa meddelanden"
 
-#: core/model/roommodel.cpp:664
+#: core/model/roommodel.cpp:665
 #, kde-format
 msgid "Teams Room"
 msgstr "Rum för lag"
 
-#: core/model/roommodel.cpp:670
+#: core/model/roommodel.cpp:671
 #, kde-format
 msgid "Private Room"
 msgstr "Privat rum"
 
-#: core/model/roommodel.cpp:672
+#: core/model/roommodel.cpp:673
 #, kde-format
 msgid "Discussion Room"
 msgstr "Diskussionsrum"
 
-#: core/model/roommodel.cpp:676
+#: core/model/roommodel.cpp:677
 #, kde-format
 msgid "Channel Room"
 msgstr "Kanalrum"
 
-#: core/model/roommodel.cpp:690 widgets/dialogs/showtheadscombobox.cpp:16
+#: core/model/roommodel.cpp:691 widgets/dialogs/showtheadscombobox.cpp:16
 #, kde-format
 msgid "Unread"
 msgstr "Oläst"
 
-#: core/model/roommodel.cpp:692
+#: core/model/roommodel.cpp:693
 #, kde-format
 msgid "Favorites"
 msgstr "Favoriter"
 
-#: core/model/roommodel.cpp:694
+#: core/model/roommodel.cpp:695
 #, kde-format
 msgid "Teams"
 msgstr "Lag"
 
-#: core/model/roommodel.cpp:698
+#: core/model/roommodel.cpp:699
 #, kde-format
 msgid "Discussions"
 msgstr "Diskussioner"
 
-#: core/model/roommodel.cpp:700
+#: core/model/roommodel.cpp:701
 #, kde-format
 msgid "Private Messages"
 msgstr "Privata meddelanden"
 
-#: core/model/roommodel.cpp:702 core/model/usersforroommodel.cpp:314
+#: core/model/roommodel.cpp:703 core/model/usersforroommodel.cpp:316
 #, kde-format
 msgid "Unknown"
 msgstr "Okänt"
 
-#: core/model/roommodel.cpp:704
+#: core/model/roommodel.cpp:705
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Calls"
 msgstr "Inkommande samtal"
 
-#: core/model/roommodel.cpp:706
+#: core/model/roommodel.cpp:707
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Live Chats"
 msgstr "Inkommande samtal"
 
-#: core/model/roommodel.cpp:708
+#: core/model/roommodel.cpp:709
 #, kde-format
 msgid "Open Live chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:710
+#: core/model/roommodel.cpp:711
 #, kde-format
 msgid "On Hold Chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:712
+#: core/model/roommodel.cpp:713
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Start Conversation"
@@ -2383,12 +2383,12 @@ msgstr "Dölj \"Rummets beskrivning ändrades\" meddelanden"
 msgid "Hide \"Joined this Team\" messages"
 msgstr "Dölj \"Användare lämnade lag\" meddelanden"
 
-#: core/model/teamroomsmodel.cpp:36
+#: core/model/teamroomsmodel.cpp:38
 #, kde-format
 msgid "(Autojoin)"
 msgstr "(automatiskt anslutning)"
 
-#: core/model/usersforroommodel.cpp:304 core/room.cpp:1194
+#: core/model/usersforroommodel.cpp:306 core/room.cpp:1197
 #, kde-format
 msgid "Owner"
 msgstr "Ägare"
@@ -2437,7 +2437,7 @@ msgctxt "WARNING!!!!!!: PLEASE We need a space between after </strong>"
 msgid "<strong>%1</strong> are typing..."
 msgstr "<strong>%1</strong> skriver ..."
 
-#: core/rocketchataccount.cpp:795
+#: core/rocketchataccount.cpp:801
 #, kde-format
 msgid ""
 "REST: %1\n"
@@ -2446,22 +2446,22 @@ msgstr ""
 "REST: %1\n"
 "DDP: %2"
 
-#: core/rocketchataccount.cpp:803 core/rocketchataccount.cpp:816
+#: core/rocketchataccount.cpp:809 core/rocketchataccount.cpp:822
 #, kde-format
 msgid "Not connected"
 msgstr "Inte ansluten"
 
-#: core/rocketchataccount.cpp:810
+#: core/rocketchataccount.cpp:816
 #, kde-format
 msgid "Not connected yet"
 msgstr "Inte ansluten ännu"
 
-#: core/rocketchataccount.cpp:3323
+#: core/rocketchataccount.cpp:3329
 #, kde-format
 msgid "Room Added"
 msgstr "Rum tillagt"
 
-#: core/rocketchataccount.cpp:3324
+#: core/rocketchataccount.cpp:3330
 #, kde-format
 msgid "A new room was added in '%1'."
 msgstr "Ett nytt rum har lagts till i '%1'."
@@ -2476,27 +2476,27 @@ msgstr "Konto tillagt"
 msgid "A new account was added."
 msgstr "Ett nytt konto har lagts till."
 
-#: core/room.cpp:1197
+#: core/room.cpp:1200
 #, kde-format
 msgid "Leader"
 msgstr "Ledare"
 
-#: core/room.cpp:1200
+#: core/room.cpp:1203
 #, kde-format
 msgid "Moderator"
 msgstr "Moderator"
 
-#: core/room.cpp:1731
+#: core/room.cpp:1734
 #, kde-format
 msgid "Channel is read only."
 msgstr "Kanalen är skrivskyddad."
 
-#: core/room.cpp:1734
+#: core/room.cpp:1737
 #, kde-format
 msgid "You have blocked this channel."
 msgstr "Du har blockerat kanalen."
 
-#: core/room.cpp:1737
+#: core/room.cpp:1740
 #, kde-format
 msgid "Channel was blocked."
 msgstr "Kanalen har blockerats."
@@ -2627,48 +2627,48 @@ msgstr ""
 msgid "List of Tools:"
 msgstr "Redigera rum"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:57
+#: core/timestamp/timestampinmessagesconverter.cpp:56
 #, kde-format
 msgid "Now"
 msgstr "Nu"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:61
+#: core/timestamp/timestampinmessagesconverter.cpp:60
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:65
+#: core/timestamp/timestampinmessagesconverter.cpp:64
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "%1 minut"
 msgstr[1] "%1 minuter"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:69
+#: core/timestamp/timestampinmessagesconverter.cpp:68
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "%1 timme"
 msgstr[1] "%1 timmar"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:73
+#: core/timestamp/timestampinmessagesconverter.cpp:72
 #, kde-format
 msgid "%1 day"
 msgid_plural "%1 days"
 msgstr[0] "%1 dag"
 msgstr[1] "%1 dagar"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:81
-#: core/timestamp/timestampinmessagesconverter.cpp:90
+#: core/timestamp/timestampinmessagesconverter.cpp:80
+#: core/timestamp/timestampinmessagesconverter.cpp:89
 #, kde-format
 msgid "%1 year"
 msgid_plural "%1 years"
 msgstr[0] "%1 år"
 msgstr[1] "%1 år"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:88
+#: core/timestamp/timestampinmessagesconverter.cpp:87
 #, kde-format
 msgid "%1 month"
 msgid_plural "%1 months"
@@ -2690,22 +2690,22 @@ msgstr "Saknar översättarinformation. Det är ett fel."
 msgid "Translation was interrupted as the translator engine changed."
 msgstr "Översättning avbröts eftersom översättningsgränssnitt ändrades."
 
-#: core/user.cpp:234
+#: core/user.cpp:235
 #, kde-format
 msgid "User"
 msgstr "Användare"
 
-#: core/user.cpp:236
+#: core/user.cpp:237
 #, kde-format
 msgid "Administrator"
 msgstr "Administratör"
 
-#: core/user.cpp:238
+#: core/user.cpp:239
 #, kde-format
 msgid "Bot"
 msgstr "Bot"
 
-#: core/user.cpp:408
+#: core/user.cpp:409
 #, fuzzy, kde-format
 #| msgctxt "@info:status"
 #| msgid "Failed: %1"
@@ -2729,23 +2729,23 @@ msgstr "Upptagen"
 msgid "Away"
 msgstr "Borta"
 
-#: core/videoconference/videoconferenceinfo.cpp:278
-#: core/videoconference/videoconferenceinfo.cpp:280
+#: core/videoconference/videoconferenceinfo.cpp:279
+#: core/videoconference/videoconferenceinfo.cpp:281
 #, kde-format
 msgid "Call was not answered"
 msgstr "Samtal besvarades inte"
 
-#: core/videoconference/videoconferenceinfo.cpp:282
+#: core/videoconference/videoconferenceinfo.cpp:283
 #, kde-format
 msgid "Call ended"
 msgstr "Samtal avslutat"
 
-#: core/videoconference/videoconferenceinfo.cpp:286
+#: core/videoconference/videoconferenceinfo.cpp:287
 #, kde-format
 msgid "Waiting for answer"
 msgstr "Väntar på svar"
 
-#: core/videoconference/videoconferenceinfo.cpp:288
+#: core/videoconference/videoconferenceinfo.cpp:289
 #, kde-format
 msgid "Call ongoing"
 msgstr "Samtal pågår"
@@ -3688,10 +3688,10 @@ msgstr "Den egna emojins namn och dess alias ska vara annorlunda."
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:61
-#: widgets/dialogs/channelinfoeditablewidget.cpp:55
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/dialogs/channelinfoeditablewidget.cpp:56
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
-#: widgets/dialogs/createnewchannelwidget.cpp:36
+#: widgets/dialogs/createnewchannelwidget.cpp:35
 #: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
@@ -4013,7 +4013,7 @@ msgstr "Visa modereringsmeddelanden"
 #: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
-#: widgets/room/commandpreviewwidget.cpp:171
+#: widgets/room/commandpreviewwidget.cpp:172
 #: widgets/room/usersinroomwidget.cpp:177
 #, kde-format
 msgid "Loading…"
@@ -4035,7 +4035,7 @@ msgstr[0] "%1 meddelande i rummet"
 msgstr[1] "%1 meddelanden i rummet"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:39
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:36
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search moderation message…"
@@ -4060,7 +4060,7 @@ msgid "See messages"
 msgstr "Visa meddelanden"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:146
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:142
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Dismiss reports"
@@ -4073,14 +4073,14 @@ msgid "Delete all Messages"
 msgstr "Ta bort alla meddelanden"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:155
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:148
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:147
 #, kde-format
 msgctxt "@action"
 msgid "Deactivate user"
 msgstr "Inaktiverade användare"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:167
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:159
 #, kde-format
 msgid ""
 "User will be unable to log in unless reactivated.\n"
@@ -4091,7 +4091,7 @@ msgstr ""
 "respektive rum."
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:168
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:161
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
 #, kde-format
 msgctxt "@title:window"
 msgid "Deactivate User"
@@ -4132,13 +4132,13 @@ msgctxt "@title:window"
 msgid "Delete All Messages"
 msgstr "Ta bort alla meddelanden"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:64
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:63
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No reported user found"
 msgstr "Ingen användare hittades"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:68
 #, fuzzy, kde-format
 #| msgid "%1 user (Total: %2)"
 #| msgid_plural "%1 users (Total: %2)"
@@ -4147,59 +4147,59 @@ msgid_plural "%1 reported users (Total: %2)"
 msgstr[0] "%1 användare (totalt : %2)"
 msgstr[1] "%1 användare (totalt : %2)"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:137
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "See reports"
 msgstr "Visa rapporter"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:196
 #, kde-format
 msgid ""
 "All reports will be deleted and the reported messages won't be affected."
 msgstr ""
 "Alla rapporter tas bort och de rapporterade meddelandena påverkas inte."
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:198
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
 #, kde-format
 msgctxt "@title:window"
 msgid "Dismiss All Reports"
 msgstr "Avfärda alla rapporter"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:84
-#: widgets/notificationhistory/notificationhistorylistview.cpp:109
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:49
+#: widgets/notificationhistory/notificationhistorylistview.cpp:80
 #: widgets/room/messagelistview.cpp:454
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:54
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Copy Selection"
 msgstr "Kopiera markering"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:86
-#: widgets/notificationhistory/notificationhistorylistview.cpp:111
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:82
 #: widgets/room/messagelistview.cpp:456
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:56
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Copy Message"
 msgstr "Kopiera meddelande"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:98
-#: widgets/discussions/discussionlistview.cpp:71
-#: widgets/notificationhistory/notificationhistorylistview.cpp:125
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:63
+#: widgets/discussions/discussionlistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:96
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Speak Text"
 msgstr "Läs upp text"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:104
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:107
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:58
-#: widgets/discussions/discussionlistview.cpp:77
-#: widgets/notificationhistory/notificationhistorylistview.cpp:133
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:69
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:100
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:38
+#: widgets/discussions/discussionlistview.cpp:57
+#: widgets/notificationhistory/notificationhistorylistview.cpp:104
 #: widgets/room/messagelistview.cpp:487
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:76
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:68
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
@@ -4223,7 +4223,7 @@ msgid "Show Moderation Users"
 msgstr "Visa modereringsanvändare"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:65
 #: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
@@ -4232,7 +4232,7 @@ msgid "Email:"
 msgstr "E-post:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:72
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:73
 #: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
@@ -4288,7 +4288,7 @@ msgstr "Behörighetswebbadress:"
 msgid "Access Token URL:"
 msgstr "Åtkomstsymbolwebbadress:"
 
-#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:39
+#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:38
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Oauth apps…"
@@ -4318,7 +4318,7 @@ msgid "Roles:"
 msgstr "Roller:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:43
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4367,7 +4367,7 @@ msgstr "Använd tvåfaktorsbehörighet"
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
-#: widgets/dialogs/channelinfoeditablewidget.cpp:71
+#: widgets/dialogs/channelinfoeditablewidget.cpp:72
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
 #, kde-format
@@ -4491,14 +4491,14 @@ msgid "Room's Creator:"
 msgstr "Rummets skapare:"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
-#: widgets/dialogs/channelinfoeditablewidget.cpp:63
+#: widgets/dialogs/channelinfoeditablewidget.cpp:64
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "Kommentar:"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
-#: widgets/dialogs/channelinfoeditablewidget.cpp:67
+#: widgets/dialogs/channelinfoeditablewidget.cpp:68
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
@@ -4511,7 +4511,7 @@ msgid "Only authorized users can write new messages"
 msgstr "Bara behöriga personer kan skriva nya meddelanden"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
-#: widgets/dialogs/createnewchannelwidget.cpp:68
+#: widgets/dialogs/createnewchannelwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Just invited people can access this channel."
@@ -4775,43 +4775,43 @@ msgstr "Användning"
 msgid "Runtime Environment"
 msgstr "Körtidsmiljö"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:21
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Create New User"
 msgstr "Skapa ny användare"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:52
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User"
 msgstr "Redigera användare"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:30
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
 #, kde-format
 msgctxt "@option:check"
 msgid "Send Welcome Email"
 msgstr "Skicka välkomstbrev"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Require Password Change"
 msgstr "Kräv lösenordsändring"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Set random password and send by email"
 msgstr "Tilldela slumpmässigt lösenord och skicka via e-post"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:34
 #, kde-format
 msgctxt "@option:check"
 msgid "Mark email as verified"
 msgstr "Markera e-post som verifierad"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
 #: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
@@ -4820,26 +4820,26 @@ msgstr "Markera e-post som verifierad"
 msgid "Username:"
 msgstr "Användarnamn:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #, kde-format
 msgid "Status Message:"
 msgstr "Statusmeddelande"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:66
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
 #: widgets/common/authenticationloginwidget.cpp:50
-#: widgets/dialogs/channelinfoeditablewidget.cpp:79
+#: widgets/dialogs/channelinfoeditablewidget.cpp:80
 #: widgets/webdav/webdavaddserverwidget.cpp:37
 #, kde-format
 msgid "Password:"
 msgstr "Lösenord:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
 #: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "Biografi:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:69
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
@@ -5546,10 +5546,10 @@ msgid "Hide Outgoing Links"
 msgstr "Dölj utgående länkar"
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:21
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:19
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:18
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:25
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:20
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:19
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:18
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:19
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:23
 #: widgets/administratorsettingsdialog/webrtc/webrtcsettingswidget.cpp:17
@@ -5607,7 +5607,7 @@ msgstr ""
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:46
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:56
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:37
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:36
 #, kde-format
 msgid "Protocol"
 msgstr "Protokoll"
@@ -5680,37 +5680,37 @@ msgstr ""
 "skapas, t.ex. skulle {\"rooms\": \"%team%,%department%\"} göra att CAS-"
 "användare går med i kanalerna team och department."
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable in direct messages"
 msgstr "Aktivera i direktmeddelanden"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable in public channels"
 msgstr "Aktivera i öppna kanaler"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable in private channels"
 msgstr "Aktivera i privata kanaler"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable in teams"
 msgstr "Aktivera för lag"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable mobile ringing"
 msgstr "Aktivera mobil ringsignal"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:30
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:29
 #, kde-format
 msgid "Default Provider"
 msgstr "Förvald leverantör"
@@ -5761,7 +5761,7 @@ msgid "smtps"
 msgstr "smtps"
 
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:63
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:45
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:44
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:39
 #, kde-format
 msgid "Port"
@@ -5868,43 +5868,43 @@ msgstr "Inbjudan"
 msgid "Password Changed"
 msgstr "Lösenord ändrat"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled E2E encryption"
 msgstr "Aktivera E2E-kryptering"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Direct Rooms by default"
 msgstr "Aktivera normalt kryptering av direktrum"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Private Rooms by default"
 msgstr "Aktivera normalt kryptering av privata rum"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Encrypt files"
 msgstr "Kryptera filer"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Access unencrypted content in encrypted rooms"
 msgstr "Åtkomst av okrypterat innehåll i krypterade rum"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Mentions"
 msgstr "Omnämnanden"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:25
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5914,7 +5914,7 @@ msgstr ""
 "Aktivera alternativ för att skapa krypterade grupper och kunna ändra så att "
 "grupper och direktmeddelanden krypteras."
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5924,7 +5924,7 @@ msgstr ""
 "Tillåt åtkomst till krypterade rum för personer utan rummens "
 "krypteringsnycklar. De kan se och skicka okrypterade meddelanden."
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5934,7 +5934,7 @@ msgstr ""
 "Underrätta personer, och markera omnämnanden av användare, kanal, och grupp "
 "i krypterat innehåll."
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:22
 #, kde-format
 msgid ""
 "If your workspace is registered and license is provided by Rocket.Chat Cloud "
@@ -5943,65 +5943,65 @@ msgstr ""
 "Om din arbetsrymd är registrerad och licens tillhandahålls av Rocket.Chat-"
 "molnet behöver du inte uppdatera licensen manuellt här."
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
 #, kde-format
 msgid "Enterprise License"
 msgstr "Företagslicens"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled File Upload"
 msgstr "Aktivera filuppladdning"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Protect Uploaded Files"
 msgstr "Skydda uppladdade filer"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Rotate images on upload"
 msgstr "Rotera bilder vid uppladdning"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Restrict files to rooms' members"
 msgstr "Begränsa filer till rummedlemmar"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "File Uploads Enabled in Direct Messages"
 msgstr "Filuppladdningar aktiverade i direkta meddelanden"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set it to -1 to remove the file size limitation."
 msgstr "Ställ in till -1 för att ta bort storleksbegränsningen för filer."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:38
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
 #, kde-format
 msgid "Maximum File Upload Size (in bytes)"
 msgstr "Maximal uppladdningsstorlek för filer (i byte)"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:39
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only authenticated users will have access"
 msgstr "Bara åtkomstkontrollerade användare har åtkomst"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enabling this setting may cause image quality loss"
 msgstr "Att aktivera inställningen kan orsaka förlust av bildkvalitet"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6009,7 +6009,7 @@ msgid ""
 msgstr ""
 "Begränsa åtkomst för filer uppladdade till rum bara till rummets medlemmar"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6019,12 +6019,12 @@ msgstr ""
 "Lista över medietyper åtskilda med kommatecken. Lämna den tom för att "
 "acceptera alla medietyper."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:55
 #, kde-format
 msgid "Accepted Media Types"
 msgstr "Accepterade medietyper"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:58
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -6038,13 +6038,13 @@ msgstr ""
 "Lista över medietyper åtskilda med kommatecken. Inställningen har prioritet "
 "över Accepterade medietyper."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:61
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:59
 #, fuzzy, kde-format
 #| msgid "Accepted Media Types"
 msgid "Blocked Media Types"
 msgstr "Accepterade medietyper"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6054,38 +6054,38 @@ msgstr ""
 "Json-webbsymbolhemlighet för uppladdning (använd för att kunna komma åt "
 "uppladdade filer utan behörighetskontroll)"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:64
 #, fuzzy, kde-format
 #| msgid "Tokenpass Secret"
 msgid "Json Web Token Secret"
 msgstr "Tokenpass-hemlighet"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:68
 #, kde-format
 msgid "GridFS"
 msgstr "GridFS"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:69
 #, kde-format
 msgid "AmazonS3"
 msgstr "AmazonS3"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
 #, kde-format
 msgid "GoogleCloudStorage"
 msgstr "GoogleCloudStorage"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:73
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
 #, kde-format
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
 #, kde-format
 msgid "FileSystem"
 msgstr "Filsystem"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:76
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
 #, kde-format
 msgid "Storage Type"
 msgstr "Lagringstyp"
@@ -6364,7 +6364,7 @@ msgstr "Utmatning vid en lyckad anslutning till IRC-servern."
 msgid "Login Successful"
 msgstr "Inloggning lyckades"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:30
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:29
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6374,64 +6374,64 @@ msgstr ""
 "Försök att integrera IRC-stöd. Ändring av värdet kräver att Rocket.Chat "
 "startas om."
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:35
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:34
 #, kde-format
 msgid "RFC2813"
 msgstr "RFC2813"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:43
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The port to bind to on the IRC host server."
 msgstr "Porten som IRC-servern använder."
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:54
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:53
 #, kde-format
 msgid "Local Password"
 msgstr "Lokalt lösenord"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:57
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:56
 #, kde-format
 msgid "Peer Password"
 msgstr "Motpartens lösenord"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Display Roles"
 msgstr "Visningsroller"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Real Name"
 msgstr "Använd riktigt namn"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Full Name Initials to Generate Default Avatar"
 msgstr "Använd det fullständiga namnets initialer för att skapa standardavatar"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow Special Characters in Room Names"
 msgstr "Tillåt specialtecken i rumsnamn"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Merge Private Groups with Channels"
 msgstr "Sammanfoga privata grupper med kanaler"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Group channels by type"
 msgstr "Gruppera kanaler enligt typ"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:46
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:45
 #, kde-format
 msgid "Number of users' autocomplete suggestions"
 msgstr "Antal förslag i automatisk komplettering för användare"
@@ -6541,19 +6541,19 @@ msgstr ""
 msgid "Idle Timeout (ms)"
 msgstr "Tidsgräns för overksam (ms)"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace method calls"
 msgstr "Spåra metodanrop"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace subscription calls"
 msgstr "Spåra prenumerationsanrop"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6563,38 +6563,38 @@ msgstr ""
 "En kanal som tar emot alla funna undantag. Lämna tom för att ignorera "
 "undantag."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
 #, kde-format
 msgid "Log Exceptions to Channel"
 msgstr "Logga undantag i kanal"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:32
 #, kde-format
 msgid "Errors Only"
 msgstr "Bara fel"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
 #, kde-format
 msgid "Errors and Information"
 msgstr "Fel och information"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:35
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
 #, kde-format
 msgid "Errors, Information and Debug"
 msgstr "Fel, information och felsökning"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:37
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:36
 #, kde-format
 msgid "Log Level"
 msgstr "Loggnivå"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:40
 #, kde-format
 msgid "Log View Limit"
 msgstr "Loggvisningsgräns"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:47
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6604,12 +6604,12 @@ msgstr ""
 "Texten här utvärderas som ett reguljärt uttryck (new RegExp('text')). Lämna "
 "den tom för att spåra alla anrop."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
 #, kde-format
 msgid "Trace method filter"
 msgstr "Metodspårningsfilter"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Trace subscription calls"
@@ -7491,104 +7491,104 @@ msgstr "Begränsa enligt anslutning per metod"
 msgid "Limit by Connection per Method: interval time"
 msgstr "Begränsa enligt anslutning per metod"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Advanced Retention Policy configuration"
 msgstr "Använd avancerad inställning av bibehållandepolicy"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Threads"
 msgstr "Rensa inte trådar"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Discussion message"
 msgstr "Rensa inte diskussionsmeddelanden"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune pinned messages"
 msgstr "Rensa inte uppsatta meddelanden"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Only delete files"
 msgstr "Ta bara bort filer"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to channels"
 msgstr "Gäller kanaler"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:28
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to private groups"
 msgstr "Gäller privata grupper"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:31
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:30
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to direct messages"
 msgstr "Gäller direkta meddelanden"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:38
 #, kde-format
 msgid "Once every 30 minutes"
 msgstr "Var 30:e minut"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
 #, kde-format
 msgid "Once every hour"
 msgstr "Varje timme"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
 #, kde-format
 msgid "Once every six hours"
 msgstr "Var 6:e timme"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:42
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
 #, kde-format
 msgid "Once every day"
 msgstr "Varje dag"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:43
 #, kde-format
 msgid "Timer Precision"
 msgstr "TIdtagningsprecision"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:59
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:58
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only files will be deleted, the messages themselves will stay in place."
 msgstr "Bara filer tas bort, själva meddelandena förblir på plats."
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:67
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:76
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:85
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:75
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:84
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prune all messages older than this value, in days."
 msgstr "Rensa alla meddelanden äldre än värdet, i dagar."
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:69
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:68
 #, kde-format
 msgid "Maximum message age in channels"
 msgstr "Maximal meddelandeålder i kanaler"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:78
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:77
 #, kde-format
 msgid "Maximum message age in private groups"
 msgstr "Maximal meddelandeålder i privata grupper"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:87
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:86
 #, kde-format
 msgid "Maximum message age in direct messages"
 msgstr "Maximal meddelandeålder i direktmeddelanden"
@@ -7623,49 +7623,49 @@ msgctxt "@info:tooltip"
 msgid "Restore to Default Server Value"
 msgstr "Återställ till serverns stan&dardvärde"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "File Upload"
 msgstr "Filuppladdning"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out Enabled"
 msgstr "Slack-brygga ut aktiverad"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:23
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out All"
 msgstr "Slack-brygga ut allt"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:26
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Reactions"
 msgstr "Reaktioner"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:29
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:28
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable Rocket.Chat to communicate directly with Slack."
 msgstr "Låt Rocket.Chat kommunicera direkt med Slack."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:33
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:32
 #, kde-format
 msgid "API Tokens"
 msgstr "Programmeringsgränssnittssymboler"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:39
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Choose whether SlackBridge should also send your messages back to Slack"
 msgstr ""
 "Välj om Slack-bryggan också ska skicka dina meddelanden tillbaka till Slack"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:43
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -7674,7 +7674,7 @@ msgstr ""
 "Skicka meddelanden från alla kanaler som finns i Slack som roboten har gått "
 "med i"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -7684,12 +7684,12 @@ msgstr ""
 "Importera meddelanden från Slack med ett alias: %s ersätts med användarens "
 "användarnamn. Om det är tomt, används inget alias."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:49
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
 #, kde-format
 msgid "Alias Format"
 msgstr "Aliasformat"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:52
 #, kde-format
 msgid ""
 "Do not propagate messages from bots whose name matches the regular "
@@ -7698,66 +7698,66 @@ msgstr ""
 "Propagera inte meddelanden från robotar vars namn matchar det reguljära "
 "uttrycket ovan. Om det lämnas tomt, propageras alla meddelanden från robotar."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:54
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
 #, kde-format
 msgid "Exclude Bots"
 msgstr "Undanta robotar"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Notifications"
 msgstr "Inaktivera underrättelser"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Presence Broadcast"
 msgstr "Inaktivera närvaroutsändning"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Instance Broadcast"
 msgstr "Inaktivera instansutsändning"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Sessions Monitor"
 msgstr "Inaktivera sessionsövervakning"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Livechat Activity Monitor"
 msgstr "Inaktivera LiveChat aktivitetsövervakning"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Statistics Generator"
 msgstr "Inaktivera statistikgenerering"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Data Exporter Processor"
 msgstr "Inaktivera dataexportbehandling"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Workspace Sync"
 msgstr "Inaktivera synkronisering av arbetsyta"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Teams Mention"
 msgstr "Inaktivera omnämnande av lag"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:28
 #, kde-format
 msgid ""
 "This setting completely disables the notifications system; sounds, desktop "
@@ -7766,7 +7766,7 @@ msgstr ""
 "Inställningen stänger av underrättelsesystemet helt: ljud, "
 "skrivbordsunderrättelser, mobilunderrättelser, och e-post stoppas."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:33
 #, kde-format
 msgid ""
 "This setting prevents all instances from sending the status changes of the "
@@ -7777,7 +7777,7 @@ msgstr ""
 "statusändringar till deras klienter, så alla användare behåller nuvarande "
 "status från första inläsning."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:39
 #, kde-format
 msgid ""
 "This setting prevents the Rocket.Chat instances from sending events to the "
@@ -7787,7 +7787,7 @@ msgstr ""
 "till övriga instanser. Det kan orsaka synkroniseringsproblem och felaktigt "
 "beteende."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:43
 #, fuzzy, kde-format
 #| msgid ""
 #| "This setting stops the processing of livechat visitor sessions causing "
@@ -7799,7 +7799,7 @@ msgstr ""
 "Inställningen stoppar behandling av LiveChat besökssessioner, vilket gör att "
 "statistiken slutar fungera korrekt."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:48
 #, kde-format
 msgid ""
 "This setting stops the processing of livechat visitor sessions causing the "
@@ -7808,7 +7808,7 @@ msgstr ""
 "Inställningen stoppar behandling av LiveChat besökssessioner, vilket gör att "
 "statistiken slutar fungera korrekt."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:54
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:53
 #, kde-format
 msgid ""
 "This setting stops the processing all statistics making the info page "
@@ -7820,7 +7820,7 @@ msgstr ""
 "uppdateringsknappen, och kan orsaka att annan information saknas överallt i "
 "systemet."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:59
 #, kde-format
 msgid ""
 "This setting stops the processing of all export requests from users, so they "
@@ -7829,7 +7829,7 @@ msgstr ""
 "Inställningen stoppar behandling av alla exportbegäran från användare, så de "
 "inte tar emot länken för att ladda ner data."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:64
 #, kde-format
 msgid ""
 "This setting stops the sync of this server with Rocket.Chat's cloud and may "
@@ -7838,7 +7838,7 @@ msgstr ""
 "Inställningen stoppar synkronisering av servern med Rocket.Chats moln, och "
 "kan orsaka problem med marknads- och företagslicenser."
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:69
 #, kde-format
 msgid ""
 "This setting disables the teams mention feature. User's won't be able to "
@@ -7847,28 +7847,28 @@ msgstr ""
 "Inställningen inaktiverar funktionen för att nämna lag. Användare kan inte "
 "nämna ett lag med namn i ett meddelande och få dess medlemmar underrättade."
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:19
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable User Data Download"
 msgstr "Aktivera nerladdning av användardata"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:29
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:28
 #, kde-format
 msgid "System Path (Exported Files)"
 msgstr "Systemsökväg (exporterade filer)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:32
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:31
 #, kde-format
 msgid "System Path (Compressed File)"
 msgstr "Systemsökväg (komprimerad fil)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:36
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:35
 #, kde-format
 msgid "Processing Frequency (Minutes)"
 msgstr "Behandlingsfrekvens (minuter)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:40
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:39
 #, kde-format
 msgid "Message Limit per Request"
 msgstr "Meddelandegräns per begäran"
@@ -8037,19 +8037,19 @@ msgstr "Meddelande till administratörer av arbetsytan"
 msgid "Want to use %1"
 msgstr "Vill använda %1"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:131
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:132
 #: widgets/applicationssettingsdialog/applicationssettingspricecombobox.cpp:16
 #, kde-format
 msgid "Premium"
 msgstr "Premium"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:160
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:161
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:14
 #, kde-format
 msgid "Enabled"
 msgstr "Aktiverad"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:173
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:174
 #, kde-format
 msgid "%1 request"
 msgid_plural "%1 requests"
@@ -8078,49 +8078,49 @@ msgctxt "@label:textbox"
 msgid "Loading in progress…"
 msgstr "Inläsning pågår…"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:63
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:56
 #, kde-format
 msgctxt "@action"
 msgid "Install"
 msgstr "Installera"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:68
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Ask Application…"
 msgstr "Fråga program…"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:76
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:69
 #, kde-format
 msgctxt "@action"
 msgid "Uninstall"
 msgstr "Avinstallera"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:84
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:77
 #, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "Inaktivera"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:89
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:82
 #, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "Aktivera"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:98
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:62
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:91
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:42
 #, kde-format
 msgctxt "@action"
 msgid "Copy Text"
 msgstr "Kopiera text"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:171
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:149
 #, kde-format
 msgid "Do you want to uninstall this application?"
 msgstr "Vill du avinstallera programmet?"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:172
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:150
 #, kde-format
 msgctxt "@title:window"
 msgid "Uninstall Application"
@@ -8230,14 +8230,14 @@ msgstr "Ingen utgivningsinformation angiven"
 msgid "No version info found."
 msgstr "Ingen versionsinformation hittades."
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:47
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:48
 #, kde-format
 msgid "%1 app enabled"
 msgid_plural "%1 apps enabled"
 msgstr[0] "%1 program aktiverad"
 msgstr[1] "%1 program aktiverade"
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:54
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:55
 #, kde-format
 msgid "%1 private app enabled"
 msgid_plural "%1 private apps enabled"
@@ -8263,21 +8263,21 @@ msgctxt "@action"
 msgid "Mark as Read"
 msgstr "Markera som läst"
 
-#: widgets/category/categoriesmenu.cpp:21
+#: widgets/category/categoriesmenu.cpp:22
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:menu"
 msgid "Category"
 msgstr "Kategorier"
 
-#: widgets/category/categoriesmenu.cpp:62
+#: widgets/category/categoriesmenu.cpp:63
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
 msgid "No Category"
 msgstr "Kategorier"
 
-#: widgets/category/categoriesmenu.cpp:90
+#: widgets/category/categoriesmenu.cpp:91
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
@@ -8303,27 +8303,27 @@ msgstr ""
 msgid "Category:"
 msgstr "Kategorier"
 
-#: widgets/category/managecategoriesdialog.cpp:22
+#: widgets/category/managecategoriesdialog.cpp:23
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Manage Categories"
 msgstr "Kategorier"
 
-#: widgets/category/managecategorieswidget.cpp:73
+#: widgets/category/managecategorieswidget.cpp:74
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@info:tooltip"
 msgid "Add Category…"
 msgstr "Kategorier"
 
-#: widgets/category/managecategorieswidget.cpp:80
+#: widgets/category/managecategorieswidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rename Category…"
 msgstr ""
 
-#: widgets/category/managecategorieswidget.cpp:87
+#: widgets/category/managecategorieswidget.cpp:88
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -8331,28 +8331,28 @@ msgctxt "@info:tooltip"
 msgid "Remove Category"
 msgstr "Ta bort historik"
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Team already exists."
 msgid "This name %1 already exists."
 msgstr "Laget finns redan."
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Category"
 msgstr "Kategorier"
 
-#: widgets/category/managecategorieswidget.cpp:196
+#: widgets/category/managecategorieswidget.cpp:197
 #, fuzzy, kde-format
 #| msgid "Do you want to remove this user \"%1\"?"
 msgid "Do you want to remove this category (%1)?"
 msgstr "Vill du ta bort användaren \"%1\"?"
 
-#: widgets/category/managecategorieswidget.cpp:197
+#: widgets/category/managecategorieswidget.cpp:198
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -8874,54 +8874,54 @@ msgctxt "@title:window"
 msgid "Modify Account"
 msgstr "Ändra konto"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:43
+#: widgets/databasedialog/exploredatabasedialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Database Info"
 msgstr "Databasinformation"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:55
+#: widgets/databasedialog/exploredatabasedialog.cpp:56
 #: widgets/exportmessages/exportmessageswidget.cpp:40
 #, kde-format
 msgid "Json"
 msgstr "JSON"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:58
+#: widgets/databasedialog/exploredatabasedialog.cpp:59
 #, kde-format
 msgid "DataBase Messages"
 msgstr "Databas meddelanden"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:61
+#: widgets/databasedialog/exploredatabasedialog.cpp:62
 #, kde-format
 msgid "DataBase Accounts"
 msgstr "Databas konton"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:64
+#: widgets/databasedialog/exploredatabasedialog.cpp:65
 #, kde-format
 msgid "DataBase Rooms"
 msgstr "Databas rum"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:67
+#: widgets/databasedialog/exploredatabasedialog.cpp:68
 #, kde-format
 msgid "DataBase Global"
 msgstr "Databas global"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:70
+#: widgets/databasedialog/exploredatabasedialog.cpp:71
 #, kde-format
 msgid "DataBase E2E"
 msgstr "Databas E2E"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:73
+#: widgets/databasedialog/exploredatabasedialog.cpp:74
 #, kde-format
 msgid "DataBase E2E Rooms"
 msgstr "Databas E2E-rum"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:76
+#: widgets/databasedialog/exploredatabasedialog.cpp:77
 #, kde-format
 msgid "DataBase Room Pending Typed Info"
 msgstr "Databas väntande inskriven information i rum"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:79
+#: widgets/databasedialog/exploredatabasedialog.cpp:80
 #, kde-format
 msgid "DataBase Room Subscriptions"
 msgstr "Databas rumsprenumerationer"
@@ -8979,86 +8979,86 @@ msgctxt "@label:textbox"
 msgid "Language:"
 msgstr "Språk:"
 
-#: widgets/dialogs/channelinfodialog.cpp:29
+#: widgets/dialogs/channelinfodialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info"
 msgstr "Kanalinformation"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Team Info about '%1'"
 msgstr "Laginformation om '%1'"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info about '%1'"
 msgstr "Kanalinformation om '%1'"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:44
+#: widgets/dialogs/channelinfoeditablewidget.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Ta bort"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:82
+#: widgets/dialogs/channelinfoeditablewidget.cpp:83
 #, kde-format
 msgid "ReadOnly:"
 msgstr "Skrivskyddad:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:83
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/channelinfoeditablewidget.cpp:84
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only owners can send new messages"
 msgstr "Bara ägare kan skicka nya meddelanden"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:86
+#: widgets/dialogs/channelinfoeditablewidget.cpp:87
 #, kde-format
 msgid "Archive:"
 msgstr "Arkiv:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to archive this room?"
 msgstr "Vill du arkivera rummet?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to unarchive this room?"
 msgstr "Vill du packa upp rummet?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Archive Channel"
 msgstr "Arkivera kanal"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Unarchive Channel"
 msgstr "Packa upp kanal"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:99
+#: widgets/dialogs/channelinfoeditablewidget.cpp:100
 #, kde-format
 msgid "Private:"
 msgstr "Privat:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:100
+#: widgets/dialogs/channelinfoeditablewidget.cpp:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "People can only join by being invited"
 msgstr "Personer kan bara gå med genom att bli inbjudna"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:103
+#: widgets/dialogs/channelinfoeditablewidget.cpp:104
 #, kde-format
 msgid "Encrypted:"
 msgstr "Krypterad:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:106
+#: widgets/dialogs/channelinfoeditablewidget.cpp:107
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9068,40 +9068,40 @@ msgstr ""
 "Meddelanden är krypterade från början till slut, sökning fungerar inte och "
 "underrättelser kanske inte visar meddelandeinnehåll"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:111
+#: widgets/dialogs/channelinfoeditablewidget.cpp:112
 #, kde-format
 msgid "Hide System Messages:"
 msgstr "Dölj systemmeddelanden:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:125
+#: widgets/dialogs/channelinfoeditablewidget.cpp:126
 #, kde-format
 msgid "Do you want to delete this Team?"
 msgstr "Vill du ta bort laget?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:126
+#: widgets/dialogs/channelinfoeditablewidget.cpp:127
 #, kde-format
 msgctxt "@title"
 msgid "Delete Team"
 msgstr "Ta bort lag"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:134
+#: widgets/dialogs/channelinfoeditablewidget.cpp:135
 #, kde-format
 msgid "Do you want to delete this room?"
 msgstr "Vill du ta bort rummet?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:135
+#: widgets/dialogs/channelinfoeditablewidget.cpp:136
 #, kde-format
 msgctxt "@title"
 msgid "Delete Room"
 msgstr "Ta bort rum"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:270
+#: widgets/dialogs/channelinfoeditablewidget.cpp:271
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This room has a password"
 msgstr "Rummet har ett lösenord"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:271
+#: widgets/dialogs/channelinfoeditablewidget.cpp:272
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add password"
@@ -9281,7 +9281,7 @@ msgid "Create Direct Messages - %1"
 msgstr "Skapa direktmeddelanden: %1"
 
 #: widgets/dialogs/createdirectmessagesdialog.cpp:43
-#: widgets/dialogs/createnewchanneldialog.cpp:39
+#: widgets/dialogs/createnewchanneldialog.cpp:40
 #: widgets/dialogs/createnewdiscussiondialog.cpp:40
 #: widgets/myaccount/myaccountpersonalaccesscreatedialog.cpp:34
 #, kde-format
@@ -9312,55 +9312,55 @@ msgctxt "@info:placeholder"
 msgid "Select users…"
 msgstr "Välj användare…"
 
-#: widgets/dialogs/createnewchanneldialog.cpp:24
+#: widgets/dialogs/createnewchanneldialog.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Channel"
 msgstr "Skapa kanal"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:40
+#: widgets/dialogs/createnewchannelwidget.cpp:39
 #, kde-format
 msgid "Topic:"
 msgstr "Ämne:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:44
+#: widgets/dialogs/createnewchannelwidget.cpp:43
 #: widgets/dialogs/createnewdiscussionwidget.cpp:64
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Invite users…"
 msgstr "Bjud in användare…"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:45
+#: widgets/dialogs/createnewchannelwidget.cpp:44
 #, kde-format
 msgid "Users:"
 msgstr "Användare:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:49
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/createnewchannelwidget.cpp:48
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Anyone can send new messages"
 msgstr "Alla kan skicka nya meddelanden"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:49
 #, kde-format
 msgid "Read-Only:"
 msgstr "Skrivskyddad:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:51
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Anyone can send new messages"
 msgstr "Alla kan skicka nya meddelanden"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only owners can send new messages"
 msgstr "Bara ägare kan skicka nya meddelanden"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:60
+#: widgets/dialogs/createnewchannelwidget.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9370,23 +9370,23 @@ msgstr ""
 "Bara behöriga personer kan skriva nya meddelanden, men andra användare kan "
 "svara"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:61
+#: widgets/dialogs/createnewchannelwidget.cpp:60
 #, kde-format
 msgid "Broadcast:"
 msgstr "Utsändning:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:65
+#: widgets/dialogs/createnewchannelwidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only invited people can join"
 msgstr "Bara inbjudna personer kan gå med"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:67
+#: widgets/dialogs/createnewchannelwidget.cpp:66
 #, kde-format
 msgid "Private Room:"
 msgstr "Privat rum:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:75
+#: widgets/dialogs/createnewchannelwidget.cpp:74
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -9396,12 +9396,12 @@ msgstr ""
 "Kanalen är krypterade från början till slut. Sökning fungerar inte med en "
 "krypterad kanal och underrättelser kanske inte visar meddelandeinnehållet."
 
-#: widgets/dialogs/createnewchannelwidget.cpp:81
+#: widgets/dialogs/createnewchannelwidget.cpp:80
 #, kde-format
 msgid "Encrypted Room:"
 msgstr "Krypterat rum:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:88
+#: widgets/dialogs/createnewchannelwidget.cpp:87
 #, kde-format
 msgid "Federated:"
 msgstr "Federerad:"
@@ -9979,7 +9979,7 @@ msgid "Display Image"
 msgstr "Visa bild"
 
 #: widgets/dialogs/showimagedialog.cpp:56
-#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:287
+#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:307
 #, kde-format
 msgid "Copy Image to Clipboard"
 msgstr "Kopiera bild till klippbordet"
@@ -10115,14 +10115,14 @@ msgstr ""
 "Visa användare är bannlysta från rummet. Vill du sluta bannlysa och lägga "
 "till dem igen?"
 
-#: widgets/dialogs/uploadfiledialog.cpp:20
-#: widgets/room/messagelinewidget.cpp:557
+#: widgets/dialogs/uploadfiledialog.cpp:19
+#: widgets/room/messagelinewidget.cpp:556
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload File"
 msgstr "Ladda upp fil"
 
-#: widgets/dialogs/uploadfiledialog.cpp:32
+#: widgets/dialogs/uploadfiledialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload Image"
@@ -10169,7 +10169,7 @@ msgid "You are not authorized to view this page."
 msgstr "Du har inte behörighet att titta på sidan."
 
 #: widgets/directory/directorywidget.cpp:34
-#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:27
+#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:28
 #: widgets/teams/addteamroomcompletionlineedit.cpp:32
 #, kde-format
 msgctxt "@info:placeholder"
@@ -10447,7 +10447,7 @@ msgstr "Programöversättning"
 msgid "Translation"
 msgstr "Översättning"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:75
 #, kde-format
 msgid "Own Roles:"
 msgstr "Egna roller:"
@@ -10490,63 +10490,63 @@ msgctxt "@label:textbox"
 msgid "Select at least one channel to forward the message to."
 msgstr "Välj minst en kanal att vidarebefordra meddelandet till."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:40
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:41
 #, kde-format
 msgid "Impossible to export data."
 msgstr "Omöjligt att exportera data."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:46
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:80
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:47
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:81
 #, kde-format
 msgid "Impossible to create zip file."
 msgstr "Omöjligt att skapa zip-fil."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:69
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:70
 #, kde-format
 msgid "Impossible to export account."
 msgstr "Omöjligt att exportera konto."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:77
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:78
 #, kde-format
 msgid "Export Done."
 msgstr "Export klar."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:100
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:101
 #, kde-format
 msgid "<b>Account %1:</b> export config done."
 msgstr "<b>Konto %1:</b> export av inställning klar."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:112
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:113
 #, kde-format
 msgid "<b>Account %1:</b> export cache done."
 msgstr "<b>Konto %1:</b> export av cache klar."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:122
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:123
 #, kde-format
 msgid "<b>Account %1:</b> export logs done."
 msgstr "<b>Konto %1:</b> export av loggar klar."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:146
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:147
 #, kde-format
 msgid "<b>Account %1:</b> export database done."
 msgstr "<b>Konto %1:</b> export av databas klar."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:167
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:168
 #, kde-format
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "Katalogen \"%1\" kan inte läggas till i säkerhetskopia."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:48
 #, kde-format
 msgid "Accounts Exported."
 msgstr "Konton exporterade."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:83
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr "Genererade Zip: %1"
 
-#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:23
+#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select Accounts:"
@@ -11418,20 +11418,20 @@ msgctxt "@title:window"
 msgid "Notification"
 msgstr "Underrättelse"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:86
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:47
+#: widgets/notificationhistory/notificationhistorylistview.cpp:57
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:39
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Töm"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:93
+#: widgets/notificationhistory/notificationhistorylistview.cpp:64
 #, kde-format
 msgctxt "@action"
 msgid "Switch To New Room"
 msgstr "Byt till nytt rum"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:99
+#: widgets/notificationhistory/notificationhistorylistview.cpp:70
 #: widgets/room/messagelistview.cpp:849
 #, kde-format
 msgctxt "@action"
@@ -11645,100 +11645,100 @@ msgctxt "@title:window"
 msgid "Error Opening File"
 msgstr "Fel när filen skulle öppnas"
 
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:65
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:163
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:66
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:174
 #, kde-format
 msgid "Join"
 msgstr "Gå med"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:439
+#: widgets/room/delegate/messagelistdelegate.cpp:445
 #, kde-format
 msgid "User Info"
 msgstr "Användarinformation"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:450
+#: widgets/room/delegate/messagelistdelegate.cpp:456
 #: widgets/room/messagelistview.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Start a Private Conversation"
 msgstr "Starta ett privat samtal"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "Visa originalmeddelande"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Translate Message"
 msgstr "Översätt meddelande"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:736
+#: widgets/room/delegate/messagelistdelegate.cpp:741
 #, kde-format
 msgid "1 reply"
 msgid_plural "%1 replies"
 msgstr[0] "1 svar"
 msgstr[1] "%1 svar"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "1 message"
 msgid_plural "%1 messages"
 msgstr[0] "1 meddelande"
 msgstr[1] "%1 meddelanden"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "No message yet"
 msgstr "Inget meddelande ännu"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1076
+#: widgets/room/delegate/messagelistdelegate.cpp:1176
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Following"
 msgstr "Följer"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1080
+#: widgets/room/delegate/messagelistdelegate.cpp:1180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been pinned"
 msgstr "Meddelandet är uppsatt"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1084
+#: widgets/room/delegate/messagelistdelegate.cpp:1184
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been starred"
 msgstr "Meddelande är stjärnmärkt"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1088
+#: widgets/room/delegate/messagelistdelegate.cpp:1188
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has a translated text"
 msgstr "Meddelande har en översatt text"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1092
+#: widgets/room/delegate/messagelistdelegate.cpp:1192
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reply in Thread"
 msgstr "Svara på tråd"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1096
+#: widgets/room/delegate/messagelistdelegate.cpp:1196
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add reaction"
 msgstr "Lägg till reaktion"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop"
 msgstr "Stoppa"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Speak Text"
@@ -11762,106 +11762,106 @@ msgctxt "@info:tooltip"
 msgid "More Actions"
 msgstr "Fler åtgärder"
 
-#: widgets/room/messagelinewidget.cpp:92
+#: widgets/room/messagelinewidget.cpp:91
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Attach a file…"
 msgstr "Bifoga en fil…"
 
-#: widgets/room/messagelinewidget.cpp:95
+#: widgets/room/messagelinewidget.cpp:94
 #, kde-format
 msgid "Attach File"
 msgstr "Bifoga fil"
 
-#: widgets/room/messagelinewidget.cpp:103
+#: widgets/room/messagelinewidget.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a video message…"
 msgstr "Skicka ett videomeddelande…"
 
-#: widgets/room/messagelinewidget.cpp:105
+#: widgets/room/messagelinewidget.cpp:104
 #, kde-format
 msgid "Video Message"
 msgstr "Videomeddelande"
 
-#: widgets/room/messagelinewidget.cpp:114
-#: widgets/room/messagelinewidget.cpp:121
+#: widgets/room/messagelinewidget.cpp:113
+#: widgets/room/messagelinewidget.cpp:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a sound message…"
 msgstr "Skicka ett ljudmeddelande…"
 
-#: widgets/room/messagelinewidget.cpp:116
+#: widgets/room/messagelinewidget.cpp:115
 #, kde-format
 msgid "Sound Message"
 msgstr "Ljudmeddelande"
 
-#: widgets/room/messagelinewidget.cpp:128
+#: widgets/room/messagelinewidget.cpp:127
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoticon…"
 msgstr "Lägg till smilis…"
 
-#: widgets/room/messagelinewidget.cpp:130
+#: widgets/room/messagelinewidget.cpp:129
 #, kde-format
 msgid "Add Emoticon"
 msgstr "Lägg till smilis"
 
-#: widgets/room/messagelinewidget.cpp:137
+#: widgets/room/messagelinewidget.cpp:136
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message"
 msgstr "Skicka meddelande"
 
-#: widgets/room/messagelinewidget.cpp:139
+#: widgets/room/messagelinewidget.cpp:138
 #, kde-format
 msgid "Send Message"
 msgstr "Skicka meddelande"
 
-#: widgets/room/messagelinewidget.cpp:235
+#: widgets/room/messagelinewidget.cpp:234
 #, kde-format
 msgid "Command was failed. Do you want to copy command in clipboard ?"
 msgstr "Kommandot misslyckades. Vill du kopiera kommandot till klippbordet?"
 
-#: widgets/room/messagelinewidget.cpp:236
+#: widgets/room/messagelinewidget.cpp:235
 #, kde-format
 msgctxt "@title:window"
 msgid "Command Error"
 msgstr "Kommandofel"
 
-#: widgets/room/messagelinewidget.cpp:293
+#: widgets/room/messagelinewidget.cpp:292
 #, kde-format
 msgid "Do you want to convert this big text as attachment?"
 msgstr "Vill du konvertera den här långa texten till en bilaga?"
 
-#: widgets/room/messagelinewidget.cpp:294
+#: widgets/room/messagelinewidget.cpp:293
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Too Big"
 msgstr "Meddelandet är för stort"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, kde-format
 msgid "Message %1 in thread"
 msgstr "Meddelande %1 i tråden"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, kde-format
 msgid "Send a message in %1…"
 msgstr "Skicka ett meddelande i %1…"
 
-#: widgets/room/messagelinewidget.cpp:587
+#: widgets/room/messagelinewidget.cpp:586
 #, kde-format
 msgid "File selected is too big (Maximum size %1)"
 msgstr "Vald fil är för stor (maximal storlek %1)"
 
-#: widgets/room/messagelinewidget.cpp:588
+#: widgets/room/messagelinewidget.cpp:587
 #, kde-format
 msgctxt "@title:window"
 msgid "File upload"
 msgstr "Filuppladdning"
 
-#: widgets/room/messagelinewidget.cpp:592
+#: widgets/room/messagelinewidget.cpp:591
 #, kde-format
 msgid "Server doesn't authorized this file (invalid mimetype %1)"
 msgstr "Servern ger inte behörighet för filen (ogiltig Mime-typ %1)"
@@ -12059,29 +12059,29 @@ msgctxt "@info:tooltip"
 msgid "Remove attachment"
 msgstr "Ta bort bilaga"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "(Try Reconnect)"
 msgstr "(försök återansluta)"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "%1 seconds before reconnecting. %2"
 msgstr "%1 sekunder innan återanslutning. %2"
 
-#: widgets/room/roomcounterinfowidget.cpp:18
+#: widgets/room/roomcounterinfowidget.cpp:20
 #, kde-format
 msgctxt "@action:button"
 msgid "Jump to First Unread"
 msgstr "Gå till första olästa"
 
-#: widgets/room/roomcounterinfowidget.cpp:25
+#: widgets/room/roomcounterinfowidget.cpp:27
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
 msgstr "Markera som läst"
 
-#: widgets/room/roomcounterinfowidget.cpp:60
+#: widgets/room/roomcounterinfowidget.cpp:62
 #, kde-format
 msgid "%1 new message since %2."
 msgid_plural "%1 new messages since %2."
@@ -12201,39 +12201,39 @@ msgstr "Svarar i en tråd"
 msgid "Reply in Thread for Message: '%1'"
 msgstr "Svara i tråd för meddelande: '%1'"
 
-#: widgets/room/roomwidget.cpp:402
+#: widgets/room/roomwidget.cpp:403
 #, kde-format
 msgid "Do you want really remove history?"
 msgstr "Vill du verkligen ta bort historiken?"
 
-#: widgets/room/roomwidget.cpp:403
+#: widgets/room/roomwidget.cpp:404
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove History"
 msgstr "Ta bort historik"
 
-#: widgets/room/roomwidget.cpp:447
+#: widgets/room/roomwidget.cpp:448
 #, kde-format
 msgid "Export Messages"
 msgstr "Exportera meddelanden"
 
-#: widgets/room/roomwidget.cpp:448
+#: widgets/room/roomwidget.cpp:449
 #, kde-format
 msgid "Your email has been queued for sending."
 msgstr "Brevet har köats för att skickas."
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, kde-format
 msgid "Encrypted content cannot be searched."
 msgstr "Krypterat innehåll går inte att söka i."
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, kde-format
 msgctxt "@title:window"
 msgid "Search Message"
 msgstr "Sök meddelande"
 
-#: widgets/room/roomwidget.cpp:629
+#: widgets/room/roomwidget.cpp:630
 #, kde-format
 msgid ""
 "A workspace admin needs to install and configure a conference call apps."
@@ -12241,7 +12241,7 @@ msgstr ""
 "En administratör av arbetsytan måste installera och ställa in ett program "
 "för konferenssamtal."
 
-#: widgets/room/roomwidget.cpp:630
+#: widgets/room/roomwidget.cpp:631
 #, kde-format
 msgctxt "@title:window"
 msgid "Video Conference"
@@ -12828,7 +12828,7 @@ msgstr "&Hjälp"
 msgid "Main Toolbar"
 msgstr "Huvudverktygsrad"
 
-#: widgets/serverchecks/abstractservercheck.cpp:47
+#: widgets/serverchecks/abstractservercheck.cpp:46
 #, kde-format
 msgid "Timed out waiting for the server to answer."
 msgstr "Tidsgräns överskriden vid väntan på svar från servern."
@@ -13307,66 +13307,66 @@ msgctxt "@title:window"
 msgid "Team Channels"
 msgstr "Lagkanaler"
 
-#: widgets/teams/teamchannelswidget.cpp:63
-#: widgets/teams/teamselectdeletedroomwidget.cpp:34
+#: widgets/teams/teamchannelswidget.cpp:64
+#: widgets/teams/teamselectdeletedroomwidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search room…"
 msgstr "Sök efter rum…"
 
-#: widgets/teams/teamchannelswidget.cpp:127
+#: widgets/teams/teamchannelswidget.cpp:128
 #, kde-format
 msgid "Add Existing Room"
 msgstr "Lägg till befintligt rum"
 
-#: widgets/teams/teamchannelswidget.cpp:129
+#: widgets/teams/teamchannelswidget.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Create Room"
 msgstr "Skapa rum"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Remove Autojoin"
 msgstr "Ta bort automatisk anslutning"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Add Autojoin"
 msgstr "Lägg till automatisk anslutning"
 
-#: widgets/teams/teamchannelswidget.cpp:143
+#: widgets/teams/teamchannelswidget.cpp:144
 #, kde-format
 msgctxt "@action"
 msgid "Remove from Team"
 msgstr "Ta bort från lag"
 
-#: widgets/teams/teamchannelswidget.cpp:177
+#: widgets/teams/teamchannelswidget.cpp:178
 #, kde-format
 msgid "Would you like to remove this Channel from team?"
 msgstr "Vill du ta bort kanalen från laget?"
 
-#: widgets/teams/teamchannelswidget.cpp:178
+#: widgets/teams/teamchannelswidget.cpp:179
 #, kde-format
 msgctxt "@title"
 msgid "Remove Channel from Team"
 msgstr "Ta bort kanal från lag"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:23
+#: widgets/teams/teamconverttochanneldialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team to Channel"
 msgstr "Konvertera lag till kanal"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:52
+#: widgets/teams/teamconverttochanneldialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team '%1' to Channel"
 msgstr "Konvertera lag '%1' till kanal"
 
-#: widgets/teams/teamconverttochannelwidget.cpp:25
+#: widgets/teams/teamconverttochannelwidget.cpp:26
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -13383,7 +13383,7 @@ msgctxt "@title:window"
 msgid "Search Rooms"
 msgstr "Sök rum"
 
-#: widgets/teams/teamselectdeletedroomdialog.cpp:23
+#: widgets/teams/teamselectdeletedroomdialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Rooms"

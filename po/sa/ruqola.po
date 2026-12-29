@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2024-12-24 20:22+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -165,13 +165,13 @@ msgstr "नवीनं विशेषता"
 msgid "The following accounts are available:"
 msgstr "निम्नलिखितलेखाः उपलभ्यन्ते-"
 
-#: core/accountmanager.cpp:361
+#: core/accountmanager.cpp:362
 #, fuzzy, kde-format
 #| msgid "Invalid token"
 msgid "Invalid invite token"
 msgstr "अमान्य टोकन"
 
-#: core/accountmanager.cpp:362
+#: core/accountmanager.cpp:363
 #, kde-format
 msgid "Invite Token is invalid. Creating account canceled."
 msgstr ""
@@ -191,8 +191,8 @@ msgstr "माह"
 msgid "year"
 msgstr "वर्ष"
 
-#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:40
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:51
+#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:41
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:50
 #: widgets/applicationssettingsdialog/applicationssettingsdescriptiontabwidget.cpp:36
 #, kde-format
 msgid "Description"
@@ -204,7 +204,7 @@ msgstr "वर्णनम्‌"
 msgid "Version"
 msgstr "संस्करण"
 
-#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:35
+#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:36
 #, kde-format
 msgid "Categories"
 msgstr "श्रेणियाँ"
@@ -715,12 +715,12 @@ msgstr "विषय निर्धारित करें"
 msgid "Unarchive"
 msgstr "असंग्रहीत"
 
-#: core/customsound/customsoundsmanager.cpp:25
+#: core/customsound/customsoundsmanager.cpp:26
 #, kde-format
 msgid "None"
 msgstr "न कश्चित्"
 
-#: core/customsound/customsoundsmanager.cpp:33
+#: core/customsound/customsoundsmanager.cpp:34
 #: core/model/notificationdesktopdurationpreferencemodel.cpp:53
 #: core/model/notificationpreferencemodel.cpp:48
 #: widgets/dialogs/createsoundmessagewidget.cpp:97
@@ -733,67 +733,67 @@ msgstr "न कश्चित्"
 msgid "Default"
 msgstr "मूलभूतम्‌"
 
-#: core/customsound/customsoundsmanager.cpp:43
+#: core/customsound/customsoundsmanager.cpp:44
 #, kde-format
 msgid "Chime"
 msgstr "चिमे"
 
-#: core/customsound/customsoundsmanager.cpp:51
+#: core/customsound/customsoundsmanager.cpp:52
 #, kde-format
 msgid "Door"
 msgstr "द्वारम्"
 
-#: core/customsound/customsoundsmanager.cpp:59
+#: core/customsound/customsoundsmanager.cpp:60
 #, kde-format
 msgid "Beep"
 msgstr "बीप"
 
-#: core/customsound/customsoundsmanager.cpp:67
+#: core/customsound/customsoundsmanager.cpp:68
 #, kde-format
 msgid "Chelle"
 msgstr "चेल्ले"
 
-#: core/customsound/customsoundsmanager.cpp:75
+#: core/customsound/customsoundsmanager.cpp:76
 #, kde-format
 msgid "Ding"
 msgstr "डिंग्"
 
-#: core/customsound/customsoundsmanager.cpp:83
+#: core/customsound/customsoundsmanager.cpp:84
 #, kde-format
 msgid "Droplet"
 msgstr ""
 
-#: core/customsound/customsoundsmanager.cpp:91
+#: core/customsound/customsoundsmanager.cpp:92
 #, kde-format
 msgid "Highbell"
 msgstr "उच्चघण्टा"
 
-#: core/customsound/customsoundsmanager.cpp:99
+#: core/customsound/customsoundsmanager.cpp:100
 #, kde-format
 msgid "Seasons"
 msgstr "ऋतुः"
 
-#: core/customsound/customsoundsmanager.cpp:106
+#: core/customsound/customsoundsmanager.cpp:107
 #, kde-format
 msgid "Telephone"
 msgstr "दूरभाषः"
 
-#: core/customsound/customsoundsmanager.cpp:114
+#: core/customsound/customsoundsmanager.cpp:115
 #, kde-format
 msgid "Outbound Call Ringing"
 msgstr "बहिर्गमन कॉल रिंगिंग"
 
-#: core/customsound/customsoundsmanager.cpp:122
+#: core/customsound/customsoundsmanager.cpp:123
 #, kde-format
 msgid "Call Ended"
 msgstr "आह्वान समाप्त"
 
-#: core/customsound/customsoundsmanager.cpp:130
+#: core/customsound/customsoundsmanager.cpp:131
 #, kde-format
 msgid "Dialtone"
 msgstr "डायलटोन"
 
-#: core/customsound/customsoundsmanager.cpp:138
+#: core/customsound/customsoundsmanager.cpp:139
 #, kde-format
 msgid "Ringtone"
 msgstr "रिंगटोन"
@@ -890,7 +890,7 @@ msgid "Impossible to start search"
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
 #: core/mcpserver/common/toolutils.cpp:30 core/model/directoryteamsmodel.cpp:95
-#: core/model/roommodel.cpp:696
+#: core/model/roommodel.cpp:697
 #: widgets/administratordialog/administratorwidget.cpp:57
 #: widgets/administratordialog/roles/rolescopecombobox.cpp:15
 #, kde-format
@@ -898,7 +898,7 @@ msgid "Rooms"
 msgstr "कक्ष्याः"
 
 #: core/mcpserver/common/toolutils.cpp:32
-#: widgets/databasedialog/exploredatabasedialog.cpp:52
+#: widgets/databasedialog/exploredatabasedialog.cpp:53
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Messages"
@@ -948,7 +948,7 @@ msgstr "प्रत्यक्षसन्देशाः रचयन्त�
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:45
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:57
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
-#: core/mcpserver/searchusers/searchuserstool.cpp:42
+#: core/mcpserver/searchusers/searchuserstool.cpp:43
 #: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
@@ -1263,7 +1263,7 @@ msgstr "चित्रं डाउनलोड् कुर्वन्तु"
 msgid "Impossible to start mark room as read job"
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
-#: core/mcpserver/mcpservermanager.cpp:52
+#: core/mcpserver/mcpservermanager.cpp:53
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr ""
@@ -1334,14 +1334,14 @@ msgstr "कोऽपि सन्देशः न लब्धः"
 msgid "Search Rooms"
 msgstr "कक्षेषु अन्वेषणं कुर्वन्तु"
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:25
+#: core/mcpserver/searchusers/searchuserstool.cpp:26
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
 #| msgid "Search users…"
 msgid "Search Users"
 msgstr "उपयोक्तृन् अन्वेष्टुम्..."
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:49
+#: core/mcpserver/searchusers/searchuserstool.cpp:50
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No users found"
@@ -1419,121 +1419,121 @@ msgstr ""
 msgid "Impossible to start update room settings job"
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
-#: core/messages/block/block.cpp:160 core/messages/message.cpp:900
-#: core/model/notificationhistorymodel.cpp:70
+#: core/messages/block/block.cpp:160 core/messages/message.cpp:902
+#: core/model/notificationhistorymodel.cpp:71
 #: widgets/administratorsettingsdialog/administratorsettingswidget.cpp:132
 #, kde-format
 msgid "Conference Call"
 msgstr "सम्मेलन आह्वान"
 
-#: core/messages/message.cpp:800
+#: core/messages/message.cpp:802
 #, kde-format
 msgid "%1 has joined the channel"
 msgstr "%1 चैनले सम्मिलितः अस्ति"
 
-#: core/messages/message.cpp:802
+#: core/messages/message.cpp:804
 #, kde-format
 msgid "%1 has left the channel"
 msgstr "%1 इत्यनेन चैनलात् निर्गतम्"
 
-#: core/messages/message.cpp:804
+#: core/messages/message.cpp:806
 #, kde-format
 msgid "%1 left this Team"
 msgstr "%1 एतत् दलं त्यक्तवान्"
 
-#: core/messages/message.cpp:807
+#: core/messages/message.cpp:809
 #, kde-format
 msgid "Topic was cleared by: %1"
 msgstr "विषयः स्वच्छः अभवत्: %1"
 
-#: core/messages/message.cpp:809
+#: core/messages/message.cpp:811
 #, kde-format
 msgid "%2 changed topic to: <i>%1</i>"
 msgstr "%2 इत्यनेन विषयः परिवर्तितः: <i>%1</i>"
 
-#: core/messages/message.cpp:812
+#: core/messages/message.cpp:814
 #, kde-format
 msgid "%2 added %1 to the conversation"
 msgstr "%2 इत्यनेन सम्भाषणे %1 योजितम्"
 
-#: core/messages/message.cpp:814
+#: core/messages/message.cpp:816
 #, kde-format
 msgid "%2 changed room name to <a href=\"ruqola:/room/%1\">#%1</a>"
 msgstr "%2 इत्यनेन कक्षनाम <a href=\"ruqola:/room/%1\">#%1</a> इति परिवर्तितम्"
 
-#: core/messages/message.cpp:816
+#: core/messages/message.cpp:818
 #, kde-format
 msgid "%2 removed user %1"
 msgstr "%2 उपयोक्तारं %1 निष्कासितवान्"
 
-#: core/messages/message.cpp:819
+#: core/messages/message.cpp:821
 #, kde-format
 msgid "Description was cleared by %1"
 msgstr "वर्णनं %1 द्वारा स्वच्छं कृतम्"
 
-#: core/messages/message.cpp:821
+#: core/messages/message.cpp:823
 #, kde-format
 msgid "%2 changed room description to %1"
 msgstr "%2 इत्यनेन कक्षविवरणं %1 इति परिवर्तितम्"
 
-#: core/messages/message.cpp:825
+#: core/messages/message.cpp:827
 #, kde-format
 msgid "Announcement was cleared by %1"
 msgstr "घोषणा %1 द्वारा स्वच्छा अभवत्"
 
-#: core/messages/message.cpp:827
+#: core/messages/message.cpp:829
 #, kde-format
 msgid "%2 changed room announcement to %1"
 msgstr "%2 इत्यनेन कक्षघोषणा %1 इति परिवर्तिता"
 
-#: core/messages/message.cpp:830
+#: core/messages/message.cpp:832
 #, kde-format
 msgid "%2 changed room privacy to %1"
 msgstr "%2 इत्यनेन कक्षस्य गोपनीयतां %1 इति परिवर्तितम्"
 
-#: core/messages/message.cpp:832
+#: core/messages/message.cpp:834
 #, kde-format
 msgid "Click to join to video"
 msgstr "विडियो मध्ये सम्मिलितुं क्लिक् कुर्वन्तु"
 
-#: core/messages/message.cpp:835
+#: core/messages/message.cpp:837
 #, kde-format
 msgid "Message Deleted"
 msgstr "सन्देशः विलोपितः"
 
-#: core/messages/message.cpp:837
+#: core/messages/message.cpp:839
 #, kde-format
 msgid "Message Pinned"
 msgstr "सन्देशः पिन कृतः"
 
-#: core/messages/message.cpp:839
+#: core/messages/message.cpp:841
 #, fuzzy, kde-format
 #| msgid "Message Pinned"
 msgid "Message Pinned by %1"
 msgstr "सन्देशः पिन कृतः"
 
-#: core/messages/message.cpp:841
+#: core/messages/message.cpp:843
 #, kde-format
 msgid "%1 was unmuted by %2"
 msgstr "%1 %2 द्वारा अनम्यूट् आसीत्"
 
-#: core/messages/message.cpp:843
+#: core/messages/message.cpp:845
 #, kde-format
 msgid "%1 was muted by %2"
 msgstr "%1 %2 द्वारा निःशब्दः अभवत्"
 
-#: core/messages/message.cpp:845
+#: core/messages/message.cpp:847
 #, kde-format
 msgid "Role '%3' was added to %1 by %2"
 msgstr "भूमिका '%3' %2 द्वारा %1 मध्ये योजितम्"
 
-#: core/messages/message.cpp:847
+#: core/messages/message.cpp:849
 #, kde-format
 msgid "Role '%3' was removed to %1 by %2"
 msgstr "भूमिका '%3' %2 द्वारा %1 मध्ये निष्कासिता"
 
 #. i18n("Encrypted message: %1", mText);
-#: core/messages/message.cpp:851
+#: core/messages/message.cpp:853
 #, kde-format
 msgid ""
 "This message is end-to-end encrypted. To view it, you must enter your "
@@ -1542,123 +1542,123 @@ msgstr ""
 "एषः सन्देशः अन्तः अन्तः गुप्तः अस्ति । तत् द्रष्टुं भवता स्वस्य खातेः सेटिङ्ग्स् मध्ये स्वस्य "
 "एन्क्रिप्शन कीलम् प्रविष्टव्यम् ।"
 
-#: core/messages/message.cpp:853
+#: core/messages/message.cpp:855
 #, kde-format
 msgid "Discussion created about \"%1\""
 msgstr "\"%1\" विषये चर्चा निर्मितवती।"
 
-#: core/messages/message.cpp:855
+#: core/messages/message.cpp:857
 #, kde-format
 msgid "%1 has joined the conversation"
 msgstr "%1 सम्भाषणे सम्मिलितः अस्ति"
 
-#: core/messages/message.cpp:857
+#: core/messages/message.cpp:859
 #, kde-format
 msgid "This room has been archived by %1"
 msgstr "एतत् कक्षं %1 द्वारा संग्रहीतम् अस्ति"
 
-#: core/messages/message.cpp:859
+#: core/messages/message.cpp:861
 #, kde-format
 msgid "This room has been unarchived by %1"
 msgstr "अयं कक्षः %1 द्वारा असंगृहीतः अस्ति"
 
-#: core/messages/message.cpp:862 core/messages/message.cpp:909
+#: core/messages/message.cpp:864 core/messages/message.cpp:911
 #, kde-format
 msgid "Unknown action!"
 msgstr "अज्ञात कर्म !"
 
-#: core/messages/message.cpp:866
+#: core/messages/message.cpp:868
 #, kde-format
 msgid "Welcome %1!"
 msgstr "स्वागतम् %1 !"
 
-#: core/messages/message.cpp:868
+#: core/messages/message.cpp:870
 #, kde-format
 msgid "Room avatar changed by %1"
 msgstr "कक्षस्य अवतारः %1 इत्यनेन परिवर्तितः"
 
-#: core/messages/message.cpp:870
+#: core/messages/message.cpp:872
 #, kde-format
 msgid "This room's encryption has been enabled by %1"
 msgstr "अस्य कक्षस्य गोपनं %1 द्वारा सक्षमम् अस्ति"
 
-#: core/messages/message.cpp:872
+#: core/messages/message.cpp:874
 #, kde-format
 msgid "This room's encryption has been disabled by %1"
 msgstr "अस्य कक्षस्य गोपनं %1 द्वारा निष्क्रियं कृतम् अस्ति"
 
-#: core/messages/message.cpp:874
+#: core/messages/message.cpp:876
 #, kde-format
 msgid "Room set as Read Only by  %1"
 msgstr "%1 द्वारा केवलं पठनीयरूपेण कक्षः सेट् कृतः"
 
-#: core/messages/message.cpp:876
+#: core/messages/message.cpp:878
 #, kde-format
 msgid "Room added writing permission by %1"
 msgstr "कक्षः %1 द्वारा लेखनस्य अनुमतिं योजितवान्"
 
-#: core/messages/message.cpp:878
+#: core/messages/message.cpp:880
 #, kde-format
 msgid "%1 added @%2 to this Team"
 msgstr "%1 इत्यनेन @%2 इत्येतत् अस्मिन् दले योजितम्"
 
-#: core/messages/message.cpp:880
+#: core/messages/message.cpp:882
 #, kde-format
 msgid "%1 removed @%2 from this Team"
 msgstr "%1 इत्यनेन @%2 इत्येतत् अस्मात् दलात् निष्कासितम्"
 
-#: core/messages/message.cpp:882
+#: core/messages/message.cpp:884
 #, kde-format
 msgid "%1 converted #%2 to a Team"
 msgstr "%1 इत्यनेन #%2 इति दलं परिवर्तितम्"
 
-#: core/messages/message.cpp:884
+#: core/messages/message.cpp:886
 #, kde-format
 msgid "%1 converted #%2 to a Channel"
 msgstr "%1 इत्यनेन #%2 इत्येतत् Channel मध्ये परिवर्तितम्"
 
-#: core/messages/message.cpp:886
+#: core/messages/message.cpp:888
 #, kde-format
 msgid "%1 removed #%2 from this Team"
 msgstr "%1 इत्यनेन #%2 अस्मात् दलात् निष्कासितम्"
 
-#: core/messages/message.cpp:888
+#: core/messages/message.cpp:890
 #, kde-format
 msgid "%1 deleted #%2"
 msgstr "%1 अपाकृतवान् #%2"
 
-#: core/messages/message.cpp:890
+#: core/messages/message.cpp:892
 #, kde-format
 msgid "%1 added #%2 to this Team"
 msgstr "%1 इत्यनेन #%2 अस्मिन् दलस्य मध्ये योजितम्"
 
-#: core/messages/message.cpp:892
+#: core/messages/message.cpp:894
 #, kde-format
 msgid "Room allowed reacting by %1"
 msgstr "%1 द्वारा प्रतिक्रियां कर्तुं कक्षः अनुमतः"
 
-#: core/messages/message.cpp:894
+#: core/messages/message.cpp:896
 #, kde-format
 msgid "Room disallowed reacting by %1"
 msgstr "%1 द्वारा प्रतिक्रियां कर्तुं कक्षः अस्वीकृतः"
 
-#: core/messages/message.cpp:896
+#: core/messages/message.cpp:898
 #, kde-format
 msgid "%1 joined this Team"
 msgstr "%1 अस्मिन् दलस्य सदस्यः अभवत्"
 
-#: core/messages/message.cpp:898
+#: core/messages/message.cpp:900
 #, kde-format
 msgid "%1 key refreshed successfully"
 msgstr "%1 कुञ्जी सफलतया ताजगीकृतम्"
 
-#: core/messages/message.cpp:902
+#: core/messages/message.cpp:904
 #, fuzzy, kde-format
 #| msgid "%1 and %2"
 msgid "%1 banned %2"
 msgstr "%1 तथा %2"
 
-#: core/messages/message.cpp:904
+#: core/messages/message.cpp:906
 #, fuzzy, kde-format
 #| msgid "%1 and %2"
 msgid "%1 unbanned %2"
@@ -1680,27 +1680,27 @@ msgid "%1 and %2"
 msgstr "%1 तथा %2"
 
 #: core/model/admincustomemojimodel.cpp:35
-#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:33
-#: core/model/adminrolesmodel.cpp:32 core/model/adminroomsmodel.cpp:32
+#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:33 core/model/adminroomsmodel.cpp:32
 #: core/model/adminusersallmodel.cpp:71
 #: core/model/adminuserspendingmodel.cpp:66
 #: core/model/adminusersstatusmodel.cpp:24
 #: core/model/directoryroomsmodel.cpp:119 core/model/directoryteamsmodel.cpp:93
-#: core/model/directoryusersmodel.cpp:104
+#: core/model/directoryusersmodel.cpp:105
 #: core/model/moderationreportedmessagemodel.cpp:31
 #: core/model/moderationreportedusermodel.cpp:39
 #: core/model/permissionsmodel.cpp:31
 #: core/model/personalaccesstokeninfosmodel.cpp:82
-#: core/model/usersinrolemodel.cpp:89
+#: core/model/usersinrolemodel.cpp:90
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:46
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:48
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:47
 #, kde-format
 msgid "Name"
 msgstr "नामः"
 
 #: core/model/admincustomemojimodel.cpp:37
-#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:31
-#: core/model/adminrolesmodel.cpp:30 core/model/adminroomsmodel.cpp:40
+#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:32
+#: core/model/adminrolesmodel.cpp:31 core/model/adminroomsmodel.cpp:40
 #: core/model/directoryroomsmodel.cpp:125 core/model/directoryteamsmodel.cpp:97
 #: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:41
 #, kde-format
@@ -1712,50 +1712,50 @@ msgstr "परिचयकः"
 msgid "Aliases"
 msgstr "उपनाम"
 
-#: core/model/admininvitemodel.cpp:36
+#: core/model/admininvitemodel.cpp:37
 #, kde-format
 msgid "Token"
 msgstr "टोकन"
 
-#: core/model/admininvitemodel.cpp:38
+#: core/model/admininvitemodel.cpp:39
 #, kde-format
 msgid "Created at"
 msgstr "सृष्टः at"
 
-#: core/model/admininvitemodel.cpp:40
+#: core/model/admininvitemodel.cpp:41
 #, kde-format
 msgid "Uses"
 msgstr "प्रयोगः"
 
-#: core/model/admininvitemodel.cpp:42
+#: core/model/admininvitemodel.cpp:43
 #, fuzzy, kde-format
 #| msgid "Max number of uses"
 msgid "Max uses"
 msgstr "अधिकतमं उपयोगानां संख्या"
 
-#: core/model/admininvitemodel.cpp:44
+#: core/model/admininvitemodel.cpp:45
 #, kde-format
 msgid "Expiration"
 msgstr "समाप्ति"
 
-#: core/model/admininvitemodel.cpp:105
+#: core/model/admininvitemodel.cpp:106
 #, kde-format
 msgid "Unlimited"
 msgstr "असीमित"
 
-#: core/model/admininvitemodel.cpp:114
+#: core/model/admininvitemodel.cpp:115
 #: widgets/dialogs/inviteuserswidget.cpp:152
 #, kde-format
 msgid "Never"
 msgstr "कदापि न"
 
-#: core/model/admininvitemodel.cpp:120
+#: core/model/admininvitemodel.cpp:121
 #, fuzzy, kde-format
 #| msgid "Expired"
 msgid "Expires today"
 msgstr "परीत"
 
-#: core/model/admininvitemodel.cpp:122
+#: core/model/admininvitemodel.cpp:123
 #, fuzzy, kde-format
 #| msgid "Expire in %1 days"
 msgid "Expires in 1 day"
@@ -1763,54 +1763,54 @@ msgid_plural "Expires in %1 days"
 msgstr[0] "%1 दिवसेषु समाप्तं भवति"
 msgstr[1] "%1 दिवसेषु समाप्तं भवति"
 
-#: core/model/admininvitemodel.cpp:124
+#: core/model/admininvitemodel.cpp:125
 #, kde-format
 msgid "Expired"
 msgstr "परीत"
 
-#: core/model/adminoauthmodel.cpp:35
+#: core/model/adminoauthmodel.cpp:36
 #, kde-format
 msgid "Client Id"
 msgstr "Client Id"
 
-#: core/model/adminoauthmodel.cpp:37
+#: core/model/adminoauthmodel.cpp:38
 #, kde-format
 msgid "Client Secret"
 msgstr "ग्राहक रहस्य"
 
-#: core/model/adminoauthmodel.cpp:39
+#: core/model/adminoauthmodel.cpp:40
 #, kde-format
 msgid "Redirect Url"
 msgstr "Url पुनर्निर्देशित करें"
 
-#: core/model/adminoauthmodel.cpp:41 core/model/adminusersallmodel.cpp:59
+#: core/model/adminoauthmodel.cpp:42 core/model/adminusersallmodel.cpp:59
 #: core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:130
 #, kde-format
 msgid "Active"
 msgstr "सक्रियं"
 
-#: core/model/adminoauthmodel.cpp:44
+#: core/model/adminoauthmodel.cpp:45
 #, kde-format
 msgid "Created At"
 msgstr "Created At"
 
-#: core/model/adminoauthmodel.cpp:46
+#: core/model/adminoauthmodel.cpp:47
 #, kde-format
 msgid "Created By"
 msgstr "Created By"
 
-#: core/model/adminrolesmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:35
 #, kde-format
 msgid "Scope"
 msgstr "लब्द्धावसर"
 
-#: core/model/adminrolesmodel.cpp:36
+#: core/model/adminrolesmodel.cpp:37
 #, kde-format
 msgid "Protected"
 msgstr "रक्षितः"
 
-#: core/model/adminrolesmodel.cpp:38
+#: core/model/adminrolesmodel.cpp:39
 #, kde-format
 msgid "Two Factors Authentication"
 msgstr "द्वौ कारकौ प्रमाणीकरणं"
@@ -1883,7 +1883,7 @@ msgstr "भूमिका"
 #: core/model/adminusersallmodel.cpp:79 core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:74
 #: core/model/adminuserspendingmodel.cpp:130
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:164
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:165
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:15
 #: widgets/myaccount/myaccountpreferenceconfigurewidget.cpp:292
 #, kde-format
@@ -1892,7 +1892,7 @@ msgstr "अक्षमित"
 
 #: core/model/adminusersallmodel.cpp:81
 #: core/model/adminuserspendingmodel.cpp:76
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:26
 #, kde-format
 msgid "Status"
 msgstr "स्थितिः"
@@ -1934,7 +1934,7 @@ msgstr "सम्बन्ध"
 
 #: core/model/deviceinfomodel.cpp:32
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:59
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:40
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:39
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:42
 #, kde-format
 msgid "Host"
@@ -1990,47 +1990,47 @@ msgstr "चैनल प्रकार"
 msgid "Belongs To"
 msgstr "Belongs To इति"
 
-#: core/model/directoryusersmodel.cpp:106 core/model/usersinrolemodel.cpp:91
+#: core/model/directoryusersmodel.cpp:107 core/model/usersinrolemodel.cpp:92
 #, kde-format
 msgid "Emails"
 msgstr "ईमेल"
 
-#: core/model/directoryusersmodel.cpp:108
+#: core/model/directoryusersmodel.cpp:109
 #, kde-format
 msgid "Join At"
 msgstr "Join At"
 
-#: core/model/emoticonmodel.cpp:87
+#: core/model/emoticonmodel.cpp:88
 #, kde-format
 msgid "Custom"
 msgstr "आचारः"
 
-#: core/model/inputcompletermodel.cpp:40
+#: core/model/inputcompletermodel.cpp:41
 #, kde-format
 msgid "Notify active users in this room"
 msgstr "अस्मिन् कक्षे सक्रियप्रयोक्तृभ्यः सूचयन्तु"
 
-#: core/model/inputcompletermodel.cpp:48
+#: core/model/inputcompletermodel.cpp:49
 #, kde-format
 msgid "No result found."
 msgstr "न परिणामः प्राप्तः।"
 
-#: core/model/inputcompletermodel.cpp:57
+#: core/model/inputcompletermodel.cpp:58
 #, kde-format
 msgid "Notify all in this room"
 msgstr "अस्मिन् कक्षे सर्वेभ्यः सूचयन्तु"
 
-#: core/model/messagesmodel.cpp:352
+#: core/model/messagesmodel.cpp:355
 #, kde-format
 msgid "Edited at %1 by %2"
 msgstr "%2 द्वारा %1 इत्यत्र सम्पादितम्"
 
-#: core/model/messagesmodel.cpp:564
+#: core/model/messagesmodel.cpp:567
 #, kde-format
 msgid "Ignored Message"
 msgstr "उपेक्षितः सन्देशः"
 
-#: core/model/messagesmodel.cpp:574
+#: core/model/messagesmodel.cpp:577
 #, kde-format
 msgid "Only you can see this message"
 msgstr "केवलं भवन्तः एव एतत् सन्देशं द्रष्टुं शक्नुवन्ति"
@@ -2071,7 +2071,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "१ द्वितीयः"
 msgstr[1] "%1 सेकण्ड्"
 
-#: core/model/notificationhistorymodel.cpp:72
+#: core/model/notificationhistorymodel.cpp:73
 #, kde-format
 msgid "Room \"%1\" was added"
 msgstr ""
@@ -2126,107 +2126,107 @@ msgstr "द्वौ कारकप्रमाणीकरणं"
 msgid "Last token part"
 msgstr "अन्तिमः टोकन भागः"
 
-#: core/model/roommodel.cpp:626
+#: core/model/roommodel.cpp:627
 #, kde-format
 msgid "%1 Mention"
 msgid_plural "%1 Mentions"
 msgstr[0] "%1 उल्लेखः"
 msgstr[1] "%1 उल्लेखः"
 
-#: core/model/roommodel.cpp:630
+#: core/model/roommodel.cpp:631
 #, kde-format
 msgid "%1 Group Mention"
 msgid_plural "%1 Group Mentions"
 msgstr[0] "%1 समूहस्य उल्लेखः"
 msgstr[1] "%1 समूहस्य उल्लेखः"
 
-#: core/model/roommodel.cpp:634
+#: core/model/roommodel.cpp:635
 #, kde-format
 msgid "%1 Unread Threaded Message"
 msgid_plural "%1 Unread Threaded Messages"
 msgstr[0] "%1 अपठितः थ्रेडेड् सन्देशः"
 msgstr[1] "%1 अपठित थ्रेडेड् सन्देशाः"
 
-#: core/model/roommodel.cpp:638
+#: core/model/roommodel.cpp:639
 #, kde-format
 msgid "%1 Unread Message"
 msgid_plural "%1 Unread Messages"
 msgstr[0] "%1 अपठितः सन्देशः"
 msgstr[1] "%1 अपठितसन्देशाः"
 
-#: core/model/roommodel.cpp:664
+#: core/model/roommodel.cpp:665
 #, kde-format
 msgid "Teams Room"
 msgstr "दलकक्षः"
 
-#: core/model/roommodel.cpp:670
+#: core/model/roommodel.cpp:671
 #, kde-format
 msgid "Private Room"
 msgstr "निजी कक्ष"
 
-#: core/model/roommodel.cpp:672
+#: core/model/roommodel.cpp:673
 #, kde-format
 msgid "Discussion Room"
 msgstr "चर्चा कक्ष"
 
-#: core/model/roommodel.cpp:676
+#: core/model/roommodel.cpp:677
 #, kde-format
 msgid "Channel Room"
 msgstr "चैनल कक्ष"
 
-#: core/model/roommodel.cpp:690 widgets/dialogs/showtheadscombobox.cpp:16
+#: core/model/roommodel.cpp:691 widgets/dialogs/showtheadscombobox.cpp:16
 #, kde-format
 msgid "Unread"
 msgstr "अपठित"
 
-#: core/model/roommodel.cpp:692
+#: core/model/roommodel.cpp:693
 #, kde-format
 msgid "Favorites"
 msgstr "प्रियाः"
 
-#: core/model/roommodel.cpp:694
+#: core/model/roommodel.cpp:695
 #, kde-format
 msgid "Teams"
 msgstr "दलाः"
 
-#: core/model/roommodel.cpp:698
+#: core/model/roommodel.cpp:699
 #, kde-format
 msgid "Discussions"
 msgstr "विमर्शाः"
 
-#: core/model/roommodel.cpp:700
+#: core/model/roommodel.cpp:701
 #, kde-format
 msgid "Private Messages"
 msgstr "निजी सन्देश"
 
-#: core/model/roommodel.cpp:702 core/model/usersforroommodel.cpp:314
+#: core/model/roommodel.cpp:703 core/model/usersforroommodel.cpp:316
 #, kde-format
 msgid "Unknown"
 msgstr "अज्ञात"
 
-#: core/model/roommodel.cpp:704
+#: core/model/roommodel.cpp:705
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Calls"
 msgstr "InComing Call इति आह्वानम्"
 
-#: core/model/roommodel.cpp:706
+#: core/model/roommodel.cpp:707
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Live Chats"
 msgstr "InComing Call इति आह्वानम्"
 
-#: core/model/roommodel.cpp:708
+#: core/model/roommodel.cpp:709
 #, kde-format
 msgid "Open Live chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:710
+#: core/model/roommodel.cpp:711
 #, kde-format
 msgid "On Hold Chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:712
+#: core/model/roommodel.cpp:713
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Start Conversation"
@@ -2419,12 +2419,12 @@ msgstr "\"कक्षस्य विवरणं परिवर्तित�
 msgid "Hide \"Joined this Team\" messages"
 msgstr "\"उपयोक्तृवामदलम्\" इति सन्देशान् गोपयन्तु"
 
-#: core/model/teamroomsmodel.cpp:36
+#: core/model/teamroomsmodel.cpp:38
 #, kde-format
 msgid "(Autojoin)"
 msgstr "(स्वयं संयोगः)"
 
-#: core/model/usersforroommodel.cpp:304 core/room.cpp:1194
+#: core/model/usersforroommodel.cpp:306 core/room.cpp:1197
 #, kde-format
 msgid "Owner"
 msgstr "स्वामी"
@@ -2473,7 +2473,7 @@ msgctxt "WARNING!!!!!!: PLEASE We need a space between after </strong>"
 msgid "<strong>%1</strong> are typing..."
 msgstr "<strong>%1</strong> टङ्कयन्ति..."
 
-#: core/rocketchataccount.cpp:795
+#: core/rocketchataccount.cpp:801
 #, kde-format
 msgid ""
 "REST: %1\n"
@@ -2482,23 +2482,23 @@ msgstr ""
 "REST: %1\n"
 "डीडीपी: %2"
 
-#: core/rocketchataccount.cpp:803 core/rocketchataccount.cpp:816
+#: core/rocketchataccount.cpp:809 core/rocketchataccount.cpp:822
 #, kde-format
 msgid "Not connected"
 msgstr "न संबद्धः"
 
-#: core/rocketchataccount.cpp:810
+#: core/rocketchataccount.cpp:816
 #, kde-format
 msgid "Not connected yet"
 msgstr "अद्यापि न सम्बद्धम्"
 
-#: core/rocketchataccount.cpp:3323
+#: core/rocketchataccount.cpp:3329
 #, fuzzy, kde-format
 #| msgid "Account Added"
 msgid "Room Added"
 msgstr "खाता योजितः"
 
-#: core/rocketchataccount.cpp:3324
+#: core/rocketchataccount.cpp:3330
 #, fuzzy, kde-format
 #| msgid "A new account was added."
 msgid "A new room was added in '%1'."
@@ -2514,27 +2514,27 @@ msgstr "खाता योजितः"
 msgid "A new account was added."
 msgstr "नूतनं खातं योजितम्।"
 
-#: core/room.cpp:1197
+#: core/room.cpp:1200
 #, kde-format
 msgid "Leader"
 msgstr "नेता"
 
-#: core/room.cpp:1200
+#: core/room.cpp:1203
 #, kde-format
 msgid "Moderator"
 msgstr "संचालकः"
 
-#: core/room.cpp:1731
+#: core/room.cpp:1734
 #, kde-format
 msgid "Channel is read only."
 msgstr "चैनलः केवलं पठनीयः अस्ति।"
 
-#: core/room.cpp:1734
+#: core/room.cpp:1737
 #, kde-format
 msgid "You have blocked this channel."
 msgstr "भवता एतत् चैनलं अवरुद्धम् अस्ति।"
 
-#: core/room.cpp:1737
+#: core/room.cpp:1740
 #, kde-format
 msgid "Channel was blocked."
 msgstr "चैनल् अवरुद्धम् आसीत्।"
@@ -2669,12 +2669,12 @@ msgstr ""
 msgid "List of Tools:"
 msgstr "सम्पादन कक्ष"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:57
+#: core/timestamp/timestampinmessagesconverter.cpp:56
 #, kde-format
 msgid "Now"
 msgstr ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:61
+#: core/timestamp/timestampinmessagesconverter.cpp:60
 #, fuzzy, kde-format
 #| msgid "1 second"
 #| msgid_plural "%1 seconds"
@@ -2683,29 +2683,29 @@ msgid_plural "%1 seconds"
 msgstr[0] "१ द्वितीयः"
 msgstr[1] "%1 सेकण्ड्"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:65
+#: core/timestamp/timestampinmessagesconverter.cpp:64
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:69
+#: core/timestamp/timestampinmessagesconverter.cpp:68
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:73
+#: core/timestamp/timestampinmessagesconverter.cpp:72
 #, kde-format
 msgid "%1 day"
 msgid_plural "%1 days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:81
-#: core/timestamp/timestampinmessagesconverter.cpp:90
+#: core/timestamp/timestampinmessagesconverter.cpp:80
+#: core/timestamp/timestampinmessagesconverter.cpp:89
 #, fuzzy, kde-format
 #| msgid "year"
 msgid "%1 year"
@@ -2713,7 +2713,7 @@ msgid_plural "%1 years"
 msgstr[0] "वर्ष"
 msgstr[1] "वर्ष"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:88
+#: core/timestamp/timestampinmessagesconverter.cpp:87
 #, fuzzy, kde-format
 #| msgid "month"
 msgid "%1 month"
@@ -2736,22 +2736,22 @@ msgstr "अनुवादक सूचना अनुपलब्धा। इ
 msgid "Translation was interrupted as the translator engine changed."
 msgstr ""
 
-#: core/user.cpp:234
+#: core/user.cpp:235
 #, kde-format
 msgid "User"
 msgstr "उपयोक्ता"
 
-#: core/user.cpp:236
+#: core/user.cpp:237
 #, kde-format
 msgid "Administrator"
 msgstr "प्रशासकः"
 
-#: core/user.cpp:238
+#: core/user.cpp:239
 #, kde-format
 msgid "Bot"
 msgstr "बोट्"
 
-#: core/user.cpp:408
+#: core/user.cpp:409
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Video: %1"
@@ -2775,23 +2775,23 @@ msgstr "व्यस्तः"
 msgid "Away"
 msgstr "दुरे"
 
-#: core/videoconference/videoconferenceinfo.cpp:278
-#: core/videoconference/videoconferenceinfo.cpp:280
+#: core/videoconference/videoconferenceinfo.cpp:279
+#: core/videoconference/videoconferenceinfo.cpp:281
 #, kde-format
 msgid "Call was not answered"
 msgstr "आह्वानस्य उत्तरं न प्राप्तम्"
 
-#: core/videoconference/videoconferenceinfo.cpp:282
+#: core/videoconference/videoconferenceinfo.cpp:283
 #, kde-format
 msgid "Call ended"
 msgstr "आह्वानं समाप्तम्"
 
-#: core/videoconference/videoconferenceinfo.cpp:286
+#: core/videoconference/videoconferenceinfo.cpp:287
 #, kde-format
 msgid "Waiting for answer"
 msgstr "उत्तरं प्रतीक्षमाणः"
 
-#: core/videoconference/videoconferenceinfo.cpp:288
+#: core/videoconference/videoconferenceinfo.cpp:289
 #, kde-format
 msgid "Call ongoing"
 msgstr "आह्वानं प्रचलति"
@@ -3745,10 +3745,10 @@ msgstr "कस्टम् इमोजी नाम तेषां उपन�
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:61
-#: widgets/dialogs/channelinfoeditablewidget.cpp:55
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/dialogs/channelinfoeditablewidget.cpp:56
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
-#: widgets/dialogs/createnewchannelwidget.cpp:36
+#: widgets/dialogs/createnewchannelwidget.cpp:35
 #: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
@@ -4076,7 +4076,7 @@ msgstr "संयमसन्देशान् दर्शयतु"
 #: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
-#: widgets/room/commandpreviewwidget.cpp:171
+#: widgets/room/commandpreviewwidget.cpp:172
 #: widgets/room/usersinroomwidget.cpp:177
 #, kde-format
 msgid "Loading…"
@@ -4098,7 +4098,7 @@ msgstr[0] "%1 कक्षे सन्देशः"
 msgstr[1] "%1 कक्षे सन्देशाः"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:39
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:36
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search moderation message…"
@@ -4123,7 +4123,7 @@ msgid "See messages"
 msgstr "सन्देशान् पश्यन्तु"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:146
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:142
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Dismiss reports"
@@ -4136,14 +4136,14 @@ msgid "Delete all Messages"
 msgstr "सर्वान् सन्देशान् विलोपयन्तु"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:155
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:148
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:147
 #, kde-format
 msgctxt "@action"
 msgid "Deactivate user"
 msgstr "उपयोक्तारं निष्क्रियं कुर्वन्तु"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:167
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:159
 #, kde-format
 msgid ""
 "User will be unable to log in unless reactivated.\n"
@@ -4153,7 +4153,7 @@ msgstr ""
 "सर्वे निवेदिताः सन्देशाः स्वस्वकक्षात् स्थायिरूपेण विलोपिताः भविष्यन्ति।"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:168
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:161
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
 #, kde-format
 msgctxt "@title:window"
 msgid "Deactivate User"
@@ -4192,13 +4192,13 @@ msgctxt "@title:window"
 msgid "Delete All Messages"
 msgstr "सर्वे सन्देशाः विलोपयन्तु"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:64
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:63
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No reported user found"
 msgstr "कोऽपि उपयोक्ता न लब्धः"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:68
 #, fuzzy, kde-format
 #| msgid "%1 user (Total: %2)"
 #| msgid_plural "%1 users (Total: %2)"
@@ -4207,28 +4207,28 @@ msgid_plural "%1 reported users (Total: %2)"
 msgstr[0] "%1 उपयोक्ता (कुलम्: %2)"
 msgstr[1] "%1 उपयोक्तारः (कुलम्: %2)"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:137
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "See reports"
 msgstr "प्रतिवेदनानि पश्यन्तु"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:196
 #, kde-format
 msgid ""
 "All reports will be deleted and the reported messages won't be affected."
 msgstr "सर्वाणि प्रतिवेदनानि विलोप्यन्ते, निवेदितसन्देशाः अपि प्रभाविताः न भविष्यन्ति ।"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:198
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
 #, kde-format
 msgctxt "@title:window"
 msgid "Dismiss All Reports"
 msgstr "सर्वाणि प्रतिवेदनानि निरस्तं कुर्वन्तु"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:84
-#: widgets/notificationhistory/notificationhistorylistview.cpp:109
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:49
+#: widgets/notificationhistory/notificationhistorylistview.cpp:80
 #: widgets/room/messagelistview.cpp:454
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:54
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:46
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Copy link"
@@ -4236,31 +4236,31 @@ msgctxt "@action"
 msgid "Copy Selection"
 msgstr "प्रतिलिङ्कं लिङ्कं कुर्वन्तु"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:86
-#: widgets/notificationhistory/notificationhistorylistview.cpp:111
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:82
 #: widgets/room/messagelistview.cpp:456
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:56
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Copy Message"
 msgstr "सन्देशं प्रतिलिपितु"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:98
-#: widgets/discussions/discussionlistview.cpp:71
-#: widgets/notificationhistory/notificationhistorylistview.cpp:125
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:63
+#: widgets/discussions/discussionlistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:96
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Speak Text"
 msgstr "पाठं वदतु"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:104
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:107
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:58
-#: widgets/discussions/discussionlistview.cpp:77
-#: widgets/notificationhistory/notificationhistorylistview.cpp:133
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:69
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:100
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:38
+#: widgets/discussions/discussionlistview.cpp:57
+#: widgets/notificationhistory/notificationhistorylistview.cpp:104
 #: widgets/room/messagelistview.cpp:487
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:76
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:68
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
@@ -4284,7 +4284,7 @@ msgid "Show Moderation Users"
 msgstr "मॉडरेशन उपयोक्तारः दर्शयतु"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:65
 #: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
@@ -4293,7 +4293,7 @@ msgid "Email:"
 msgstr "ईमेल :"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:72
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:73
 #: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
@@ -4349,7 +4349,7 @@ msgstr "प्राधिकरण Url: ."
 msgid "Access Token URL:"
 msgstr "अभिगम टोकन URL:"
 
-#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:39
+#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:38
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Oauth apps…"
@@ -4379,7 +4379,7 @@ msgid "Roles:"
 msgstr "भूमिकाः :"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:43
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4428,7 +4428,7 @@ msgstr "Two Factor Authentication इत्यस्य उपयोगं क�
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
-#: widgets/dialogs/channelinfoeditablewidget.cpp:71
+#: widgets/dialogs/channelinfoeditablewidget.cpp:72
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
 #, kde-format
@@ -4552,14 +4552,14 @@ msgid "Room's Creator:"
 msgstr "कक्षस्य निर्माता :"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
-#: widgets/dialogs/channelinfoeditablewidget.cpp:63
+#: widgets/dialogs/channelinfoeditablewidget.cpp:64
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "टिप्पणी:"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
-#: widgets/dialogs/channelinfoeditablewidget.cpp:67
+#: widgets/dialogs/channelinfoeditablewidget.cpp:68
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
@@ -4572,7 +4572,7 @@ msgid "Only authorized users can write new messages"
 msgstr "केवलं अधिकृताः उपयोक्तारः एव नूतनान् सन्देशान् लिखितुं शक्नुवन्ति"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
-#: widgets/dialogs/createnewchannelwidget.cpp:68
+#: widgets/dialogs/createnewchannelwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Just invited people can access this channel."
@@ -4837,43 +4837,43 @@ msgstr "प्रयोगः"
 msgid "Runtime Environment"
 msgstr "रनटाइम वातावरण"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:21
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Create New User"
 msgstr "नूतनं उपयोक्तारं रचयन्तु"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:52
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User"
 msgstr "उपयोक्तारं सम्पादयतु"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:30
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
 #, kde-format
 msgctxt "@option:check"
 msgid "Send Welcome Email"
 msgstr "स्वागतं ईमेल प्रेषयन्तु"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Require Password Change"
 msgstr "गुप्तशब्द परिवर्तनस्य आवश्यकता भवति"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Set random password and send by email"
 msgstr "यादृच्छिकगुप्तशब्दं सेट् कृत्वा ईमेलद्वारा प्रेषयन्तु"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:34
 #, kde-format
 msgctxt "@option:check"
 msgid "Mark email as verified"
 msgstr "ईमेलं सत्यापितं इति चिह्नं कुर्वन्तु"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
 #: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
@@ -4882,26 +4882,26 @@ msgstr "ईमेलं सत्यापितं इति चिह्नं
 msgid "Username:"
 msgstr "उपयोक्तृनाम :"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #, kde-format
 msgid "Status Message:"
 msgstr "स्थितिसन्देशः :"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:66
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
 #: widgets/common/authenticationloginwidget.cpp:50
-#: widgets/dialogs/channelinfoeditablewidget.cpp:79
+#: widgets/dialogs/channelinfoeditablewidget.cpp:80
 #: widgets/webdav/webdavaddserverwidget.cpp:37
 #, kde-format
 msgid "Password:"
 msgstr "समाभाष्:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
 #: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "आसीत्‌:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:69
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
@@ -5599,10 +5599,10 @@ msgid "Hide Outgoing Links"
 msgstr "बहिर्गमनलिङ्कानि गोपयन्तु"
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:21
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:19
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:18
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:25
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:20
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:19
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:18
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:19
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:23
 #: widgets/administratorsettingsdialog/webrtc/webrtcsettingswidget.cpp:17
@@ -5656,7 +5656,7 @@ msgstr "भवतः बाह्य SSO सेवायाः प्रवे�
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:46
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:56
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:37
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:36
 #, kde-format
 msgid "Protocol"
 msgstr "प्रोटोकॉल"
@@ -5726,7 +5726,7 @@ msgstr ""
 "पृथक्कृता सूची अस्ति यथा: {&quot;rooms&quot;: &quot;%team%,%department%&quot;} "
 "निर्माणे CAS उपयोक्तृभ्यः स्वसमूहे विभागचैनेले च सम्मिलितं करिष्यति"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:22
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Direct Messages"
@@ -5734,7 +5734,7 @@ msgctxt "@option:check"
 msgid "Enable in direct messages"
 msgstr "प्रत्यक्षसन्देशानां कृते सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Public Channels"
@@ -5742,7 +5742,7 @@ msgctxt "@option:check"
 msgid "Enable in public channels"
 msgstr "सार्वजनिकचैनलस्य कृते सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Private Channels"
@@ -5750,7 +5750,7 @@ msgctxt "@option:check"
 msgid "Enable in private channels"
 msgstr "निजीचैनलस्य कृते सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Teams"
@@ -5758,7 +5758,7 @@ msgctxt "@option:check"
 msgid "Enable in teams"
 msgstr "दलानाम् कृते सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable logging"
@@ -5766,7 +5766,7 @@ msgctxt "@option:check"
 msgid "Enable mobile ringing"
 msgstr "लॉगिंग् सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:30
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:29
 #, kde-format
 msgid "Default Provider"
 msgstr "पूर्वनिर्धारित प्रदाता"
@@ -5817,7 +5817,7 @@ msgid "smtps"
 msgstr "smtps"
 
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:63
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:45
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:44
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:39
 #, kde-format
 msgid "Port"
@@ -5924,44 +5924,44 @@ msgstr "आमंत्रण"
 msgid "Password Changed"
 msgstr "गुप्तशब्दः परिवर्तितः"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled E2E encryption"
 msgstr "E2E एन्क्रिप्शन सक्षमम्"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Direct Rooms by default"
 msgstr "पूर्वनिर्धारितरूपेण Direct Rooms कृते एन्क्रिप्शनं सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Private Rooms by default"
 msgstr "पूर्वनिर्धारितरूपेण निजीकक्ष्याणां कृते एन्क्रिप्शनं सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Encrypt files"
 msgstr "सञ्चिकाः एन्क्रिप्ट् कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Access unencrypted content in encrypted rooms"
 msgstr "एन्क्रिप्टेड्-कक्षेषु अगुप्त-सामग्री-प्रवेशं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
 #, fuzzy, kde-format
 #| msgid "Mentions"
 msgctxt "@option:check"
 msgid "Mentions"
 msgstr "उल्लेखः"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:25
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5971,7 +5971,7 @@ msgstr ""
 "एन्क्रिप्टेड् ग्रुप्स् निर्मातुं विकल्पं सक्षमं कुर्वन्तु तथा च एन्क्रिप्टेड् भवितुं समूहान् परिवर्तयितुं "
 "प्रत्यक्षसन्देशान् च कर्तुं समर्थाः भवेयुः ।"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5981,7 +5981,7 @@ msgstr ""
 "कक्षगुप्तीकरणकुंजीविहीनानां जनानां कृते एन्क्रिप्टेड्-कक्षेषु प्रवेशं अनुमन्यताम् । ते अगुप्तसन्देशान् "
 "द्रष्टुं प्रेषयितुं च शक्नुवन्ति।"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5989,7 +5989,7 @@ msgid ""
 "content."
 msgstr ""
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:22
 #, kde-format
 msgid ""
 "If your workspace is registered and license is provided by Rocket.Chat Cloud "
@@ -5998,72 +5998,72 @@ msgstr ""
 "यदि भवतः कार्यक्षेत्रं पञ्जीकृतं भवति तथा च अनुज्ञापत्रं Rocket.Chat Cloud द्वारा प्रदत्तं "
 "भवति तर्हि भवतः अत्र अनुज्ञापत्रं मैन्युअल् रूपेण अद्यतनीकरणस्य आवश्यकता नास्ति।"
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
 #, kde-format
 msgid "Enterprise License"
 msgstr "उद्यम अनुज्ञापत्रम्"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled File Upload"
 msgstr "सञ्चिका अपलोड् सक्षमम्"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Protect Uploaded Files"
 msgstr "अपलोड् कृतानां सञ्चिकानां रक्षणं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Rotate images on upload"
 msgstr "अपलोड् करणसमये चित्राणि परिभ्रमन्तु"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Restrict files to rooms' members"
 msgstr "कक्षस्य सदस्येभ्यः सञ्चिकाः प्रतिबन्धयन्तु"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "File Uploads Enabled in Direct Messages"
 msgstr "प्रत्यक्षसन्देशेषु सञ्चिका अपलोड् सक्षमम्"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set it to -1 to remove the file size limitation."
 msgstr "सञ्चिकायाः आकारसीमायाः निष्कासनार्थं -1 इति सेट् कुर्वन्तु ।"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:38
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
 #, kde-format
 msgid "Maximum File Upload Size (in bytes)"
 msgstr "अधिकतमः सञ्चिका अपलोड् आकारः (बाइट्-मात्रायां)"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:39
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only authenticated users will have access"
 msgstr "केवलं प्रमाणितप्रयोक्तृभ्यः एव प्रवेशः भविष्यति"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enabling this setting may cause image quality loss"
 msgstr "एतत् सेटिङ्ग् सक्षमीकरणेन चित्रगुणवत्तायाः हानिः भवितुम् अर्हति"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Restrict the access of files uploaded on rooms to the rooms' members only"
 msgstr "कक्षेषु अपलोड् कृतानां सञ्चिकानां प्रवेशं केवलं कक्षसदस्यानां कृते एव प्रतिबन्धयन्तु"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6073,12 +6073,12 @@ msgstr ""
 "माध्यमप्रकारस्य अल्पविरामेन पृथक्कृता सूची । सर्वेषां माध्यमप्रकारानाम् स्वीकारार्थं रिक्तं "
 "त्यजन्तु ।"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:55
 #, kde-format
 msgid "Accepted Media Types"
 msgstr "स्वीकृत मीडिया प्रकार"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:58
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -6092,13 +6092,13 @@ msgstr ""
 "माध्यमप्रकारस्य अल्पविरामेन पृथक्कृता सूची । अस्य सेटिङ्ग् इत्यस्य प्राथमिकता Accepted Media "
 "Types इत्यस्य अपेक्षया अस्ति ।"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:61
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:59
 #, fuzzy, kde-format
 #| msgid "Accepted Media Types"
 msgid "Blocked Media Types"
 msgstr "स्वीकृत मीडिया प्रकार"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6108,38 +6108,38 @@ msgstr ""
 "File Upload Json Web Token Secret (प्रमाणीकरणं विना अपलोड् कृतानि सञ्चिकानि "
 "अभिगन्तुं शक्नुवन्ति इति प्रयुक्तम्) ।"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:64
 #, fuzzy, kde-format
 #| msgid "Tokenpass Secret"
 msgid "Json Web Token Secret"
 msgstr "टोकनपास रहस्य"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:68
 #, kde-format
 msgid "GridFS"
 msgstr "ग्रिडएफएस"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:69
 #, kde-format
 msgid "AmazonS3"
 msgstr "अमेजनS3"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
 #, kde-format
 msgid "GoogleCloudStorage"
 msgstr "गूगलक्लाउडस्टोरेज"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:73
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
 #, kde-format
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
 #, kde-format
 msgid "FileSystem"
 msgstr "सञ्चिकाप्रणाली"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:76
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
 #, kde-format
 msgid "Storage Type"
 msgstr "भण्डारण प्रकार"
@@ -6413,7 +6413,7 @@ msgstr "IRC सर्वरेण सह सफलसंयोजने आउ�
 msgid "Login Successful"
 msgstr "प्रवेशः सफलः"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:30
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:29
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6423,64 +6423,64 @@ msgstr ""
 "IRC समर्थनस्य एकीकरणस्य प्रयासः। एतत् मूल्यं परिवर्तयितुं Rocket.Chat पुनः आरभ्यत इति "
 "आवश्यकम् ।"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:35
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:34
 #, kde-format
 msgid "RFC2813"
 msgstr "RFC2813"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:43
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The port to bind to on the IRC host server."
 msgstr "IRC होस्ट् सर्वरे बन्धनीयं पोर्ट् ।"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:54
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:53
 #, kde-format
 msgid "Local Password"
 msgstr "स्थानीय गुप्तशब्द"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:57
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:56
 #, kde-format
 msgid "Peer Password"
 msgstr "सहकर्मी गुप्तशब्द"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Display Roles"
 msgstr "भूमिकाः प्रदर्शयन्तु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Real Name"
 msgstr "Real Name इत्यस्य उपयोगं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Full Name Initials to Generate Default Avatar"
 msgstr "पूर्वनिर्धारित अवतारं जनयितुं Full Name Initials इत्यस्य उपयोगं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow Special Characters in Room Names"
 msgstr "कक्षनामसु विशेषवर्णानां अनुमतिं ददातु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Merge Private Groups with Channels"
 msgstr "निजीसमूहान् चैनलैः सह विलीनं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Group channels by type"
 msgstr "प्रकारानुसारं चैनलान् समूहयन्तु"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:46
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:45
 #, kde-format
 msgid "Number of users' autocomplete suggestions"
 msgstr "उपयोक्तृणां स्वयमेव पूर्णसूचनानां संख्या"
@@ -6587,19 +6587,19 @@ msgstr ""
 msgid "Idle Timeout (ms)"
 msgstr "निष्क्रिय समयसमाप्ति (ms) ."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace method calls"
 msgstr "अनुसन्धान विधि आह्वान"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace subscription calls"
 msgstr "सदस्यता-आह्वानस्य अनुसन्धानं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6608,38 +6608,38 @@ msgid ""
 msgstr ""
 "एकं चैनलं यत् सर्वाणि गृहीताः अपवादाः प्राप्स्यति। अपवादानाम् अवहेलनाय रिक्तं त्यजन्तु।"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
 #, kde-format
 msgid "Log Exceptions to Channel"
 msgstr "चैनले अपवादाः लॉग् कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:32
 #, kde-format
 msgid "Errors Only"
 msgstr "केवलं दोषाः"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
 #, kde-format
 msgid "Errors and Information"
 msgstr "त्रुटिः सूचना च"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:35
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
 #, kde-format
 msgid "Errors, Information and Debug"
 msgstr "त्रुटयः, सूचनाः, त्रुटिनिवारणं च"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:37
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:36
 #, kde-format
 msgid "Log Level"
 msgstr "लॉग लेवल"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:40
 #, kde-format
 msgid "Log View Limit"
 msgstr "Log View Limit इति"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:47
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6649,12 +6649,12 @@ msgstr ""
 "अत्र पाठः RegExp (new RegExp('text')) इति मूल्याङ्कितः भविष्यति । प्रत्येकस्य आह्वानस्य "
 "लेशं दर्शयितुं रिक्तं स्थापयन्तु।"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
 #, kde-format
 msgid "Trace method filter"
 msgstr "ट्रेस विधि फ़िल्टर"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Trace subscription calls"
@@ -7533,104 +7533,104 @@ msgstr "प्रति विधिं संयोजनेन सीमा"
 msgid "Limit by Connection per Method: interval time"
 msgstr "प्रति विधिं संयोजनेन सीमा"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Advanced Retention Policy configuration"
 msgstr "उन्नतधारणनीतिविन्यासस्य उपयोगं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Threads"
 msgstr "सूत्राणां छंटाई न कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Discussion message"
 msgstr "चर्चा सन्देशस्य छंटाई न कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune pinned messages"
 msgstr "पिनयुक्तसन्देशान् न छंटाई कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Only delete files"
 msgstr "केवलं सञ्चिकाः विलोपयन्तु"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to channels"
 msgstr "चैनलेषु प्रवर्तते"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:28
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to private groups"
 msgstr "निजीसमूहेषु प्रवर्तते"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:31
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:30
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to direct messages"
 msgstr "प्रत्यक्षसन्देशेषु प्रवर्तते"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:38
 #, kde-format
 msgid "Once every 30 minutes"
 msgstr "प्रत्येकं ३० निमेषेषु एकवारं"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
 #, kde-format
 msgid "Once every hour"
 msgstr "प्रतिघण्टां एकवारं"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
 #, kde-format
 msgid "Once every six hours"
 msgstr "षड्घण्टेषु एकवारं"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:42
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
 #, kde-format
 msgid "Once every day"
 msgstr "प्रतिदिनं एकवारं"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:43
 #, kde-format
 msgid "Timer Precision"
 msgstr "टाइमर परिशुद्धता"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:59
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:58
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only files will be deleted, the messages themselves will stay in place."
 msgstr "केवलं सञ्चिकाः विलोपिताः भविष्यन्ति, सन्देशाः एव स्थाने एव तिष्ठन्ति।"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:67
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:76
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:85
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:75
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:84
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prune all messages older than this value, in days."
 msgstr "अस्मात् मूल्यात् प्राचीनाः सर्वान् सन्देशान्, दिवसेषु, छंटनीं कुर्वन्तु ।"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:69
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:68
 #, kde-format
 msgid "Maximum message age in channels"
 msgstr "चैनलेषु अधिकतमं सन्देशवयोः"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:78
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:77
 #, kde-format
 msgid "Maximum message age in private groups"
 msgstr "निजीसमूहेषु अधिकतमं सन्देशवयोः"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:87
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:86
 #, kde-format
 msgid "Maximum message age in direct messages"
 msgstr "प्रत्यक्षसन्देशेषु अधिकतमं सन्देशवयोः"
@@ -7670,56 +7670,56 @@ msgctxt "@info:tooltip"
 msgid "Restore to Default Server Value"
 msgstr ""
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "File Upload"
 msgstr "सञ्चिका अपलोड्"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out Enabled"
 msgstr "SlackBridge Out सक्षमम्"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:23
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out All"
 msgstr "स्लैकब्रिज आउट ऑल"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:26
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Reactions"
 msgstr "प्रतिक्रियाः"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:29
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:28
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable Rocket.Chat to communicate directly with Slack."
 msgstr "Slack इत्यनेन सह प्रत्यक्षतया संवादं कर्तुं Rocket.Chat इत्येतत् सक्षमं कुर्वन्तु ।"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:33
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:32
 #, kde-format
 msgid "API Tokens"
 msgstr "एपिआइ टोकन"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:39
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Choose whether SlackBridge should also send your messages back to Slack"
 msgstr ""
 "SlackBridge इत्यनेन अपि भवतः सन्देशाः पुनः Slack -इत्यत्र प्रेषयितव्याः वा इति चिनोतु"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:43
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Send messages from all channels that exist in Slack and the bot has joined"
 msgstr "स्लैक् मध्ये विद्यमानाः सर्वेभ्यः चैनलेभ्यः सन्देशान् प्रेषयन्तु तथा च बोट् सम्मिलितः अस्ति"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -7729,12 +7729,12 @@ msgstr ""
 "उपनामेन सह Slack तः सन्देशान् आयातयन्तु; %s इत्यस्य स्थाने उपयोक्तुः उपयोक्तुः नाम भवति । "
 "यदि रिक्तं तर्हि कोऽपि उपनाम न प्रयुक्तः भविष्यति ।"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:49
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
 #, kde-format
 msgid "Alias Format"
 msgstr "उपनाम प्रारूप"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:52
 #, kde-format
 msgid ""
 "Do not propagate messages from bots whose name matches the regular "
@@ -7743,60 +7743,60 @@ msgstr ""
 "येषां नाम उपरिष्टात् नियमितव्यञ्जनेन सह मेलति तेभ्यः बोट्-भ्यः सन्देशान् न प्रसारयन्तु । यदि "
 "रिक्तं त्यक्तं तर्हि बोट्-तः सर्वे सन्देशाः प्रसारिताः भविष्यन्ति ।"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:54
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
 #, kde-format
 msgid "Exclude Bots"
 msgstr "Bots बहिष्कृत करें"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Notifications"
 msgstr "सूचनाः निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Presence Broadcast"
 msgstr "उपस्थिति प्रसारण अक्षम करें"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Instance Broadcast"
 msgstr "उदाहरणप्रसारणं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Sessions Monitor"
 msgstr "सत्रनिरीक्षकं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Livechat Activity Monitor"
 msgstr "Livechat क्रियाकलापनिरीक्षकं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Statistics Generator"
 msgstr "सांख्यिकी जनरेटरं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Data Exporter Processor"
 msgstr "Data Exporter Processor निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Workspace Sync"
 msgstr "कार्यक्षेत्र समन्वयनं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Disable Sessions Monitor"
@@ -7804,7 +7804,7 @@ msgctxt "@option:check"
 msgid "Disable Teams Mention"
 msgstr "सत्रनिरीक्षकं निष्क्रियं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:28
 #, kde-format
 msgid ""
 "This setting completely disables the notifications system; sounds, desktop "
@@ -7813,7 +7813,7 @@ msgstr ""
 "एषा सेटिङ्ग् सूचनाप्रणालीं पूर्णतया निष्क्रियं करोति; ध्वनयः, डेस्कटॉप् सूचनाः, मोबाईल् "
 "सूचनाः, ईमेल च स्थगिताः भविष्यन्ति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:33
 #, kde-format
 msgid ""
 "This setting prevents all instances from sending the status changes of the "
@@ -7823,7 +7823,7 @@ msgstr ""
 "एषा सेटिंग् सर्वान् उदाहरणान् प्रथमभारात् सर्वान् उपयोक्तृन् स्वस्य उपस्थितिस्थित्या सह "
 "स्थापयित्वा उपयोक्तृणां स्थितिपरिवर्तनं स्वग्राहकेभ्यः प्रेषयितुं निवारयति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:39
 #, kde-format
 msgid ""
 "This setting prevents the Rocket.Chat instances from sending events to the "
@@ -7832,7 +7832,7 @@ msgstr ""
 "एषा सेटिंग् Rocket.Chat दृष्टान्तान् अन्यदृष्टान्तेभ्यः घटनां प्रेषयितुं निवारयति, एतत् "
 "समन्वयनसमस्यां दुर्व्यवहारं च जनयितुं शक्नोति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:43
 #, fuzzy, kde-format
 #| msgid ""
 #| "This setting stops the processing of livechat visitor sessions causing "
@@ -7842,14 +7842,14 @@ msgid ""
 "stop working correctly!"
 msgstr "एषा सेटिंग् livechat आगन्तुकसत्रस्य संसाधनं स्थगयति येन आँकडा: सम्यक् कार्यं स्थगयन्ति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:48
 #, kde-format
 msgid ""
 "This setting stops the processing of livechat visitor sessions causing the "
 "statistics to stop working correctly!"
 msgstr "एषा सेटिंग् livechat आगन्तुकसत्रस्य संसाधनं स्थगयति येन आँकडा: सम्यक् कार्यं स्थगयन्ति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:54
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:53
 #, kde-format
 msgid ""
 "This setting stops the processing all statistics making the info page "
@@ -7859,7 +7859,7 @@ msgstr ""
 "एषा सेटिंग् सूचनापृष्ठं पुरातनं कृत्वा सर्वाणि आँकडानि संसाधनं स्थगयति यावत् कोऽपि ताजगीबटनं "
 "क्लिक् न करोति तथा च प्रणाल्याः परितः अन्यसूचनाः गम्यन्ते!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:59
 #, kde-format
 msgid ""
 "This setting stops the processing of all export requests from users, so they "
@@ -7868,7 +7868,7 @@ msgstr ""
 "एषा सेटिङ्ग् उपयोक्तृभ्यः सर्वेषां निर्यात-अनुरोधानाम् संसाधनं स्थगयति, अतः ते स्वदत्तांशं "
 "डाउनलोड् कर्तुं लिङ्कं न प्राप्नुयुः!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:64
 #, kde-format
 msgid ""
 "This setting stops the sync of this server with Rocket.Chat's cloud and may "
@@ -7877,35 +7877,35 @@ msgstr ""
 "एषा सेटिङ्ग् अस्य सर्वरस्य Rocket.Chat इत्यस्य मेघेन सह समन्वयनं स्थगयति तथा च मार्केटप्लेस् "
 "तथा उद्यम-अनुज्ञापत्रेषु समस्यां जनयितुं शक्नोति!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:69
 #, kde-format
 msgid ""
 "This setting disables the teams mention feature. User's won't be able to "
 "mention a Team by name in a message and get its members notified."
 msgstr ""
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:19
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable User Data Download"
 msgstr "उपयोक्तृदत्तांशं डाउनलोड् सक्षमं कुर्वन्तु"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:29
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:28
 #, kde-format
 msgid "System Path (Exported Files)"
 msgstr "प्रणालीमार्गः (निर्यातसञ्चिकाः)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:32
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:31
 #, kde-format
 msgid "System Path (Compressed File)"
 msgstr "प्रणालीमार्गः (संपीडितः सञ्चिका)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:36
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:35
 #, kde-format
 msgid "Processing Frequency (Minutes)"
 msgstr "प्रसंस्करण आवृत्ति (मिनिट) 1.1."
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:40
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:39
 #, kde-format
 msgid "Message Limit per Request"
 msgstr "प्रति अनुरोधं सन्देशसीमा"
@@ -8074,19 +8074,19 @@ msgstr "कार्यक्षेत्रप्रशासकस्य क�
 msgid "Want to use %1"
 msgstr "%1 इत्यस्य उपयोगं कर्तुम् इच्छति"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:131
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:132
 #: widgets/applicationssettingsdialog/applicationssettingspricecombobox.cpp:16
 #, kde-format
 msgid "Premium"
 msgstr "वृद्धि"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:160
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:161
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:14
 #, kde-format
 msgid "Enabled"
 msgstr "सक्षमम्"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:173
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:174
 #, kde-format
 msgid "%1 request"
 msgid_plural "%1 requests"
@@ -8115,19 +8115,19 @@ msgctxt "@label:textbox"
 msgid "Loading in progress…"
 msgstr "लोडिंग् प्रचलति..."
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:63
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:56
 #, kde-format
 msgctxt "@action"
 msgid "Install"
 msgstr "प्रतिस्था"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:68
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Ask Application…"
 msgstr "आवेदनम् पृच्छतु..."
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:76
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:69
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Install"
@@ -8135,14 +8135,14 @@ msgctxt "@action"
 msgid "Uninstall"
 msgstr "प्रतिस्था"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:84
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:77
 #, fuzzy, kde-format
 #| msgid "Disabled"
 msgctxt "@action"
 msgid "Disable"
 msgstr "अक्षमित"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:89
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:82
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable"
@@ -8150,20 +8150,20 @@ msgctxt "@action"
 msgid "Enable"
 msgstr "सक्रियं करोतु"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:98
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:62
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:91
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:42
 #, kde-format
 msgctxt "@action"
 msgid "Copy Text"
 msgstr "पाठं प्रतिलिपितु"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:171
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:149
 #, fuzzy, kde-format
 #| msgid "Do you want to unarchive this room?"
 msgid "Do you want to uninstall this application?"
 msgstr "किं भवन्तः अस्य कक्षस्य संग्रहणं कर्तुम् इच्छन्ति ?"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:172
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:150
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Installed Applications…"
@@ -8278,14 +8278,14 @@ msgstr "विमोचनसूचना न प्रदत्ता"
 msgid "No version info found."
 msgstr "संस्करणसूचना न प्राप्ता।"
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:47
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:48
 #, kde-format
 msgid "%1 app enabled"
 msgid_plural "%1 apps enabled"
 msgstr[0] "%1 एप् सक्षमम्"
 msgstr[1] "%1 अनुप्रयोगाः सक्षमाः"
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:54
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:55
 #, kde-format
 msgid "%1 private app enabled"
 msgid_plural "%1 private apps enabled"
@@ -8311,21 +8311,21 @@ msgctxt "@action"
 msgid "Mark as Read"
 msgstr "Read इति चिह्नं कुर्वन्तु"
 
-#: widgets/category/categoriesmenu.cpp:21
+#: widgets/category/categoriesmenu.cpp:22
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:menu"
 msgid "Category"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/categoriesmenu.cpp:62
+#: widgets/category/categoriesmenu.cpp:63
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
 msgid "No Category"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/categoriesmenu.cpp:90
+#: widgets/category/categoriesmenu.cpp:91
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
@@ -8351,27 +8351,27 @@ msgstr ""
 msgid "Category:"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/managecategoriesdialog.cpp:22
+#: widgets/category/managecategoriesdialog.cpp:23
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Manage Categories"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/managecategorieswidget.cpp:73
+#: widgets/category/managecategorieswidget.cpp:74
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@info:tooltip"
 msgid "Add Category…"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/managecategorieswidget.cpp:80
+#: widgets/category/managecategorieswidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rename Category…"
 msgstr ""
 
-#: widgets/category/managecategorieswidget.cpp:87
+#: widgets/category/managecategorieswidget.cpp:88
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -8379,28 +8379,28 @@ msgctxt "@info:tooltip"
 msgid "Remove Category"
 msgstr "इतिहासं निष्कासयन्तु"
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Team already exists."
 msgid "This name %1 already exists."
 msgstr "दलं पूर्वमेव विद्यते।"
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Category"
 msgstr "श्रेणियाँ"
 
-#: widgets/category/managecategorieswidget.cpp:196
+#: widgets/category/managecategorieswidget.cpp:197
 #, fuzzy, kde-format
 #| msgid "Do you want to remove this user \"%1\"?"
 msgid "Do you want to remove this category (%1)?"
 msgstr "किं भवान् एतत् उपयोक्तारं \"%1\" अपसारयितुम् इच्छति?"
 
-#: widgets/category/managecategorieswidget.cpp:197
+#: widgets/category/managecategorieswidget.cpp:198
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -8922,65 +8922,65 @@ msgctxt "@title:window"
 msgid "Modify Account"
 msgstr "खाता परिवर्तयतु"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:43
+#: widgets/databasedialog/exploredatabasedialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Database Info"
 msgstr "डाटाबेस इन्फो"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:55
+#: widgets/databasedialog/exploredatabasedialog.cpp:56
 #: widgets/exportmessages/exportmessageswidget.cpp:40
 #, kde-format
 msgid "Json"
 msgstr "Json"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:58
+#: widgets/databasedialog/exploredatabasedialog.cpp:59
 #, fuzzy, kde-format
 #| msgid "Private Messages"
 msgid "DataBase Messages"
 msgstr "निजी सन्देश"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:61
+#: widgets/databasedialog/exploredatabasedialog.cpp:62
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Delete my Account"
 msgid "DataBase Accounts"
 msgstr "मम खातं विलोपयतु"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:64
+#: widgets/databasedialog/exploredatabasedialog.cpp:65
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase Rooms"
 msgstr "डाटाबेस इन्फो"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:67
+#: widgets/databasedialog/exploredatabasedialog.cpp:68
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase Global"
 msgstr "डाटाबेस इन्फो"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:70
+#: widgets/databasedialog/exploredatabasedialog.cpp:71
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase E2E"
 msgstr "डाटाबेस इन्फो"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:73
+#: widgets/databasedialog/exploredatabasedialog.cpp:74
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase E2E Rooms"
 msgstr "डाटाबेस इन्फो"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:76
+#: widgets/databasedialog/exploredatabasedialog.cpp:77
 #, kde-format
 msgid "DataBase Room Pending Typed Info"
 msgstr ""
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:79
+#: widgets/databasedialog/exploredatabasedialog.cpp:80
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
@@ -9042,86 +9042,86 @@ msgctxt "@label:textbox"
 msgid "Language:"
 msgstr "भाषा:"
 
-#: widgets/dialogs/channelinfodialog.cpp:29
+#: widgets/dialogs/channelinfodialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info"
 msgstr "चैनल इन्फो"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Team Info about '%1'"
 msgstr "'%1' विषये दलस्य सूचना।"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info about '%1'"
 msgstr "'%1' विषये चैनल् सूचना।"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:44
+#: widgets/dialogs/channelinfoeditablewidget.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "लुप्"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:82
+#: widgets/dialogs/channelinfoeditablewidget.cpp:83
 #, kde-format
 msgid "ReadOnly:"
 msgstr "केवलं पठनीयम् :"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:83
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/channelinfoeditablewidget.cpp:84
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only owners can send new messages"
 msgstr "केवलं स्वामिनः एव नूतनान् सन्देशान् प्रेषयितुं शक्नुवन्ति"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:86
+#: widgets/dialogs/channelinfoeditablewidget.cpp:87
 #, kde-format
 msgid "Archive:"
 msgstr "लेखागार:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to archive this room?"
 msgstr "किं भवान् एतत् कक्षं संग्रहीतुं इच्छति ?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to unarchive this room?"
 msgstr "किं भवन्तः अस्य कक्षस्य संग्रहणं कर्तुम् इच्छन्ति ?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Archive Channel"
 msgstr "अभिलेखागार चैनल"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Unarchive Channel"
 msgstr "Unarchive चैनल"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:99
+#: widgets/dialogs/channelinfoeditablewidget.cpp:100
 #, kde-format
 msgid "Private:"
 msgstr "वैयक्तिक:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:100
+#: widgets/dialogs/channelinfoeditablewidget.cpp:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "People can only join by being invited"
 msgstr "जनाः आमन्त्रिताः एव सम्मिलितुं शक्नुवन्ति"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:103
+#: widgets/dialogs/channelinfoeditablewidget.cpp:104
 #, kde-format
 msgid "Encrypted:"
 msgstr "एन्क्रिप्टेड् :"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:106
+#: widgets/dialogs/channelinfoeditablewidget.cpp:107
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9131,40 +9131,40 @@ msgstr ""
 "सन्देशाः अन्तः अन्तः गुप्तरूपेण भवन्ति, अन्वेषणं कार्यं न करिष्यति तथा च सूचनाः सन्देशसामग्री न "
 "दर्शयितुं शक्नुवन्ति"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:111
+#: widgets/dialogs/channelinfoeditablewidget.cpp:112
 #, kde-format
 msgid "Hide System Messages:"
 msgstr "प्रणालीसन्देशान् गोपयन्तु :"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:125
+#: widgets/dialogs/channelinfoeditablewidget.cpp:126
 #, kde-format
 msgid "Do you want to delete this Team?"
 msgstr "किं भवान् एतत् दलं विलोपयितुम् इच्छति?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:126
+#: widgets/dialogs/channelinfoeditablewidget.cpp:127
 #, kde-format
 msgctxt "@title"
 msgid "Delete Team"
 msgstr "Delete Team इति"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:134
+#: widgets/dialogs/channelinfoeditablewidget.cpp:135
 #, kde-format
 msgid "Do you want to delete this room?"
 msgstr "किं भवन्तः एतत् कक्षं विलोपयितुम् इच्छन्ति ?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:135
+#: widgets/dialogs/channelinfoeditablewidget.cpp:136
 #, kde-format
 msgctxt "@title"
 msgid "Delete Room"
 msgstr "कक्षं विलोपयन्तु"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:270
+#: widgets/dialogs/channelinfoeditablewidget.cpp:271
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This room has a password"
 msgstr "अस्मिन् कक्षे गुप्तशब्दः अस्ति"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:271
+#: widgets/dialogs/channelinfoeditablewidget.cpp:272
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add password"
@@ -9343,7 +9343,7 @@ msgid "Create Direct Messages - %1"
 msgstr "प्रत्यक्षसन्देशान् रचयन्तु - %1"
 
 #: widgets/dialogs/createdirectmessagesdialog.cpp:43
-#: widgets/dialogs/createnewchanneldialog.cpp:39
+#: widgets/dialogs/createnewchanneldialog.cpp:40
 #: widgets/dialogs/createnewdiscussiondialog.cpp:40
 #: widgets/myaccount/myaccountpersonalaccesscreatedialog.cpp:34
 #, kde-format
@@ -9374,55 +9374,55 @@ msgctxt "@info:placeholder"
 msgid "Select users…"
 msgstr "उपयोक्तारः चयनं कुर्वन्तु..."
 
-#: widgets/dialogs/createnewchanneldialog.cpp:24
+#: widgets/dialogs/createnewchanneldialog.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Channel"
 msgstr "Channel रचयन्तु"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:40
+#: widgets/dialogs/createnewchannelwidget.cpp:39
 #, kde-format
 msgid "Topic:"
 msgstr "विषय:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:44
+#: widgets/dialogs/createnewchannelwidget.cpp:43
 #: widgets/dialogs/createnewdiscussionwidget.cpp:64
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Invite users…"
 msgstr "उपयोक्तारः आमन्त्रयन्तु..."
 
-#: widgets/dialogs/createnewchannelwidget.cpp:45
+#: widgets/dialogs/createnewchannelwidget.cpp:44
 #, kde-format
 msgid "Users:"
 msgstr "उपयोक्तारः :"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:49
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/createnewchannelwidget.cpp:48
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Anyone can send new messages"
 msgstr "कोऽपि नूतनान् सन्देशान् प्रेषयितुं शक्नोति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:49
 #, kde-format
 msgid "Read-Only:"
 msgstr "केवलं पठनीयम् :"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:51
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Anyone can send new messages"
 msgstr "कोऽपि नूतनान् सन्देशान् प्रेषयितुं शक्नोति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only owners can send new messages"
 msgstr "केवलं स्वामिनः एव नूतनान् सन्देशान् प्रेषयितुं शक्नुवन्ति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:60
+#: widgets/dialogs/createnewchannelwidget.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9432,23 +9432,23 @@ msgstr ""
 "केवलं अधिकृताः उपयोक्तारः एव नूतनान् सन्देशान् लिखितुं शक्नुवन्ति, परन्तु अन्ये उपयोक्तारः उत्तरं "
 "दातुं शक्नुवन्ति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:61
+#: widgets/dialogs/createnewchannelwidget.cpp:60
 #, kde-format
 msgid "Broadcast:"
 msgstr "प्रसारण:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:65
+#: widgets/dialogs/createnewchannelwidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only invited people can join"
 msgstr "आमन्त्रिताः जनाः एव सम्मिलितुं शक्नुवन्ति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:67
+#: widgets/dialogs/createnewchannelwidget.cpp:66
 #, kde-format
 msgid "Private Room:"
 msgstr "निजी कक्षः :"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:75
+#: widgets/dialogs/createnewchannelwidget.cpp:74
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -9462,12 +9462,12 @@ msgstr ""
 "सन्देशाः अन्तः अन्तः गुप्तरूपेण भवन्ति, अन्वेषणं कार्यं न करिष्यति तथा च सूचनाः सन्देशसामग्री न "
 "दर्शयितुं शक्नुवन्ति"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:81
+#: widgets/dialogs/createnewchannelwidget.cpp:80
 #, kde-format
 msgid "Encrypted Room:"
 msgstr "एन्क्रिप्टेड् कक्षः :"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:88
+#: widgets/dialogs/createnewchannelwidget.cpp:87
 #, kde-format
 msgid "Federated:"
 msgstr "संघीयः :"
@@ -10069,7 +10069,7 @@ msgid "Display Image"
 msgstr "चित्रं प्रदर्शयतु"
 
 #: widgets/dialogs/showimagedialog.cpp:56
-#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:287
+#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:307
 #, kde-format
 msgid "Copy Image to Clipboard"
 msgstr "चित्रं Clipboard मध्ये प्रतिलिख्यताम्"
@@ -10216,14 +10216,14 @@ msgid ""
 "Some users are banned from this room. Do you want to unban and add them back?"
 msgstr ""
 
-#: widgets/dialogs/uploadfiledialog.cpp:20
-#: widgets/room/messagelinewidget.cpp:557
+#: widgets/dialogs/uploadfiledialog.cpp:19
+#: widgets/room/messagelinewidget.cpp:556
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload File"
 msgstr "सञ्चिका अपलोड् कुर्वन्तु"
 
-#: widgets/dialogs/uploadfiledialog.cpp:32
+#: widgets/dialogs/uploadfiledialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload Image"
@@ -10270,7 +10270,7 @@ msgid "You are not authorized to view this page."
 msgstr "भवन्तः एतत् पृष्ठं द्रष्टुं अधिकृताः न सन्ति।"
 
 #: widgets/directory/directorywidget.cpp:34
-#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:27
+#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:28
 #: widgets/teams/addteamroomcompletionlineedit.cpp:32
 #, kde-format
 msgctxt "@info:placeholder"
@@ -10546,7 +10546,7 @@ msgstr "आवेदनपत्रं न लब्धम्"
 msgid "Translation"
 msgstr "अनुवाद"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:75
 #, kde-format
 msgid "Own Roles:"
 msgstr "स्वकीयाः भूमिकाः :"
@@ -10589,68 +10589,68 @@ msgctxt "@label:textbox"
 msgid "Select at least one channel to forward the message to."
 msgstr "सन्देशं अग्रे प्रेषयितुं न्यूनातिन्यूनं एकं चैनलं चिनोतु ।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:40
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:41
 #, kde-format
 msgid "Impossible to export data."
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:46
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:80
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:47
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:81
 #, kde-format
 msgid "Impossible to create zip file."
 msgstr "जिप् सञ्चिकां निर्मातुं असम्भवम्।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:69
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:70
 #, fuzzy, kde-format
 #| msgid "Impossible to export data."
 msgid "Impossible to export account."
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:77
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:78
 #, kde-format
 msgid "Export Done."
 msgstr "निर्यातः कृतः।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:100
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:101
 #, fuzzy, kde-format
 #| msgid "Account %1: export config done."
 msgid "<b>Account %1:</b> export config done."
 msgstr "खाता %1: निर्यातविन्यासः कृतः ।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:112
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:113
 #, fuzzy, kde-format
 #| msgid "Account %1: export cache done."
 msgid "<b>Account %1:</b> export cache done."
 msgstr "खाता %1: निर्यातसञ्चयः कृतः ।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:122
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:123
 #, fuzzy, kde-format
 #| msgid "Account %1: export logs done."
 msgid "<b>Account %1:</b> export logs done."
 msgstr "खाता %1: निर्यात-वृत्तलेखाः कृताः ।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:146
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:147
 #, fuzzy, kde-format
 #| msgid "Account %1: export cache done."
 msgid "<b>Account %1:</b> export database done."
 msgstr "खाता %1: निर्यातसञ्चयः कृतः ।"
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:167
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:168
 #, kde-format
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "\"%1\" निर्देशिका बैकअप सञ्चिकायां योजयितुं न शक्यते ।"
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:48
 #, kde-format
 msgid "Accounts Exported."
 msgstr "लेखा निर्यातित।"
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:83
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr ""
 
-#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:23
+#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select Accounts:"
@@ -11526,20 +11526,20 @@ msgctxt "@title:window"
 msgid "Notification"
 msgstr "अधिसूचना"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:86
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:47
+#: widgets/notificationhistory/notificationhistorylistview.cpp:57
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:39
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "स्पष्टः"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:93
+#: widgets/notificationhistory/notificationhistorylistview.cpp:64
 #, kde-format
 msgctxt "@action"
 msgid "Switch To New Room"
 msgstr ""
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:99
+#: widgets/notificationhistory/notificationhistorylistview.cpp:70
 #: widgets/room/messagelistview.cpp:849
 #, kde-format
 msgctxt "@action"
@@ -11757,76 +11757,76 @@ msgctxt "@title:window"
 msgid "Error Opening File"
 msgstr "सञ्चिकां रक्षितुं त्रुटिः"
 
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:65
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:163
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:66
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:174
 #, kde-format
 msgid "Join"
 msgstr "आबन्धम्"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:439
+#: widgets/room/delegate/messagelistdelegate.cpp:445
 #, kde-format
 msgid "User Info"
 msgstr "उपयोक्तृसूचना"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:450
+#: widgets/room/delegate/messagelistdelegate.cpp:456
 #: widgets/room/messagelistview.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Start a Private Conversation"
 msgstr "निजी वार्तालापं आरभत"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "मूलसन्देशं दर्शयतु"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Translate Message"
 msgstr "सन्देश का अनुवाद करें"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:736
+#: widgets/room/delegate/messagelistdelegate.cpp:741
 #, kde-format
 msgid "1 reply"
 msgid_plural "%1 replies"
 msgstr[0] "१ उत्तरम्"
 msgstr[1] "%1 उत्तरं ददाति"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "1 message"
 msgid_plural "%1 messages"
 msgstr[0] "१ सन्देशः"
 msgstr[1] "%1 सन्देशाः"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "No message yet"
 msgstr "अद्यापि कोऽपि सन्देशः नास्ति"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1076
+#: widgets/room/delegate/messagelistdelegate.cpp:1176
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Following"
 msgstr "अनुसरण"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1080
+#: widgets/room/delegate/messagelistdelegate.cpp:1180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been pinned"
 msgstr "सन्देशः पिन कृतः अस्ति"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1084
+#: widgets/room/delegate/messagelistdelegate.cpp:1184
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been starred"
 msgstr "सन्देशः अभिनीतः अस्ति"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1088
+#: widgets/room/delegate/messagelistdelegate.cpp:1188
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Message has been starred"
@@ -11834,25 +11834,25 @@ msgctxt "@info:tooltip"
 msgid "Message has a translated text"
 msgstr "सन्देशः अभिनीतः अस्ति"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1092
+#: widgets/room/delegate/messagelistdelegate.cpp:1192
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reply in Thread"
 msgstr "Thread इत्यत्र उत्तरं ददातु"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1096
+#: widgets/room/delegate/messagelistdelegate.cpp:1196
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add reaction"
 msgstr "प्रतिक्रियां योजयन्तु"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop"
 msgstr ""
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Speak Text"
@@ -11882,106 +11882,106 @@ msgctxt "@info:tooltip"
 msgid "More Actions"
 msgstr "आवेदनम् पृच्छतु"
 
-#: widgets/room/messagelinewidget.cpp:92
+#: widgets/room/messagelinewidget.cpp:91
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Attach a file…"
 msgstr "एकं सञ्चिकां संलग्नं कुर्वन्तु..."
 
-#: widgets/room/messagelinewidget.cpp:95
+#: widgets/room/messagelinewidget.cpp:94
 #, kde-format
 msgid "Attach File"
 msgstr "सञ्चिका संलग्नं कुर्वन्तु"
 
-#: widgets/room/messagelinewidget.cpp:103
+#: widgets/room/messagelinewidget.cpp:102
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a video message…"
 msgstr "एकं विडियो सन्देशं प्रेषयन्तु..."
 
-#: widgets/room/messagelinewidget.cpp:105
+#: widgets/room/messagelinewidget.cpp:104
 #, kde-format
 msgid "Video Message"
 msgstr "विडियो सन्देश"
 
-#: widgets/room/messagelinewidget.cpp:114
-#: widgets/room/messagelinewidget.cpp:121
+#: widgets/room/messagelinewidget.cpp:113
+#: widgets/room/messagelinewidget.cpp:120
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send a sound message…"
 msgstr "ध्वनिसन्देशं प्रेषयन्तु..."
 
-#: widgets/room/messagelinewidget.cpp:116
+#: widgets/room/messagelinewidget.cpp:115
 #, kde-format
 msgid "Sound Message"
 msgstr "ध्वनि सन्देश"
 
-#: widgets/room/messagelinewidget.cpp:128
+#: widgets/room/messagelinewidget.cpp:127
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add emoticon…"
 msgstr "इमोटिकॉन् योजयन्तु..."
 
-#: widgets/room/messagelinewidget.cpp:130
+#: widgets/room/messagelinewidget.cpp:129
 #, kde-format
 msgid "Add Emoticon"
 msgstr "इमोटिकॉन् योजयतु"
 
-#: widgets/room/messagelinewidget.cpp:137
+#: widgets/room/messagelinewidget.cpp:136
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message"
 msgstr "सन्देशं प्रेषयन्तु"
 
-#: widgets/room/messagelinewidget.cpp:139
+#: widgets/room/messagelinewidget.cpp:138
 #, kde-format
 msgid "Send Message"
 msgstr "सन्देशं प्रेषयतु"
 
-#: widgets/room/messagelinewidget.cpp:235
+#: widgets/room/messagelinewidget.cpp:234
 #, kde-format
 msgid "Command was failed. Do you want to copy command in clipboard ?"
 msgstr ""
 
-#: widgets/room/messagelinewidget.cpp:236
+#: widgets/room/messagelinewidget.cpp:235
 #, kde-format
 msgctxt "@title:window"
 msgid "Command Error"
 msgstr ""
 
-#: widgets/room/messagelinewidget.cpp:293
+#: widgets/room/messagelinewidget.cpp:292
 #, kde-format
 msgid "Do you want to convert this big text as attachment?"
 msgstr "किं भवन्तः एतत् महत् पाठं संलग्नकरूपेण परिवर्तयितुम् इच्छन्ति?"
 
-#: widgets/room/messagelinewidget.cpp:294
+#: widgets/room/messagelinewidget.cpp:293
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Too Big"
 msgstr "सन्देशः अतीव विशालः"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, kde-format
 msgid "Message %1 in thread"
 msgstr "थ्रेड् मध्ये %1 सन्देशः"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, kde-format
 msgid "Send a message in %1…"
 msgstr "%1 इत्यत्र सन्देशं प्रेषयन्तु..."
 
-#: widgets/room/messagelinewidget.cpp:587
+#: widgets/room/messagelinewidget.cpp:586
 #, kde-format
 msgid "File selected is too big (Maximum size %1)"
 msgstr "चयनिता सञ्चिका अतीव विशाला अस्ति (अधिकतमः आकारः %1) ।"
 
-#: widgets/room/messagelinewidget.cpp:588
+#: widgets/room/messagelinewidget.cpp:587
 #, kde-format
 msgctxt "@title:window"
 msgid "File upload"
 msgstr "सञ्चिका अपलोड्"
 
-#: widgets/room/messagelinewidget.cpp:592
+#: widgets/room/messagelinewidget.cpp:591
 #, fuzzy, kde-format
 #| msgid "Server doesn't authorized this file (invalid mimetype)"
 msgid "Server doesn't authorized this file (invalid mimetype %1)"
@@ -12184,29 +12184,29 @@ msgctxt "@info:tooltip"
 msgid "Remove attachment"
 msgstr "आसक्तिं रक्षतु"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "(Try Reconnect)"
 msgstr "(पुनः संयोजयितुं प्रयतस्व)"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "%1 seconds before reconnecting. %2"
 msgstr "पुनः संयोजनात् पूर्वं %1 सेकण्ड् । %2"
 
-#: widgets/room/roomcounterinfowidget.cpp:18
+#: widgets/room/roomcounterinfowidget.cpp:20
 #, kde-format
 msgctxt "@action:button"
 msgid "Jump to First Unread"
 msgstr "प्रथमं अपठितं प्रति कूदन्तु"
 
-#: widgets/room/roomcounterinfowidget.cpp:25
+#: widgets/room/roomcounterinfowidget.cpp:27
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
 msgstr "Read इति चिह्नं कुर्वन्तु"
 
-#: widgets/room/roomcounterinfowidget.cpp:60
+#: widgets/room/roomcounterinfowidget.cpp:62
 #, kde-format
 msgid "%1 new message since %2."
 msgid_plural "%1 new messages since %2."
@@ -12329,34 +12329,34 @@ msgstr "सूत्रेण उत्तरं ददाति"
 msgid "Reply in Thread for Message: '%1'"
 msgstr "सन्देशस्य कृते सूत्रे उत्तरम्: '%1'."
 
-#: widgets/room/roomwidget.cpp:402
+#: widgets/room/roomwidget.cpp:403
 #, kde-format
 msgid "Do you want really remove history?"
 msgstr "किं भवन्तः वास्तवमेव इतिहासं दूरीकर्तुं इच्छन्ति ?"
 
-#: widgets/room/roomwidget.cpp:403
+#: widgets/room/roomwidget.cpp:404
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove History"
 msgstr "इतिहासं निष्कासयन्तु"
 
-#: widgets/room/roomwidget.cpp:447
+#: widgets/room/roomwidget.cpp:448
 #, kde-format
 msgid "Export Messages"
 msgstr "सन्देशान् निर्यातयन्तु"
 
-#: widgets/room/roomwidget.cpp:448
+#: widgets/room/roomwidget.cpp:449
 #, kde-format
 msgid "Your email has been queued for sending."
 msgstr "भवतः ईमेल प्रेषणार्थं पङ्क्तिबद्धा अस्ति।"
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, fuzzy, kde-format
 #| msgid "Direct Messages can not be archived"
 msgid "Encrypted content cannot be searched."
 msgstr "प्रत्यक्षसन्देशाः संग्रहीतुं न शक्यन्ते"
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Search Messages"
@@ -12364,13 +12364,13 @@ msgctxt "@title:window"
 msgid "Search Message"
 msgstr "सन्देशान् अन्वेष्टुम्"
 
-#: widgets/room/roomwidget.cpp:629
+#: widgets/room/roomwidget.cpp:630
 #, kde-format
 msgid ""
 "A workspace admin needs to install and configure a conference call apps."
 msgstr "कार्यक्षेत्रप्रशासकेन सम्मेलन-कॉल-अनुप्रयोगाः संस्थापनं विन्यस्तं च करणीयम् ।"
 
-#: widgets/room/roomwidget.cpp:630
+#: widgets/room/roomwidget.cpp:631
 #, kde-format
 msgctxt "@title:window"
 msgid "Video Conference"
@@ -12972,7 +12972,7 @@ msgstr "&साहाय्यम्‌"
 msgid "Main Toolbar"
 msgstr "मुख्य साधनपट्टी"
 
-#: widgets/serverchecks/abstractservercheck.cpp:47
+#: widgets/serverchecks/abstractservercheck.cpp:46
 #, kde-format
 msgid "Timed out waiting for the server to answer."
 msgstr ""
@@ -13518,66 +13518,66 @@ msgctxt "@title:window"
 msgid "Team Channels"
 msgstr "टीम चैनल्स्"
 
-#: widgets/teams/teamchannelswidget.cpp:63
-#: widgets/teams/teamselectdeletedroomwidget.cpp:34
+#: widgets/teams/teamchannelswidget.cpp:64
+#: widgets/teams/teamselectdeletedroomwidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search room…"
 msgstr "अन्वेषण कक्ष..."
 
-#: widgets/teams/teamchannelswidget.cpp:127
+#: widgets/teams/teamchannelswidget.cpp:128
 #, kde-format
 msgid "Add Existing Room"
 msgstr "विद्यमानं कक्षं योजयन्तु"
 
-#: widgets/teams/teamchannelswidget.cpp:129
+#: widgets/teams/teamchannelswidget.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Create Room"
 msgstr "कक्षं रचयन्तु"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Remove Autojoin"
 msgstr "ऑटोजोइन् निष्कासयन्तु"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Add Autojoin"
 msgstr "Autojoin इति योजयन्तु"
 
-#: widgets/teams/teamchannelswidget.cpp:143
+#: widgets/teams/teamchannelswidget.cpp:144
 #, kde-format
 msgctxt "@action"
 msgid "Remove from Team"
 msgstr "टीमतः निष्कासयन्तु"
 
-#: widgets/teams/teamchannelswidget.cpp:177
+#: widgets/teams/teamchannelswidget.cpp:178
 #, kde-format
 msgid "Would you like to remove this Channel from team?"
 msgstr "किं भवन्तः एतत् Channel team तः निष्कासयितुम् इच्छन्ति?"
 
-#: widgets/teams/teamchannelswidget.cpp:178
+#: widgets/teams/teamchannelswidget.cpp:179
 #, kde-format
 msgctxt "@title"
 msgid "Remove Channel from Team"
 msgstr "Team तः Channel निष्कासयन्तु"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:23
+#: widgets/teams/teamconverttochanneldialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team to Channel"
 msgstr "Team इत्येतत् Channel मध्ये परिवर्तयन्तु"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:52
+#: widgets/teams/teamconverttochanneldialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team '%1' to Channel"
 msgstr "Team '%1' इत्येतत् Channel मध्ये परिवर्तयन्तु"
 
-#: widgets/teams/teamconverttochannelwidget.cpp:25
+#: widgets/teams/teamconverttochannelwidget.cpp:26
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -13595,7 +13595,7 @@ msgctxt "@title:window"
 msgid "Search Rooms"
 msgstr "कक्षेषु अन्वेषणं कुर्वन्तु"
 
-#: widgets/teams/teamselectdeletedroomdialog.cpp:23
+#: widgets/teams/teamselectdeletedroomdialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Rooms"

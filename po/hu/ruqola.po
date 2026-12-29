@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:59+0000\n"
 "PO-Revision-Date: 2026-11-04 22:21+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -162,12 +162,12 @@ msgstr "Új funkció"
 msgid "The following accounts are available:"
 msgstr "A következő fiókok érhetők el:"
 
-#: core/accountmanager.cpp:361
+#: core/accountmanager.cpp:362
 #, kde-format
 msgid "Invalid invite token"
 msgstr "Érvénytelen meghívási token"
 
-#: core/accountmanager.cpp:362
+#: core/accountmanager.cpp:363
 #, kde-format
 msgid "Invite Token is invalid. Creating account canceled."
 msgstr ""
@@ -187,8 +187,8 @@ msgstr "hónap"
 msgid "year"
 msgstr "év"
 
-#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:40
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:51
+#: core/apps/appsmarketplaceinfo.cpp:406 core/model/adminrolesmodel.cpp:41
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:50
 #: widgets/applicationssettingsdialog/applicationssettingsdescriptiontabwidget.cpp:36
 #, kde-format
 msgid "Description"
@@ -200,7 +200,7 @@ msgstr "Leírás"
 msgid "Version"
 msgstr "Verzió"
 
-#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:35
+#: core/apps/appsmarketplaceinfo.cpp:418 core/model/appscategoriesmodel.cpp:36
 #, kde-format
 msgid "Categories"
 msgstr "Kategóriák"
@@ -719,12 +719,12 @@ msgstr "Téma beállítása"
 msgid "Unarchive"
 msgstr "Archiválás megszüntetése"
 
-#: core/customsound/customsoundsmanager.cpp:25
+#: core/customsound/customsoundsmanager.cpp:26
 #, kde-format
 msgid "None"
 msgstr "Nincs"
 
-#: core/customsound/customsoundsmanager.cpp:33
+#: core/customsound/customsoundsmanager.cpp:34
 #: core/model/notificationdesktopdurationpreferencemodel.cpp:53
 #: core/model/notificationpreferencemodel.cpp:48
 #: widgets/dialogs/createsoundmessagewidget.cpp:97
@@ -737,67 +737,67 @@ msgstr "Nincs"
 msgid "Default"
 msgstr "Alapértelmezett"
 
-#: core/customsound/customsoundsmanager.cpp:43
+#: core/customsound/customsoundsmanager.cpp:44
 #, kde-format
 msgid "Chime"
 msgstr "Csengettyű"
 
-#: core/customsound/customsoundsmanager.cpp:51
+#: core/customsound/customsoundsmanager.cpp:52
 #, kde-format
 msgid "Door"
 msgstr "Ajtó"
 
-#: core/customsound/customsoundsmanager.cpp:59
+#: core/customsound/customsoundsmanager.cpp:60
 #, kde-format
 msgid "Beep"
 msgstr "Csipogás"
 
-#: core/customsound/customsoundsmanager.cpp:67
+#: core/customsound/customsoundsmanager.cpp:68
 #, kde-format
 msgid "Chelle"
 msgstr "Cselló"
 
-#: core/customsound/customsoundsmanager.cpp:75
+#: core/customsound/customsoundsmanager.cpp:76
 #, kde-format
 msgid "Ding"
 msgstr "Harangszó"
 
-#: core/customsound/customsoundsmanager.cpp:83
+#: core/customsound/customsoundsmanager.cpp:84
 #, kde-format
 msgid "Droplet"
 msgstr ""
 
-#: core/customsound/customsoundsmanager.cpp:91
+#: core/customsound/customsoundsmanager.cpp:92
 #, kde-format
 msgid "Highbell"
 msgstr "Harang"
 
-#: core/customsound/customsoundsmanager.cpp:99
+#: core/customsound/customsoundsmanager.cpp:100
 #, kde-format
 msgid "Seasons"
 msgstr "Évszakok"
 
-#: core/customsound/customsoundsmanager.cpp:106
+#: core/customsound/customsoundsmanager.cpp:107
 #, kde-format
 msgid "Telephone"
 msgstr "Telefon"
 
-#: core/customsound/customsoundsmanager.cpp:114
+#: core/customsound/customsoundsmanager.cpp:115
 #, kde-format
 msgid "Outbound Call Ringing"
 msgstr "Kimenő hívás csörög"
 
-#: core/customsound/customsoundsmanager.cpp:122
+#: core/customsound/customsoundsmanager.cpp:123
 #, kde-format
 msgid "Call Ended"
 msgstr "Hívás befejezve"
 
-#: core/customsound/customsoundsmanager.cpp:130
+#: core/customsound/customsoundsmanager.cpp:131
 #, kde-format
 msgid "Dialtone"
 msgstr "Tárcsahang"
 
-#: core/customsound/customsoundsmanager.cpp:138
+#: core/customsound/customsoundsmanager.cpp:139
 #, kde-format
 msgid "Ringtone"
 msgstr "Csengőhang"
@@ -894,7 +894,7 @@ msgid "Impossible to start search"
 msgstr "Az adatok exportálása lehetetlen."
 
 #: core/mcpserver/common/toolutils.cpp:30 core/model/directoryteamsmodel.cpp:95
-#: core/model/roommodel.cpp:696
+#: core/model/roommodel.cpp:697
 #: widgets/administratordialog/administratorwidget.cpp:57
 #: widgets/administratordialog/roles/rolescopecombobox.cpp:15
 #, kde-format
@@ -902,7 +902,7 @@ msgid "Rooms"
 msgstr "Szobák"
 
 #: core/mcpserver/common/toolutils.cpp:32
-#: widgets/databasedialog/exploredatabasedialog.cpp:52
+#: widgets/databasedialog/exploredatabasedialog.cpp:53
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Messages"
@@ -952,7 +952,7 @@ msgstr "Közvetlen üzenetek létrehozása…"
 #: core/mcpserver/reactonmessage/reactonmessagetool.cpp:45
 #: core/mcpserver/searchmessages/searchmessagestool.cpp:57
 #: core/mcpserver/searchrooms/searchroomstool.cpp:42
-#: core/mcpserver/searchusers/searchuserstool.cpp:42
+#: core/mcpserver/searchusers/searchuserstool.cpp:43
 #: core/mcpserver/setmystatus/setmystatustool.cpp:47
 #: core/mcpserver/starmessage/starmessagetool.cpp:44
 #: core/mcpserver/updateroomsettings/updateroomsettingstool.cpp:50
@@ -1266,7 +1266,7 @@ msgstr "Kép letöltése"
 msgid "Impossible to start mark room as read job"
 msgstr "Az adatok exportálása lehetetlen."
 
-#: core/mcpserver/mcpservermanager.cpp:52
+#: core/mcpserver/mcpservermanager.cpp:53
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr ""
@@ -1337,14 +1337,14 @@ msgstr "Nem található üzenet"
 msgid "Search Rooms"
 msgstr "Szobák keresése"
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:25
+#: core/mcpserver/searchusers/searchuserstool.cpp:26
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
 #| msgid "Search users…"
 msgid "Search Users"
 msgstr "Felhasználók keresése…"
 
-#: core/mcpserver/searchusers/searchuserstool.cpp:49
+#: core/mcpserver/searchusers/searchuserstool.cpp:50
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No users found"
@@ -1421,122 +1421,122 @@ msgstr ""
 msgid "Impossible to start update room settings job"
 msgstr "Az adatok exportálása lehetetlen."
 
-#: core/messages/block/block.cpp:160 core/messages/message.cpp:900
-#: core/model/notificationhistorymodel.cpp:70
+#: core/messages/block/block.cpp:160 core/messages/message.cpp:902
+#: core/model/notificationhistorymodel.cpp:71
 #: widgets/administratorsettingsdialog/administratorsettingswidget.cpp:132
 #, kde-format
 msgid "Conference Call"
 msgstr "Konferenciahívás"
 
-#: core/messages/message.cpp:800
+#: core/messages/message.cpp:802
 #, kde-format
 msgid "%1 has joined the channel"
 msgstr "%1 csatlakozott a csatornához."
 
-#: core/messages/message.cpp:802
+#: core/messages/message.cpp:804
 #, kde-format
 msgid "%1 has left the channel"
 msgstr "%1 elhagyta a csatornát."
 
-#: core/messages/message.cpp:804
+#: core/messages/message.cpp:806
 #, kde-format
 msgid "%1 left this Team"
 msgstr "%1 elhagyta ezt a csapatot"
 
-#: core/messages/message.cpp:807
+#: core/messages/message.cpp:809
 #, kde-format
 msgid "Topic was cleared by: %1"
 msgstr "%1 törölte a témát."
 
-#: core/messages/message.cpp:809
+#: core/messages/message.cpp:811
 #, kde-format
 msgid "%2 changed topic to: <i>%1</i>"
 msgstr "%2 megváltoztatta a témát erre: <i>%1</i>"
 
-#: core/messages/message.cpp:812
+#: core/messages/message.cpp:814
 #, kde-format
 msgid "%2 added %1 to the conversation"
 msgstr "%2 hozzáadta a beszélgetéshez őt: %1"
 
-#: core/messages/message.cpp:814
+#: core/messages/message.cpp:816
 #, kde-format
 msgid "%2 changed room name to <a href=\"ruqola:/room/%1\">#%1</a>"
 msgstr ""
 "%2 megváltoztatta a szoba nevét erre: <a href=\"ruqola:/room/%1\">#%1</a>"
 
-#: core/messages/message.cpp:816
+#: core/messages/message.cpp:818
 #, kde-format
 msgid "%2 removed user %1"
 msgstr "%2 eltávolította őt: %1"
 
-#: core/messages/message.cpp:819
+#: core/messages/message.cpp:821
 #, kde-format
 msgid "Description was cleared by %1"
 msgstr "%1 törölte a leírást"
 
-#: core/messages/message.cpp:821
+#: core/messages/message.cpp:823
 #, kde-format
 msgid "%2 changed room description to %1"
 msgstr "%2 megváltoztatta a szoba leírását erre: %1"
 
-#: core/messages/message.cpp:825
+#: core/messages/message.cpp:827
 #, kde-format
 msgid "Announcement was cleared by %1"
 msgstr "%1 törölte a közleményt"
 
-#: core/messages/message.cpp:827
+#: core/messages/message.cpp:829
 #, kde-format
 msgid "%2 changed room announcement to %1"
 msgstr "%2 megváltoztatta a szoba közleményét erre: %1"
 
-#: core/messages/message.cpp:830
+#: core/messages/message.cpp:832
 #, kde-format
 msgid "%2 changed room privacy to %1"
 msgstr "%2 megváltoztatta a szoba adatvédelmét erre: %1"
 
-#: core/messages/message.cpp:832
+#: core/messages/message.cpp:834
 #, kde-format
 msgid "Click to join to video"
 msgstr "Kattintson a videóhoz való csatlakozáshoz"
 
-#: core/messages/message.cpp:835
+#: core/messages/message.cpp:837
 #, kde-format
 msgid "Message Deleted"
 msgstr "Üzenet törölve"
 
-#: core/messages/message.cpp:837
+#: core/messages/message.cpp:839
 #, kde-format
 msgid "Message Pinned"
 msgstr "Üzenet kitűzve"
 
-#: core/messages/message.cpp:839
+#: core/messages/message.cpp:841
 #, fuzzy, kde-format
 #| msgid "Message Pinned"
 msgid "Message Pinned by %1"
 msgstr "Üzenet kitűzve"
 
-#: core/messages/message.cpp:841
+#: core/messages/message.cpp:843
 #, kde-format
 msgid "%1 was unmuted by %2"
 msgstr "%2 feloldotta %1 némítását"
 
-#: core/messages/message.cpp:843
+#: core/messages/message.cpp:845
 #, kde-format
 msgid "%1 was muted by %2"
 msgstr "%2 némította őt: %1"
 
-#: core/messages/message.cpp:845
+#: core/messages/message.cpp:847
 #, kde-format
 msgid "Role '%3' was added to %1 by %2"
 msgstr "%2 hozzáadta a(z) „%3” szerepet a következőhöz: %1"
 
-#: core/messages/message.cpp:847
+#: core/messages/message.cpp:849
 #, kde-format
 msgid "Role '%3' was removed to %1 by %2"
 msgstr "%2 elvette a(z) „%3” szerepet a következőtől: %1"
 
 #. i18n("Encrypted message: %1", mText);
-#: core/messages/message.cpp:851
+#: core/messages/message.cpp:853
 #, kde-format
 msgid ""
 "This message is end-to-end encrypted. To view it, you must enter your "
@@ -1545,123 +1545,123 @@ msgstr ""
 "Ez az üzenet végpontok között titkosított. A megtekintéséhez meg kell adnia "
 "a titkosítási kulcsot a fiók beállításaiban."
 
-#: core/messages/message.cpp:853
+#: core/messages/message.cpp:855
 #, kde-format
 msgid "Discussion created about \"%1\""
 msgstr "Beszélgetés létrehozva erről: „%1”"
 
-#: core/messages/message.cpp:855
+#: core/messages/message.cpp:857
 #, kde-format
 msgid "%1 has joined the conversation"
 msgstr "%1 csatlakozott a beszélgetéshez"
 
-#: core/messages/message.cpp:857
+#: core/messages/message.cpp:859
 #, kde-format
 msgid "This room has been archived by %1"
 msgstr "%1 archiválta ezt a szobát"
 
-#: core/messages/message.cpp:859
+#: core/messages/message.cpp:861
 #, kde-format
 msgid "This room has been unarchived by %1"
 msgstr "%1 megszüntette a szoba archiválását"
 
-#: core/messages/message.cpp:862 core/messages/message.cpp:909
+#: core/messages/message.cpp:864 core/messages/message.cpp:911
 #, kde-format
 msgid "Unknown action!"
 msgstr "Ismeretlen művelet."
 
-#: core/messages/message.cpp:866
+#: core/messages/message.cpp:868
 #, kde-format
 msgid "Welcome %1!"
 msgstr "Üdvözöljük, %1!"
 
-#: core/messages/message.cpp:868
+#: core/messages/message.cpp:870
 #, kde-format
 msgid "Room avatar changed by %1"
 msgstr "%1 megváltoztatta a szoba profilképét"
 
-#: core/messages/message.cpp:870
+#: core/messages/message.cpp:872
 #, kde-format
 msgid "This room's encryption has been enabled by %1"
 msgstr "Ennek a szobának a titkosítását %1 engedélyezte"
 
-#: core/messages/message.cpp:872
+#: core/messages/message.cpp:874
 #, kde-format
 msgid "This room's encryption has been disabled by %1"
 msgstr "Ennek a szobának a titkosítását %1 letiltotta"
 
-#: core/messages/message.cpp:874
+#: core/messages/message.cpp:876
 #, kde-format
 msgid "Room set as Read Only by  %1"
 msgstr "%1 csak olvashatóra állította a szobát"
 
-#: core/messages/message.cpp:876
+#: core/messages/message.cpp:878
 #, kde-format
 msgid "Room added writing permission by %1"
 msgstr "%1 hozzáadta az írási jogosultságot a szobához"
 
-#: core/messages/message.cpp:878
+#: core/messages/message.cpp:880
 #, kde-format
 msgid "%1 added @%2 to this Team"
 msgstr "@%2 hozzáadva ehhez a csapathoz %1 által"
 
-#: core/messages/message.cpp:880
+#: core/messages/message.cpp:882
 #, kde-format
 msgid "%1 removed @%2 from this Team"
 msgstr "@%2 eltávolítva ebből a csapatból %1 által"
 
-#: core/messages/message.cpp:882
+#: core/messages/message.cpp:884
 #, kde-format
 msgid "%1 converted #%2 to a Team"
 msgstr "#%2 átalakítva csapatra %1 által"
 
-#: core/messages/message.cpp:884
+#: core/messages/message.cpp:886
 #, kde-format
 msgid "%1 converted #%2 to a Channel"
 msgstr "#%2 átalakítva csatornára %1 által"
 
-#: core/messages/message.cpp:886
+#: core/messages/message.cpp:888
 #, kde-format
 msgid "%1 removed #%2 from this Team"
 msgstr "#%2 eltávolítva ebből a csapatból %1 által"
 
-#: core/messages/message.cpp:888
+#: core/messages/message.cpp:890
 #, kde-format
 msgid "%1 deleted #%2"
 msgstr "%1 törölte ezt: #%2"
 
-#: core/messages/message.cpp:890
+#: core/messages/message.cpp:892
 #, kde-format
 msgid "%1 added #%2 to this Team"
 msgstr "#%2 hozzáadva ehhez a csapathoz %1 által"
 
-#: core/messages/message.cpp:892
+#: core/messages/message.cpp:894
 #, kde-format
 msgid "Room allowed reacting by %1"
 msgstr "%1 engedélyezte a szoba reagálásait"
 
-#: core/messages/message.cpp:894
+#: core/messages/message.cpp:896
 #, kde-format
 msgid "Room disallowed reacting by %1"
 msgstr "%1 letiltotta a szoba reagálásait"
 
-#: core/messages/message.cpp:896
+#: core/messages/message.cpp:898
 #, kde-format
 msgid "%1 joined this Team"
 msgstr "%1 csatlakozott ehhez a csapathoz"
 
-#: core/messages/message.cpp:898
+#: core/messages/message.cpp:900
 #, kde-format
 msgid "%1 key refreshed successfully"
 msgstr "%1 kulcsa sikeresen frissítve"
 
-#: core/messages/message.cpp:902
+#: core/messages/message.cpp:904
 #, fuzzy, kde-format
 #| msgid "%1 and %2"
 msgid "%1 banned %2"
 msgstr "%1 és %2"
 
-#: core/messages/message.cpp:904
+#: core/messages/message.cpp:906
 #, fuzzy, kde-format
 #| msgid "%1 and %2"
 msgid "%1 unbanned %2"
@@ -1683,27 +1683,27 @@ msgid "%1 and %2"
 msgstr "%1 és %2"
 
 #: core/model/admincustomemojimodel.cpp:35
-#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:33
-#: core/model/adminrolesmodel.cpp:32 core/model/adminroomsmodel.cpp:32
+#: core/model/admincustomsoundmodel.cpp:30 core/model/adminoauthmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:33 core/model/adminroomsmodel.cpp:32
 #: core/model/adminusersallmodel.cpp:71
 #: core/model/adminuserspendingmodel.cpp:66
 #: core/model/adminusersstatusmodel.cpp:24
 #: core/model/directoryroomsmodel.cpp:119 core/model/directoryteamsmodel.cpp:93
-#: core/model/directoryusersmodel.cpp:104
+#: core/model/directoryusersmodel.cpp:105
 #: core/model/moderationreportedmessagemodel.cpp:31
 #: core/model/moderationreportedusermodel.cpp:39
 #: core/model/permissionsmodel.cpp:31
 #: core/model/personalaccesstokeninfosmodel.cpp:82
-#: core/model/usersinrolemodel.cpp:89
+#: core/model/usersinrolemodel.cpp:90
 #: widgets/administratordialog/customuserstatus/customuserstatustreewidget.cpp:46
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:48
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:47
 #, kde-format
 msgid "Name"
 msgstr "Név"
 
 #: core/model/admincustomemojimodel.cpp:37
-#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:31
-#: core/model/adminrolesmodel.cpp:30 core/model/adminroomsmodel.cpp:40
+#: core/model/admincustomsoundmodel.cpp:32 core/model/adminoauthmodel.cpp:32
+#: core/model/adminrolesmodel.cpp:31 core/model/adminroomsmodel.cpp:40
 #: core/model/directoryroomsmodel.cpp:125 core/model/directoryteamsmodel.cpp:97
 #: widgets/exploreappstranlationdialog/exploreappstranslationwidget.cpp:41
 #, kde-format
@@ -1715,50 +1715,50 @@ msgstr "Azonosító"
 msgid "Aliases"
 msgstr "Álnevek"
 
-#: core/model/admininvitemodel.cpp:36
+#: core/model/admininvitemodel.cpp:37
 #, kde-format
 msgid "Token"
 msgstr "Token"
 
-#: core/model/admininvitemodel.cpp:38
+#: core/model/admininvitemodel.cpp:39
 #, kde-format
 msgid "Created at"
 msgstr "Létrehozva"
 
-#: core/model/admininvitemodel.cpp:40
+#: core/model/admininvitemodel.cpp:41
 #, kde-format
 msgid "Uses"
 msgstr "Használatok"
 
-#: core/model/admininvitemodel.cpp:42
+#: core/model/admininvitemodel.cpp:43
 #, fuzzy, kde-format
 #| msgid "Max number of uses"
 msgid "Max uses"
 msgstr "Használatok legnagyobb száma"
 
-#: core/model/admininvitemodel.cpp:44
+#: core/model/admininvitemodel.cpp:45
 #, kde-format
 msgid "Expiration"
 msgstr "Lejárat"
 
-#: core/model/admininvitemodel.cpp:105
+#: core/model/admininvitemodel.cpp:106
 #, kde-format
 msgid "Unlimited"
 msgstr "Korlátlan"
 
-#: core/model/admininvitemodel.cpp:114
+#: core/model/admininvitemodel.cpp:115
 #: widgets/dialogs/inviteuserswidget.cpp:152
 #, kde-format
 msgid "Never"
 msgstr "Soha"
 
-#: core/model/admininvitemodel.cpp:120
+#: core/model/admininvitemodel.cpp:121
 #, fuzzy, kde-format
 #| msgid "Expired"
 msgid "Expires today"
 msgstr "Lejárt"
 
-#: core/model/admininvitemodel.cpp:122
+#: core/model/admininvitemodel.cpp:123
 #, fuzzy, kde-format
 #| msgid "Expire in %1 days"
 msgid "Expires in 1 day"
@@ -1766,54 +1766,54 @@ msgid_plural "Expires in %1 days"
 msgstr[0] "%1 napon belül lejár"
 msgstr[1] "%1 napon belül lejár"
 
-#: core/model/admininvitemodel.cpp:124
+#: core/model/admininvitemodel.cpp:125
 #, kde-format
 msgid "Expired"
 msgstr "Lejárt"
 
-#: core/model/adminoauthmodel.cpp:35
+#: core/model/adminoauthmodel.cpp:36
 #, kde-format
 msgid "Client Id"
 msgstr "Ügyfél-azonosító"
 
-#: core/model/adminoauthmodel.cpp:37
+#: core/model/adminoauthmodel.cpp:38
 #, kde-format
 msgid "Client Secret"
 msgstr "Ügyféltitok"
 
-#: core/model/adminoauthmodel.cpp:39
+#: core/model/adminoauthmodel.cpp:40
 #, kde-format
 msgid "Redirect Url"
 msgstr "Átirányítási URL"
 
-#: core/model/adminoauthmodel.cpp:41 core/model/adminusersallmodel.cpp:59
+#: core/model/adminoauthmodel.cpp:42 core/model/adminusersallmodel.cpp:59
 #: core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:130
 #, kde-format
 msgid "Active"
 msgstr "Aktív"
 
-#: core/model/adminoauthmodel.cpp:44
+#: core/model/adminoauthmodel.cpp:45
 #, kde-format
 msgid "Created At"
 msgstr "Létrehozva"
 
-#: core/model/adminoauthmodel.cpp:46
+#: core/model/adminoauthmodel.cpp:47
 #, kde-format
 msgid "Created By"
 msgstr "Létrehozta"
 
-#: core/model/adminrolesmodel.cpp:34
+#: core/model/adminrolesmodel.cpp:35
 #, kde-format
 msgid "Scope"
 msgstr "Hatókör"
 
-#: core/model/adminrolesmodel.cpp:36
+#: core/model/adminrolesmodel.cpp:37
 #, kde-format
 msgid "Protected"
 msgstr "Védett"
 
-#: core/model/adminrolesmodel.cpp:38
+#: core/model/adminrolesmodel.cpp:39
 #, kde-format
 msgid "Two Factors Authentication"
 msgstr "Kétfaktoros hitelesítés"
@@ -1886,7 +1886,7 @@ msgstr "Szerep"
 #: core/model/adminusersallmodel.cpp:79 core/model/adminusersallmodel.cpp:129
 #: core/model/adminuserspendingmodel.cpp:74
 #: core/model/adminuserspendingmodel.cpp:130
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:164
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:165
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:15
 #: widgets/myaccount/myaccountpreferenceconfigurewidget.cpp:292
 #, kde-format
@@ -1895,7 +1895,7 @@ msgstr "Letiltva"
 
 #: core/model/adminusersallmodel.cpp:81
 #: core/model/adminuserspendingmodel.cpp:76
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:26
 #, kde-format
 msgid "Status"
 msgstr "Állapot"
@@ -1937,7 +1937,7 @@ msgstr "hivatkozás"
 
 #: core/model/deviceinfomodel.cpp:32
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:59
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:40
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:39
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:42
 #, kde-format
 msgid "Host"
@@ -1993,47 +1993,47 @@ msgstr "Csatornatípus"
 msgid "Belongs To"
 msgstr "Ehhez tartozik:"
 
-#: core/model/directoryusersmodel.cpp:106 core/model/usersinrolemodel.cpp:91
+#: core/model/directoryusersmodel.cpp:107 core/model/usersinrolemodel.cpp:92
 #, kde-format
 msgid "Emails"
 msgstr "E-mailek"
 
-#: core/model/directoryusersmodel.cpp:108
+#: core/model/directoryusersmodel.cpp:109
 #, kde-format
 msgid "Join At"
 msgstr "Csatlakozás"
 
-#: core/model/emoticonmodel.cpp:87
+#: core/model/emoticonmodel.cpp:88
 #, kde-format
 msgid "Custom"
 msgstr "Egyéni"
 
-#: core/model/inputcompletermodel.cpp:40
+#: core/model/inputcompletermodel.cpp:41
 #, kde-format
 msgid "Notify active users in this room"
 msgstr "Aktív felhasználók értesítése ebben a szobában"
 
-#: core/model/inputcompletermodel.cpp:48
+#: core/model/inputcompletermodel.cpp:49
 #, kde-format
 msgid "No result found."
 msgstr "Nincs találat."
 
-#: core/model/inputcompletermodel.cpp:57
+#: core/model/inputcompletermodel.cpp:58
 #, kde-format
 msgid "Notify all in this room"
 msgstr "Mindenki értesítése ebben a szobában"
 
-#: core/model/messagesmodel.cpp:352
+#: core/model/messagesmodel.cpp:355
 #, kde-format
 msgid "Edited at %1 by %2"
 msgstr "%2 szerkesztette ekkor: %1"
 
-#: core/model/messagesmodel.cpp:564
+#: core/model/messagesmodel.cpp:567
 #, kde-format
 msgid "Ignored Message"
 msgstr "Mellőzött üzenet"
 
-#: core/model/messagesmodel.cpp:574
+#: core/model/messagesmodel.cpp:577
 #, kde-format
 msgid "Only you can see this message"
 msgstr "Csak Ön láthatja ezt az üzenetet"
@@ -2074,7 +2074,7 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 másodperc"
 msgstr[1] "%1 másodperc"
 
-#: core/model/notificationhistorymodel.cpp:72
+#: core/model/notificationhistorymodel.cpp:73
 #, kde-format
 msgid "Room \"%1\" was added"
 msgstr ""
@@ -2129,107 +2129,107 @@ msgstr "Kétfaktoros hitelesítés"
 msgid "Last token part"
 msgstr "Utolsó tokenrész"
 
-#: core/model/roommodel.cpp:626
+#: core/model/roommodel.cpp:627
 #, kde-format
 msgid "%1 Mention"
 msgid_plural "%1 Mentions"
 msgstr[0] "%1 említés"
 msgstr[1] "%1 említés"
 
-#: core/model/roommodel.cpp:630
+#: core/model/roommodel.cpp:631
 #, kde-format
 msgid "%1 Group Mention"
 msgid_plural "%1 Group Mentions"
 msgstr[0] "%1 csoportemlítés"
 msgstr[1] "%1 csoportemlítés"
 
-#: core/model/roommodel.cpp:634
+#: core/model/roommodel.cpp:635
 #, kde-format
 msgid "%1 Unread Threaded Message"
 msgid_plural "%1 Unread Threaded Messages"
 msgstr[0] "%1 olvasatlan szálüzenet"
 msgstr[1] "%1 olvasatlan szálüzenet"
 
-#: core/model/roommodel.cpp:638
+#: core/model/roommodel.cpp:639
 #, kde-format
 msgid "%1 Unread Message"
 msgid_plural "%1 Unread Messages"
 msgstr[0] "%1 olvasatlan üzenet"
 msgstr[1] "%1 olvasatlan üzenet"
 
-#: core/model/roommodel.cpp:664
+#: core/model/roommodel.cpp:665
 #, kde-format
 msgid "Teams Room"
 msgstr "Csapatszoba"
 
-#: core/model/roommodel.cpp:670
+#: core/model/roommodel.cpp:671
 #, kde-format
 msgid "Private Room"
 msgstr "Személyes szoba"
 
-#: core/model/roommodel.cpp:672
+#: core/model/roommodel.cpp:673
 #, kde-format
 msgid "Discussion Room"
 msgstr "Megbeszélésszoba"
 
-#: core/model/roommodel.cpp:676
+#: core/model/roommodel.cpp:677
 #, kde-format
 msgid "Channel Room"
 msgstr "Csatornaszoba"
 
-#: core/model/roommodel.cpp:690 widgets/dialogs/showtheadscombobox.cpp:16
+#: core/model/roommodel.cpp:691 widgets/dialogs/showtheadscombobox.cpp:16
 #, kde-format
 msgid "Unread"
 msgstr "Olvasatlan"
 
-#: core/model/roommodel.cpp:692
+#: core/model/roommodel.cpp:693
 #, kde-format
 msgid "Favorites"
 msgstr "Kedvencek"
 
-#: core/model/roommodel.cpp:694
+#: core/model/roommodel.cpp:695
 #, kde-format
 msgid "Teams"
 msgstr "Csapatok"
 
-#: core/model/roommodel.cpp:698
+#: core/model/roommodel.cpp:699
 #, kde-format
 msgid "Discussions"
 msgstr "Megbeszélések"
 
-#: core/model/roommodel.cpp:700
+#: core/model/roommodel.cpp:701
 #, kde-format
 msgid "Private Messages"
 msgstr "Személyes üzenetek"
 
-#: core/model/roommodel.cpp:702 core/model/usersforroommodel.cpp:314
+#: core/model/roommodel.cpp:703 core/model/usersforroommodel.cpp:316
 #, kde-format
 msgid "Unknown"
 msgstr "Ismeretlen"
 
-#: core/model/roommodel.cpp:704
+#: core/model/roommodel.cpp:705
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Calls"
 msgstr "Bejövő hívás"
 
-#: core/model/roommodel.cpp:706
+#: core/model/roommodel.cpp:707
 #, fuzzy, kde-format
 #| msgid "InComing Call"
 msgid "Incoming Live Chats"
 msgstr "Bejövő hívás"
 
-#: core/model/roommodel.cpp:708
+#: core/model/roommodel.cpp:709
 #, kde-format
 msgid "Open Live chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:710
+#: core/model/roommodel.cpp:711
 #, kde-format
 msgid "On Hold Chats"
 msgstr ""
 
-#: core/model/roommodel.cpp:712
+#: core/model/roommodel.cpp:713
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Start Conversation"
@@ -2422,12 +2422,12 @@ msgstr "A „szoba leírása megváltoztatva” üzenetek elrejtése"
 msgid "Hide \"Joined this Team\" messages"
 msgstr "A „felhasználó elhagyta a csapatot” üzenetek elrejtése"
 
-#: core/model/teamroomsmodel.cpp:36
+#: core/model/teamroomsmodel.cpp:38
 #, kde-format
 msgid "(Autojoin)"
 msgstr "(Automatikus csatlakozás)"
 
-#: core/model/usersforroommodel.cpp:304 core/room.cpp:1194
+#: core/model/usersforroommodel.cpp:306 core/room.cpp:1197
 #, kde-format
 msgid "Owner"
 msgstr "Tulajdonos"
@@ -2476,7 +2476,7 @@ msgctxt "WARNING!!!!!!: PLEASE We need a space between after </strong>"
 msgid "<strong>%1</strong> are typing..."
 msgstr "<strong>%1</strong> gépelnek…"
 
-#: core/rocketchataccount.cpp:795
+#: core/rocketchataccount.cpp:801
 #, kde-format
 msgid ""
 "REST: %1\n"
@@ -2485,24 +2485,24 @@ msgstr ""
 "REST: %1\n"
 "DDP: %2"
 
-#: core/rocketchataccount.cpp:803 core/rocketchataccount.cpp:816
+#: core/rocketchataccount.cpp:809 core/rocketchataccount.cpp:822
 #, kde-format
 msgid "Not connected"
 msgstr "Nincs kapcsolódva"
 
-#: core/rocketchataccount.cpp:810
+#: core/rocketchataccount.cpp:816
 #, fuzzy, kde-format
 #| msgid "Not connected"
 msgid "Not connected yet"
 msgstr "Nincs kapcsolódva"
 
-#: core/rocketchataccount.cpp:3323
+#: core/rocketchataccount.cpp:3329
 #, fuzzy, kde-format
 #| msgid "Account Added"
 msgid "Room Added"
 msgstr "Fiók hozzáadva"
 
-#: core/rocketchataccount.cpp:3324
+#: core/rocketchataccount.cpp:3330
 #, fuzzy, kde-format
 #| msgid "A new account was added."
 msgid "A new room was added in '%1'."
@@ -2518,27 +2518,27 @@ msgstr "Fiók hozzáadva"
 msgid "A new account was added."
 msgstr "Egy új fiók hozzáadva."
 
-#: core/room.cpp:1197
+#: core/room.cpp:1200
 #, kde-format
 msgid "Leader"
 msgstr "Vezető"
 
-#: core/room.cpp:1200
+#: core/room.cpp:1203
 #, kde-format
 msgid "Moderator"
 msgstr "Moderátor"
 
-#: core/room.cpp:1731
+#: core/room.cpp:1734
 #, kde-format
 msgid "Channel is read only."
 msgstr "A csatorna csak olvasható."
 
-#: core/room.cpp:1734
+#: core/room.cpp:1737
 #, kde-format
 msgid "You have blocked this channel."
 msgstr "Ön tiltotta ezt a csatornát."
 
-#: core/room.cpp:1737
+#: core/room.cpp:1740
 #, kde-format
 msgid "Channel was blocked."
 msgstr "A csatornát tiltották."
@@ -2673,12 +2673,12 @@ msgstr ""
 msgid "List of Tools:"
 msgstr "Szoba szerkesztése"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:57
+#: core/timestamp/timestampinmessagesconverter.cpp:56
 #, kde-format
 msgid "Now"
 msgstr ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:61
+#: core/timestamp/timestampinmessagesconverter.cpp:60
 #, fuzzy, kde-format
 #| msgid "1 second"
 #| msgid_plural "%1 seconds"
@@ -2687,29 +2687,29 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 másodperc"
 msgstr[1] "%1 másodperc"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:65
+#: core/timestamp/timestampinmessagesconverter.cpp:64
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:69
+#: core/timestamp/timestampinmessagesconverter.cpp:68
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:73
+#: core/timestamp/timestampinmessagesconverter.cpp:72
 #, kde-format
 msgid "%1 day"
 msgid_plural "%1 days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/timestamp/timestampinmessagesconverter.cpp:81
-#: core/timestamp/timestampinmessagesconverter.cpp:90
+#: core/timestamp/timestampinmessagesconverter.cpp:80
+#: core/timestamp/timestampinmessagesconverter.cpp:89
 #, fuzzy, kde-format
 #| msgid "year"
 msgid "%1 year"
@@ -2717,7 +2717,7 @@ msgid_plural "%1 years"
 msgstr[0] "év"
 msgstr[1] "év"
 
-#: core/timestamp/timestampinmessagesconverter.cpp:88
+#: core/timestamp/timestampinmessagesconverter.cpp:87
 #, fuzzy, kde-format
 #| msgid "month"
 msgid "%1 month"
@@ -2740,22 +2740,22 @@ msgstr "Hiányzó fordítóinformációk. Ez egy hiba."
 msgid "Translation was interrupted as the translator engine changed."
 msgstr ""
 
-#: core/user.cpp:234
+#: core/user.cpp:235
 #, kde-format
 msgid "User"
 msgstr "Felhasználó"
 
-#: core/user.cpp:236
+#: core/user.cpp:237
 #, kde-format
 msgid "Administrator"
 msgstr "Adminisztrátor"
 
-#: core/user.cpp:238
+#: core/user.cpp:239
 #, kde-format
 msgid "Bot"
 msgstr "Robot"
 
-#: core/user.cpp:408
+#: core/user.cpp:409
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Video: %1"
@@ -2779,23 +2779,23 @@ msgstr "Elfoglalt"
 msgid "Away"
 msgstr "Távol"
 
-#: core/videoconference/videoconferenceinfo.cpp:278
-#: core/videoconference/videoconferenceinfo.cpp:280
+#: core/videoconference/videoconferenceinfo.cpp:279
+#: core/videoconference/videoconferenceinfo.cpp:281
 #, kde-format
 msgid "Call was not answered"
 msgstr "A hívás nem lett fogadva"
 
-#: core/videoconference/videoconferenceinfo.cpp:282
+#: core/videoconference/videoconferenceinfo.cpp:283
 #, kde-format
 msgid "Call ended"
 msgstr "Hívás befejezve"
 
-#: core/videoconference/videoconferenceinfo.cpp:286
+#: core/videoconference/videoconferenceinfo.cpp:287
 #, kde-format
 msgid "Waiting for answer"
 msgstr "Várakozás válaszra"
 
-#: core/videoconference/videoconferenceinfo.cpp:288
+#: core/videoconference/videoconferenceinfo.cpp:289
 #, kde-format
 msgid "Call ongoing"
 msgstr "Hívás folyamatban"
@@ -3772,10 +3772,10 @@ msgstr "Az egyéni emodzsi nevének és álneveinek különbözőnek kell lenni�
 #: widgets/administratordialog/roles/roleeditwidget.cpp:36
 #: widgets/administratordialog/rooms/administratordirectroomseditwidget.cpp:27
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:47
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:61
-#: widgets/dialogs/channelinfoeditablewidget.cpp:55
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/dialogs/channelinfoeditablewidget.cpp:56
 #: widgets/dialogs/channelinforeadonlywidget.cpp:35
-#: widgets/dialogs/createnewchannelwidget.cpp:36
+#: widgets/dialogs/createnewchannelwidget.cpp:35
 #: widgets/dialogs/directchannelinfowidget.cpp:104
 #: widgets/myaccount/myaccountpersonalaccesscreatewidget.cpp:30
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:67
@@ -4103,7 +4103,7 @@ msgstr "Moderációs üzenetek megjelenítése"
 #: widgets/dialogs/searchmessagewidget.cpp:214
 #: widgets/dialogs/showlistmessagebasewidget.cpp:107
 #: widgets/discussions/showdiscussionswidget.cpp:107
-#: widgets/room/commandpreviewwidget.cpp:171
+#: widgets/room/commandpreviewwidget.cpp:172
 #: widgets/room/usersinroomwidget.cpp:177
 #, kde-format
 msgid "Loading…"
@@ -4125,7 +4125,7 @@ msgstr[0] "%1 üzenet a szobában"
 msgstr[1] "%1 üzenet a szobában"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:39
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:36
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search moderation message…"
@@ -4150,7 +4150,7 @@ msgid "See messages"
 msgstr "Üzenetek megtekintése"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:146
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:142
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:141
 #, kde-format
 msgctxt "@action"
 msgid "Dismiss reports"
@@ -4163,14 +4163,14 @@ msgid "Delete all Messages"
 msgstr "Összes üzenet törlése"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:155
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:148
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:147
 #, kde-format
 msgctxt "@action"
 msgid "Deactivate user"
 msgstr "Felhasználó inaktiválása"
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:167
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:159
 #, kde-format
 msgid ""
 "User will be unable to log in unless reactivated.\n"
@@ -4180,7 +4180,7 @@ msgstr ""
 "Minden jelentett üzenet véglegesen törlésre kerül a megfelelő szobából."
 
 #: widgets/administratordialog/moderationconsole/moderationreportedmessageconsoletreewidget.cpp:168
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:161
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:160
 #, kde-format
 msgctxt "@title:window"
 msgid "Deactivate User"
@@ -4220,13 +4220,13 @@ msgctxt "@title:window"
 msgid "Delete All Messages"
 msgstr "Összes üzenet törlése"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:64
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:63
 #, fuzzy, kde-format
 #| msgid "No user found"
 msgid "No reported user found"
 msgstr "Nem található felhasználó"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:68
 #, fuzzy, kde-format
 #| msgid "%1 user (Total: %2)"
 #| msgid_plural "%1 users (Total: %2)"
@@ -4235,58 +4235,58 @@ msgid_plural "%1 reported users (Total: %2)"
 msgstr[0] "%1 felhasználó (Összesen: %2)"
 msgstr[1] "%1 felhasználó (Összesen: %2)"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:137
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "See reports"
 msgstr "Jelentések megtekintése"
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:196
 #, kde-format
 msgid ""
 "All reports will be deleted and the reported messages won't be affected."
 msgstr "Minden jelentés törlésre kerül, és a jelentett üzeneteket nem érinti."
 
-#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:198
+#: widgets/administratordialog/moderationconsole/moderationreporteduserconsoletreewidget.cpp:197
 #, kde-format
 msgctxt "@title:window"
 msgid "Dismiss All Reports"
 msgstr "Összes jelentés bezárása"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:84
-#: widgets/notificationhistory/notificationhistorylistview.cpp:109
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:49
+#: widgets/notificationhistory/notificationhistorylistview.cpp:80
 #: widgets/room/messagelistview.cpp:454
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:54
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:46
 #, kde-format
 msgctxt "@action"
 msgid "Copy Selection"
 msgstr "Kijelölés másolása"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:86
-#: widgets/notificationhistory/notificationhistorylistview.cpp:111
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:82
 #: widgets/room/messagelistview.cpp:456
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:56
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:48
 #, kde-format
 msgctxt "@action"
 msgid "Copy Message"
 msgstr "Üzenet másolása"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:98
-#: widgets/discussions/discussionlistview.cpp:71
-#: widgets/notificationhistory/notificationhistorylistview.cpp:125
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:69
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:63
+#: widgets/discussions/discussionlistview.cpp:51
+#: widgets/notificationhistory/notificationhistorylistview.cpp:96
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Speak Text"
 msgstr "Szöveg felolvasása"
 
-#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:104
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:107
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:58
-#: widgets/discussions/discussionlistview.cpp:77
-#: widgets/notificationhistory/notificationhistorylistview.cpp:133
+#: widgets/administratordialog/moderationconsole/moderationreportinfolistview.cpp:69
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:100
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:38
+#: widgets/discussions/discussionlistview.cpp:57
+#: widgets/notificationhistory/notificationhistorylistview.cpp:104
 #: widgets/room/messagelistview.cpp:487
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:76
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:68
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
@@ -4310,7 +4310,7 @@ msgid "Show Moderation Users"
 msgstr "Moderációs üzenetek megjelenítése"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:39
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:65
 #: widgets/dialogs/directchannelinfowidget.cpp:214
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:79
 #: widgets/registeruser/registeruserwidget.cpp:39
@@ -4319,7 +4319,7 @@ msgid "Email:"
 msgstr "E-mail:"
 
 #: widgets/administratordialog/moderationconsole/moderationuserswidget.cpp:44
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:72
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:73
 #: widgets/dialogs/directchannelinfowidget.cpp:182
 #, kde-format
 msgid "Roles:"
@@ -4375,7 +4375,7 @@ msgstr "Felhatalmazási URL:"
 msgid "Access Token URL:"
 msgstr "Hozzáférési token URL:"
 
-#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:39
+#: widgets/administratordialog/oauth/administratoroauthwidget.cpp:38
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search Oauth apps…"
@@ -4405,7 +4405,7 @@ msgid "Roles:"
 msgstr "Szerepek:"
 
 #: widgets/administratordialog/permissions/permissionswidget.cpp:43
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:42
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:43
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search permissions…"
@@ -4454,7 +4454,7 @@ msgstr "Kétfaktoros hitelesítés használata"
 
 #: widgets/administratordialog/roles/roleeditwidget.cpp:37
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:57
-#: widgets/dialogs/channelinfoeditablewidget.cpp:71
+#: widgets/dialogs/channelinfoeditablewidget.cpp:72
 #: widgets/dialogs/channelinforeadonlywidget.cpp:49
 #: widgets/messagemaximumsizedialog/messagemaximumsizewidget.cpp:29
 #, kde-format
@@ -4578,14 +4578,14 @@ msgid "Room's Creator:"
 msgstr "Szoba létrehozója:"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:51
-#: widgets/dialogs/channelinfoeditablewidget.cpp:63
+#: widgets/dialogs/channelinfoeditablewidget.cpp:64
 #: widgets/dialogs/channelinforeadonlywidget.cpp:61
 #, kde-format
 msgid "Comment:"
 msgstr "Megjegyzés:"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:54
-#: widgets/dialogs/channelinfoeditablewidget.cpp:67
+#: widgets/dialogs/channelinfoeditablewidget.cpp:68
 #: widgets/dialogs/channelinforeadonlywidget.cpp:73
 #, kde-format
 msgid "Announcement:"
@@ -4598,7 +4598,7 @@ msgid "Only authorized users can write new messages"
 msgstr "Csak az engedélyezett felhasználók írhatnak új üzeneteket"
 
 #: widgets/administratordialog/rooms/administratorroomseditwidget.cpp:71
-#: widgets/dialogs/createnewchannelwidget.cpp:68
+#: widgets/dialogs/createnewchannelwidget.cpp:67
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Just invited people can access this channel."
@@ -4863,43 +4863,43 @@ msgstr "Használat"
 msgid "Runtime Environment"
 msgstr "Futtatókörnyezet"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:21
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Create New User"
 msgstr "Új felhasználó létrehozása"
 
-#: widgets/administratordialog/users/administratoradduserdialog.cpp:52
+#: widgets/administratordialog/users/administratoradduserdialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit User"
 msgstr "Felhasználó szerkesztése"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:30
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
 #, kde-format
 msgctxt "@option:check"
 msgid "Send Welcome Email"
 msgstr "Üdvözlő e-mail küldése"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:31
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Require Password Change"
 msgstr "Jelszóváltoztatás megkövetelése"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:32
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Set random password and send by email"
 msgstr "Véletlen jelszó beállítása és küldés e-mailben"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:33
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:34
 #, kde-format
 msgctxt "@option:check"
 msgid "Mark email as verified"
 msgstr "E-mail-cím megjelölése ellenőrzöttként"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:62
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
 #: widgets/dialogs/directchannelinfowidget.cpp:114
 #: widgets/dialogs/serverinfo/serverinfowidget.cpp:42
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:72
@@ -4908,26 +4908,26 @@ msgstr "E-mail-cím megjelölése ellenőrzöttként"
 msgid "Username:"
 msgstr "Felhasználónév:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:63
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:64
 #, kde-format
 msgid "Status Message:"
 msgstr "Állapotüzenet:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:66
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
 #: widgets/common/authenticationloginwidget.cpp:50
-#: widgets/dialogs/channelinfoeditablewidget.cpp:79
+#: widgets/dialogs/channelinfoeditablewidget.cpp:80
 #: widgets/webdav/webdavaddserverwidget.cpp:37
 #, kde-format
 msgid "Password:"
 msgstr "Jelszó:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:67
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
 #: widgets/dialogs/directchannelinfowidget.cpp:139
 #, kde-format
 msgid "Bio:"
 msgstr "Életrajz:"
 
-#: widgets/administratordialog/users/administratoradduserwidget.cpp:68
+#: widgets/administratordialog/users/administratoradduserwidget.cpp:69
 #: widgets/myaccount/myaccountprofileconfigurewidget.cpp:87
 #, kde-format
 msgid "Nickname:"
@@ -5642,10 +5642,10 @@ msgid "Hide Outgoing Links"
 msgstr "Kimenő hivatkozások elrejtése"
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:21
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:19
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:18
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:25
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:20
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:19
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:18
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:19
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:23
 #: widgets/administratorsettingsdialog/webrtc/webrtcsettingswidget.cpp:17
@@ -5702,7 +5702,7 @@ msgstr ""
 
 #: widgets/administratorsettingsdialog/cas/cassettingswidget.cpp:46
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:56
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:37
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:36
 #, kde-format
 msgid "Protocol"
 msgstr "Protokoll"
@@ -5780,7 +5780,7 @@ msgstr ""
 "\"department%\"} belépteti a CAS felhasználókat létrehozásuk után a csapatuk "
 "és részlegük csatornájára."
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:22
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Direct Messages"
@@ -5788,7 +5788,7 @@ msgctxt "@option:check"
 msgid "Enable in direct messages"
 msgstr "Engedélyezés a közvetlen üzenetekhez"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:23
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Public Channels"
@@ -5796,7 +5796,7 @@ msgctxt "@option:check"
 msgid "Enable in public channels"
 msgstr "Engedélyezés a nyilvános csatornákhoz"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:24
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Private Channels"
@@ -5804,7 +5804,7 @@ msgctxt "@option:check"
 msgid "Enable in private channels"
 msgstr "Engedélyezés a személyes csatornákhoz"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:25
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable for Teams"
@@ -5812,7 +5812,7 @@ msgctxt "@option:check"
 msgid "Enable in teams"
 msgstr "Engedélyezés a csapatoknak"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:26
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Enable logging"
@@ -5820,7 +5820,7 @@ msgctxt "@option:check"
 msgid "Enable mobile ringing"
 msgstr "Naplózás bekapcsolása"
 
-#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:30
+#: widgets/administratorsettingsdialog/conferencecall/conferencecallsettingswidget.cpp:29
 #, kde-format
 msgid "Default Provider"
 msgstr "Alapértelmezett szolgáltató"
@@ -5871,7 +5871,7 @@ msgid "smtps"
 msgstr "SMTPS"
 
 #: widgets/administratorsettingsdialog/email/emailsettingswidget.cpp:63
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:45
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:44
 #: widgets/administratorsettingsdialog/ldap/ldapsettingswidget.cpp:39
 #, kde-format
 msgid "Port"
@@ -5979,43 +5979,43 @@ msgstr "Meghívás"
 msgid "Password Changed"
 msgstr "A jelszó megváltoztatva"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled E2E encryption"
 msgstr "Végpontok közötti titkosítás bekapcsolva"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Direct Rooms by default"
 msgstr "Titkosítás engedélyezése alapértelmezetten a közvetlen szobáknál"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable encryption for Private Rooms by default"
 msgstr "Titkosítás engedélyezése alapértelmezetten a személyes szobáknál"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Encrypt files"
 msgstr "Fájlok titkosítása"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Access unencrypted content in encrypted rooms"
 msgstr ""
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Mentions"
 msgstr "Említések"
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:25
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6025,7 +6025,7 @@ msgstr ""
 "Beállítás engedélyezése a titkosított csoportok létrehozásához, valamint a "
 "titkosítandó csoportok és közvetlen üzenetek megváltoztatásának képességéhez."
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:40
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6033,7 +6033,7 @@ msgid ""
 "They'll be able to see and send unencrypted messages."
 msgstr ""
 
-#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/encryption/encryptionsettingswidget.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6041,7 +6041,7 @@ msgid ""
 "content."
 msgstr ""
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:22
 #, kde-format
 msgid ""
 "If your workspace is registered and license is provided by Rocket.Chat Cloud "
@@ -6050,65 +6050,65 @@ msgstr ""
 "Ha a munkaterület regisztrálva van, és a Rocket.Chat Cloud biztosítja a "
 "licencet, nem kell kézzel frissítenie a licencet itt."
 
-#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/enterprise/enterprisesettingswidget.cpp:23
 #, kde-format
 msgid "Enterprise License"
 msgstr "Vállalati licenc"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Enabled File Upload"
 msgstr "Fájlfeltöltés engedélyezése"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Protect Uploaded Files"
 msgstr "Feltöltött fájlok védelme"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Rotate images on upload"
 msgstr "Képek elforgatása feltöltéskor"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Restrict files to rooms' members"
 msgstr "Fájlok korlátozása a szobák tagjaira"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "File Uploads Enabled in Direct Messages"
 msgstr "Fájlfeltöltések engedélyezve a közvetlen üzenetekben"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:34
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set it to -1 to remove the file size limitation."
 msgstr "Állítsa -1 értékre a fájlméret korlátozásának eltávolításához."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:38
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:36
 #, kde-format
 msgid "Maximum File Upload Size (in bytes)"
 msgstr "Legnagyobb fájlfeltöltési méret (bájtban)"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:39
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only authenticated users will have access"
 msgstr "Csak hitelesített felhasználóknak lesz hozzáférésük"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:45
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enabling this setting may cause image quality loss"
 msgstr "A beállítás engedélyezése a képminőség romlását okozhatja"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6117,7 +6117,7 @@ msgstr ""
 "A szobákba feltöltött fájlokhoz való hozzáférés korlátozása csak a szobák "
 "tagjai számára"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6127,12 +6127,12 @@ msgstr ""
 "Médiatípusok vesszővel elválasztott listája. Hagyja üresen az összes "
 "médiatípus elfogadásához."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:55
 #, kde-format
 msgid "Accepted Media Types"
 msgstr "Elfogadott médiatípusok"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:58
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -6146,13 +6146,13 @@ msgstr ""
 "Médiatípusok vesszővel elválasztott listája. Ez a beállítás elsőbbséget "
 "élvez az „Elfogadott médiatípusok” beállítással szemben."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:61
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:59
 #, fuzzy, kde-format
 #| msgid "Accepted Media Types"
 msgid "Blocked Media Types"
 msgstr "Elfogadott médiatípusok"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6162,38 +6162,38 @@ msgstr ""
 "Fájlfeltöltés JSON-webtoken titka (a feltöltött fájlok hitelesítés nélküli "
 "eléréséhez van használva)."
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:64
 #, fuzzy, kde-format
 #| msgid "Tokenpass Secret"
 msgid "Json Web Token Secret"
 msgstr "Tokenpass titok"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:68
 #, kde-format
 msgid "GridFS"
 msgstr "GridFS"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:69
 #, kde-format
 msgid "AmazonS3"
 msgstr "AmazonS3"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:70
 #, kde-format
 msgid "GoogleCloudStorage"
 msgstr "GoogleCloudStorage"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:73
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:71
 #, kde-format
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:72
 #, kde-format
 msgid "FileSystem"
 msgstr "Fájlrendszer"
 
-#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:76
+#: widgets/administratorsettingsdialog/fileupload/fileuploadsettingswidget.cpp:74
 #, kde-format
 msgid "Storage Type"
 msgstr "Tároló típusa"
@@ -6472,7 +6472,7 @@ msgstr "Kimenet az IRC-kiszolgálóval való sikeres kapcsolat esetén."
 msgid "Login Successful"
 msgstr "Sikeres bejelentkezés"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:30
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:29
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6482,40 +6482,40 @@ msgstr ""
 "Kísérlet az IRC-támogatás integrálására. Ennek az értéknek a "
 "megváltoztatásához újra kell indítani a Rocket.Chat programot."
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:35
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:34
 #, kde-format
 msgid "RFC2813"
 msgstr "RFC2813"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:43
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The port to bind to on the IRC host server."
 msgstr "A port, amelyhez az IRC-kiszolgálógépen kell kötni."
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:54
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:53
 #, kde-format
 msgid "Local Password"
 msgstr "Helyi jelszó"
 
-#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:57
+#: widgets/administratorsettingsdialog/ircfederation/ircfederationwidget.cpp:56
 #, kde-format
 msgid "Peer Password"
 msgstr "Partner jelszava"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Display Roles"
 msgstr "Szerepek megjelenítése"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Real Name"
 msgstr "Valódi név használata"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Full Name Initials to Generate Default Avatar"
@@ -6523,25 +6523,25 @@ msgstr ""
 "Teljes név kezdőbetűinek használata az alapértelmezett profilkép "
 "előállításához"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow Special Characters in Room Names"
 msgstr "Különleges karakterek engedélyezése a szobanevekben"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Merge Private Groups with Channels"
 msgstr "Személyes csoportok egyesítése a csatornákkal"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Group channels by type"
 msgstr "Csatornák csoportosítása típus szerint"
 
-#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:46
+#: widgets/administratorsettingsdialog/layout/layoutsettingswidget.cpp:45
 #, kde-format
 msgid "Number of users' autocomplete suggestions"
 msgstr "A felhasználók automatikus kiegészítési javaslatainak száma"
@@ -6654,19 +6654,19 @@ msgstr ""
 msgid "Idle Timeout (ms)"
 msgstr "Tétlenségi időkorlát (ezredmásodperc)"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace method calls"
 msgstr "Metódushívások nyomon követése"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Trace subscription calls"
 msgstr "Feliratkozási hívások nyomon követése"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:27
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6676,38 +6676,38 @@ msgstr ""
 "Egy csatorna, amely az összes elfogott kivételt megkapja. Hagyja üresen a "
 "kivételek figyelmen kívül hagyásához."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:28
 #, kde-format
 msgid "Log Exceptions to Channel"
 msgstr "Kivételek naplózása egy csatornába"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:32
 #, kde-format
 msgid "Errors Only"
 msgstr "Csak hibák"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:33
 #, kde-format
 msgid "Errors and Information"
 msgstr "Hibák és információk"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:35
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:34
 #, kde-format
 msgid "Errors, Information and Debug"
 msgstr "Hibák, információk és hibakeresés"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:37
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:36
 #, kde-format
 msgid "Log Level"
 msgstr "Naplózási szint"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:40
 #, kde-format
 msgid "Log View Limit"
 msgstr "Naplónézet korlátja"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:47
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -6718,12 +6718,12 @@ msgstr ""
 "RegExp('text')). Hagyja üresen az összes hívás nyomon követésének "
 "megjelenítéséhez."
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:48
 #, kde-format
 msgid "Trace method filter"
 msgstr "Metódus nyomon követésének szűrője"
 
-#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:57
+#: widgets/administratorsettingsdialog/logs/logssettingswidget.cpp:56
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Trace subscription calls"
@@ -7617,104 +7617,104 @@ msgstr "Korlátozás módszerenkénti kapcsolat szerint"
 msgid "Limit by Connection per Method: interval time"
 msgstr "Korlátozás módszerenkénti kapcsolat szerint"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Advanced Retention Policy configuration"
 msgstr "Speciális megőrzési házirend beállítás használata"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Threads"
 msgstr "Ne törölje a szálakat"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune Discussion message"
 msgstr "Ne törölje a megbeszélés üzeneteit"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:24
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not prune pinned messages"
 msgstr "Ne törölje a kitűzött üzeneteket"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Only delete files"
 msgstr "Csak fájlok törlése"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:27
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:26
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to channels"
 msgstr "Alkalmazás a csatornákra"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:28
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to private groups"
 msgstr "Alkalmazás a személyes csoportokra"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:31
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:30
 #, kde-format
 msgctxt "@option:check"
 msgid "Applies to direct messages"
 msgstr "Alkalmazás a közvetlen üzenetekre"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:38
 #, kde-format
 msgid "Once every 30 minutes"
 msgstr "30 percenként egyszer"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:39
 #, kde-format
 msgid "Once every hour"
 msgstr "Minden órában egyszer"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:40
 #, kde-format
 msgid "Once every six hours"
 msgstr "Hat óránként egyszer"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:42
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:41
 #, kde-format
 msgid "Once every day"
 msgstr "Minden nap egyszer"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:43
 #, kde-format
 msgid "Timer Precision"
 msgstr "Időzítő pontossága"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:59
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:58
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only files will be deleted, the messages themselves will stay in place."
 msgstr "Csak a fájlok lesznek törölve, maguk az üzenetek a helyükön maradnak."
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:67
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:76
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:85
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:66
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:75
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:84
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prune all messages older than this value, in days."
 msgstr "A napokban megadott értéknél régebbi összes üzenet törlése."
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:69
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:68
 #, kde-format
 msgid "Maximum message age in channels"
 msgstr "Legnagyobb üzenetéletkor a csatornákban"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:78
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:77
 #, kde-format
 msgid "Maximum message age in private groups"
 msgstr "Legnagyobb üzenetéletkor a személyes csoportokban"
 
-#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:87
+#: widgets/administratorsettingsdialog/retentionpolicy/retentionpolicysettingswidget.cpp:86
 #, kde-format
 msgid "Maximum message age in direct messages"
 msgstr "Legnagyobb üzenetéletkor a közvetlen üzenetekben"
@@ -7753,43 +7753,43 @@ msgctxt "@info:tooltip"
 msgid "Restore to Default Server Value"
 msgstr ""
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "File Upload"
 msgstr "Fájlfeltöltés"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out Enabled"
 msgstr "Slack-híd kiküldés engedélyezve"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:23
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "SlackBridge Out All"
 msgstr "Slack-híd kiküldés az összesből"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:26
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:25
 #, kde-format
 msgctxt "@option:check"
 msgid "Reactions"
 msgstr "Reakciók"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:29
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:28
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable Rocket.Chat to communicate directly with Slack."
 msgstr ""
 "Annak engedélyezése, hogy a Rocket.Chat közvetlenül kommunikáljon a Slackkel."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:33
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:32
 #, kde-format
 msgid "API Tokens"
 msgstr "API tokenek"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:39
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Choose whether SlackBridge should also send your messages back to Slack"
@@ -7797,7 +7797,7 @@ msgstr ""
 "Annak kiválasztása, hogy a Slack-hídnak vissza is kell-e küldenie az "
 "üzeneteket a Slackbe"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:43
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:42
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -7806,7 +7806,7 @@ msgstr ""
 "Üzenetek küldése az összes olyan csatornából, amely létezik a Slackben és "
 "amelyhez a robot csatlakozott"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -7816,12 +7816,12 @@ msgstr ""
 "Üzenetek importálása a Slack programból egy álnévvel. A %s a felhasználó "
 "felhasználónevével lesz kicserélve. Ha üres, akkor nem lesz álnév használva."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:49
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:48
 #, kde-format
 msgid "Alias Format"
 msgstr "Álnév formátuma"
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:52
 #, kde-format
 msgid ""
 "Do not propagate messages from bots whose name matches the regular "
@@ -7831,60 +7831,60 @@ msgstr ""
 "illeszkedik a fenti reguláris kifejezésre. Ha üresen hagyja, akkor a "
 "robotoktól származó összes üzenet terjesztésre kerül."
 
-#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:54
+#: widgets/administratorsettingsdialog/slackbridge/slackbridgewidget.cpp:53
 #, kde-format
 msgid "Exclude Bots"
 msgstr "Robotok kizárása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:16
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Notifications"
 msgstr "Értesítések letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Presence Broadcast"
 msgstr "Jelenlét üzenetszórásának letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Instance Broadcast"
 msgstr "Példány üzenetszórásának letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Sessions Monitor"
 msgstr "Munkamenetek megfigyelőjének letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Livechat Activity Monitor"
 msgstr "Élő csevegés tevékenység-megfigyelőjének letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Statistics Generator"
 msgstr "Statisztikagenerátor kikapcsolása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Data Exporter Processor"
 msgstr "Adatexportálási feldolgozó letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable Workspace Sync"
 msgstr "Munkaterület-szinkronizáció kikapcsolása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:25
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:24
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Disable Sessions Monitor"
@@ -7892,7 +7892,7 @@ msgctxt "@option:check"
 msgid "Disable Teams Mention"
 msgstr "Munkamenetek megfigyelőjének letiltása"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:29
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:28
 #, kde-format
 msgid ""
 "This setting completely disables the notifications system; sounds, desktop "
@@ -7901,7 +7901,7 @@ msgstr ""
 "Ez a beállítás teljesen letiltja az értesítési rendszert. A hangok, az "
 "asztali értesítések, a mobilértesítések és az e-mailek leállnak!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:34
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:33
 #, kde-format
 msgid ""
 "This setting prevents all instances from sending the status changes of the "
@@ -7912,7 +7912,7 @@ msgstr ""
 "felhasználók állapotváltozásait az ügyfeleiknek, megtartva az összes "
 "felhasználót az első betöltésből származó jelenléti állapotával!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:40
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:39
 #, kde-format
 msgid ""
 "This setting prevents the Rocket.Chat instances from sending events to the "
@@ -7922,7 +7922,7 @@ msgstr ""
 "küldjenek más példányoknak. Ez szinkronizálási problémákat és hibás "
 "viselkedést okozhat!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:44
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:43
 #, fuzzy, kde-format
 #| msgid ""
 #| "This setting stops the processing of livechat visitor sessions causing "
@@ -7934,7 +7934,7 @@ msgstr ""
 "Ez a beállítás leállítja az élő csevegés látogatók munkameneteinek "
 "feldolgozását, ami a statisztikák megfelelő működésének megszűnését okozza!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:49
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:48
 #, kde-format
 msgid ""
 "This setting stops the processing of livechat visitor sessions causing the "
@@ -7943,7 +7943,7 @@ msgstr ""
 "Ez a beállítás leállítja az élő csevegés látogatók munkameneteinek "
 "feldolgozását, ami a statisztikák megfelelő működésének megszűnését okozza!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:54
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:53
 #, kde-format
 msgid ""
 "This setting stops the processing all statistics making the info page "
@@ -7954,7 +7954,7 @@ msgstr ""
 "teszi az információs oldalt, amíg valaki rá nem kattint a frissítés gombra. "
 "Ez okozhat más információhiányt is a rendszerben!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:60
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:59
 #, kde-format
 msgid ""
 "This setting stops the processing of all export requests from users, so they "
@@ -7964,7 +7964,7 @@ msgstr ""
 "kérelem feldolgozását, így nem fogják megkapni az adataik letöltéséhez "
 "szükséges hivatkozást!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:65
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:64
 #, kde-format
 msgid ""
 "This setting stops the sync of this server with Rocket.Chat's cloud and may "
@@ -7974,35 +7974,35 @@ msgstr ""
 "felhőjével, és lehet, hogy problémákat okozhat a piactér és a vállalati "
 "licencekkel!"
 
-#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:70
+#: widgets/administratorsettingsdialog/troubleshoot/troubleshootsettingswidget.cpp:69
 #, kde-format
 msgid ""
 "This setting disables the teams mention feature. User's won't be able to "
 "mention a Team by name in a message and get its members notified."
 msgstr ""
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:19
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable User Data Download"
 msgstr "Felhasználói adatok letöltésének engedélyezése"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:29
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:28
 #, kde-format
 msgid "System Path (Exported Files)"
 msgstr "Rendszerútvonal (exportált fájlok)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:32
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:31
 #, kde-format
 msgid "System Path (Compressed File)"
 msgstr "Rendszerútvonal (tömörített fájl)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:36
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:35
 #, kde-format
 msgid "Processing Frequency (Minutes)"
 msgstr "Feldolgozási gyakoriság (perc)"
 
-#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:40
+#: widgets/administratorsettingsdialog/userdatadownload/userdatadownloadwidget.cpp:39
 #, kde-format
 msgid "Message Limit per Request"
 msgstr "Kérésenkénti üzenetkorlát"
@@ -8173,19 +8173,19 @@ msgstr "Üzenet a munkaterület adminisztrátorának"
 msgid "Want to use %1"
 msgstr "Ezt szeretné használni: %1"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:131
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:132
 #: widgets/applicationssettingsdialog/applicationssettingspricecombobox.cpp:16
 #, kde-format
 msgid "Premium"
 msgstr "Prémium"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:160
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:161
 #: widgets/applicationssettingsdialog/applicationssettingsstatuscombobox.cpp:14
 #, kde-format
 msgid "Enabled"
 msgstr "Bekapcsolva"
 
-#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:173
+#: widgets/applicationssettingsdialog/applicationssettingsdelegate.cpp:174
 #, kde-format
 msgid "%1 request"
 msgid_plural "%1 requests"
@@ -8214,50 +8214,50 @@ msgctxt "@label:textbox"
 msgid "Loading in progress…"
 msgstr "Betöltés folyamatban…"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:63
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:56
 #, kde-format
 msgctxt "@action"
 msgid "Install"
 msgstr "Telepítés"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:68
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:61
 #, kde-format
 msgctxt "@action"
 msgid "Ask Application…"
 msgstr "Alkalmazás kérése…"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:76
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:69
 #, kde-format
 msgctxt "@action"
 msgid "Uninstall"
 msgstr "Eltávolítás"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:84
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:77
 #, kde-format
 msgctxt "@action"
 msgid "Disable"
 msgstr "Letiltás"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:89
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:82
 #, kde-format
 msgctxt "@action"
 msgid "Enable"
 msgstr "Engedélyezés"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:98
-#: widgets/bannerinfodialog/bannerinfolistview.cpp:62
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:91
+#: widgets/bannerinfodialog/bannerinfolistview.cpp:42
 #, kde-format
 msgctxt "@action"
 msgid "Copy Text"
 msgstr "Szöveg másolása"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:171
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:149
 #, fuzzy, kde-format
 #| msgid "Do you want to unarchive this room?"
 msgid "Do you want to uninstall this application?"
 msgstr "Szeretné megszüntetni a szoba archiválását?"
 
-#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:172
+#: widgets/applicationssettingsdialog/applicationssettingslistview.cpp:150
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Installed Applications…"
@@ -8375,14 +8375,14 @@ msgstr "Nincsenek kiadási információk megadva"
 msgid "No version info found."
 msgstr "Nem található szoba"
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:47
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:48
 #, kde-format
 msgid "%1 app enabled"
 msgid_plural "%1 apps enabled"
 msgstr[0] ""
 msgstr[1] ""
 
-#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:54
+#: widgets/applicationssettingsdialog/appscountinfowidget.cpp:55
 #, kde-format
 msgid "%1 private app enabled"
 msgid_plural "%1 private apps enabled"
@@ -8408,21 +8408,21 @@ msgctxt "@action"
 msgid "Mark as Read"
 msgstr "Megjelölés olvasottként"
 
-#: widgets/category/categoriesmenu.cpp:21
+#: widgets/category/categoriesmenu.cpp:22
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:menu"
 msgid "Category"
 msgstr "Kategóriák"
 
-#: widgets/category/categoriesmenu.cpp:62
+#: widgets/category/categoriesmenu.cpp:63
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
 msgid "No Category"
 msgstr "Kategóriák"
 
-#: widgets/category/categoriesmenu.cpp:90
+#: widgets/category/categoriesmenu.cpp:91
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@action"
@@ -8448,27 +8448,27 @@ msgstr ""
 msgid "Category:"
 msgstr "Kategóriák"
 
-#: widgets/category/managecategoriesdialog.cpp:22
+#: widgets/category/managecategoriesdialog.cpp:23
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Manage Categories"
 msgstr "Kategóriák"
 
-#: widgets/category/managecategorieswidget.cpp:73
+#: widgets/category/managecategorieswidget.cpp:74
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@info:tooltip"
 msgid "Add Category…"
 msgstr "Kategóriák"
 
-#: widgets/category/managecategorieswidget.cpp:80
+#: widgets/category/managecategorieswidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rename Category…"
 msgstr ""
 
-#: widgets/category/managecategorieswidget.cpp:87
+#: widgets/category/managecategorieswidget.cpp:88
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -8476,28 +8476,28 @@ msgctxt "@info:tooltip"
 msgid "Remove Category"
 msgstr "Előzmények eltávolítása"
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Team already exists."
 msgid "This name %1 already exists."
 msgstr "A csapat már létezik."
 
-#: widgets/category/managecategorieswidget.cpp:150
-#: widgets/category/managecategorieswidget.cpp:180
+#: widgets/category/managecategorieswidget.cpp:151
+#: widgets/category/managecategorieswidget.cpp:181
 #, fuzzy, kde-format
 #| msgid "Categories"
 msgctxt "@title:window"
 msgid "Category"
 msgstr "Kategóriák"
 
-#: widgets/category/managecategorieswidget.cpp:196
+#: widgets/category/managecategorieswidget.cpp:197
 #, fuzzy, kde-format
 #| msgid "Do you want to remove this user \"%1\"?"
 msgid "Do you want to remove this category (%1)?"
 msgstr "Szeretné eltávolítani ezt a felhasználót: „%1”?"
 
-#: widgets/category/managecategorieswidget.cpp:197
+#: widgets/category/managecategorieswidget.cpp:198
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Remove History"
@@ -9033,65 +9033,65 @@ msgctxt "@title:window"
 msgid "Modify Account"
 msgstr "Fiók módosítása"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:43
+#: widgets/databasedialog/exploredatabasedialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Database Info"
 msgstr "Adatbázis-információk"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:55
+#: widgets/databasedialog/exploredatabasedialog.cpp:56
 #: widgets/exportmessages/exportmessageswidget.cpp:40
 #, kde-format
 msgid "Json"
 msgstr "JSON"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:58
+#: widgets/databasedialog/exploredatabasedialog.cpp:59
 #, fuzzy, kde-format
 #| msgid "Private Messages"
 msgid "DataBase Messages"
 msgstr "Személyes üzenetek"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:61
+#: widgets/databasedialog/exploredatabasedialog.cpp:62
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Delete my Account"
 msgid "DataBase Accounts"
 msgstr "A fiókom törlése"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:64
+#: widgets/databasedialog/exploredatabasedialog.cpp:65
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase Rooms"
 msgstr "Adatbázis-információk"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:67
+#: widgets/databasedialog/exploredatabasedialog.cpp:68
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase Global"
 msgstr "Adatbázis-információk"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:70
+#: widgets/databasedialog/exploredatabasedialog.cpp:71
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase E2E"
 msgstr "Adatbázis-információk"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:73
+#: widgets/databasedialog/exploredatabasedialog.cpp:74
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
 msgid "DataBase E2E Rooms"
 msgstr "Adatbázis-információk"
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:76
+#: widgets/databasedialog/exploredatabasedialog.cpp:77
 #, kde-format
 msgid "DataBase Room Pending Typed Info"
 msgstr ""
 
-#: widgets/databasedialog/exploredatabasedialog.cpp:79
+#: widgets/databasedialog/exploredatabasedialog.cpp:80
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Database Info"
@@ -9153,86 +9153,86 @@ msgctxt "@label:textbox"
 msgid "Language:"
 msgstr "Nyelv:"
 
-#: widgets/dialogs/channelinfodialog.cpp:29
+#: widgets/dialogs/channelinfodialog.cpp:30
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info"
 msgstr "Csatornainformációk"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Team Info about '%1'"
 msgstr "„%1” csapatinformációi"
 
-#: widgets/dialogs/channelinfodialog.cpp:60
+#: widgets/dialogs/channelinfodialog.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Channel Info about '%1'"
 msgstr "„%1” csatornainformációi"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:44
+#: widgets/dialogs/channelinfoeditablewidget.cpp:45
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Törlés"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:82
+#: widgets/dialogs/channelinfoeditablewidget.cpp:83
 #, kde-format
 msgid "ReadOnly:"
 msgstr "Csak olvasható:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:83
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/channelinfoeditablewidget.cpp:84
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only owners can send new messages"
 msgstr "Csak a tulajdonosok írhatnak új üzeneteket"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:86
+#: widgets/dialogs/channelinfoeditablewidget.cpp:87
 #, kde-format
 msgid "Archive:"
 msgstr "Archiválás:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to archive this room?"
 msgstr "Szeretné archiválni ezt a szobát?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:91
+#: widgets/dialogs/channelinfoeditablewidget.cpp:92
 #, kde-format
 msgid "Do you want to unarchive this room?"
 msgstr "Szeretné megszüntetni a szoba archiválását?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Archive Channel"
 msgstr "Csatorna archiválása"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:92
+#: widgets/dialogs/channelinfoeditablewidget.cpp:93
 #, kde-format
 msgctxt "@title"
 msgid "Unarchive Channel"
 msgstr "Csatorna archiválásának megszüntetése"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:99
+#: widgets/dialogs/channelinfoeditablewidget.cpp:100
 #, kde-format
 msgid "Private:"
 msgstr "Személyes:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:100
+#: widgets/dialogs/channelinfoeditablewidget.cpp:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "People can only join by being invited"
 msgstr "Csak meghívott személyek csatlakozhatnak"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:103
+#: widgets/dialogs/channelinfoeditablewidget.cpp:104
 #, kde-format
 msgid "Encrypted:"
 msgstr "Titkosított:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:106
+#: widgets/dialogs/channelinfoeditablewidget.cpp:107
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9242,40 +9242,40 @@ msgstr ""
 "Az üzenetek végpontok között titkosítottak, a keresés nem fog működni, és az "
 "értesítések esetleg nem jelenítik meg az üzenetek tartalmát"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:111
+#: widgets/dialogs/channelinfoeditablewidget.cpp:112
 #, kde-format
 msgid "Hide System Messages:"
 msgstr "Rendszerüzenetek elrejtése:"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:125
+#: widgets/dialogs/channelinfoeditablewidget.cpp:126
 #, kde-format
 msgid "Do you want to delete this Team?"
 msgstr "Szeretné törölni ezt a csapatot?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:126
+#: widgets/dialogs/channelinfoeditablewidget.cpp:127
 #, kde-format
 msgctxt "@title"
 msgid "Delete Team"
 msgstr "Csapat törlése"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:134
+#: widgets/dialogs/channelinfoeditablewidget.cpp:135
 #, kde-format
 msgid "Do you want to delete this room?"
 msgstr "Szeretné törölni ezt a szobát?"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:135
+#: widgets/dialogs/channelinfoeditablewidget.cpp:136
 #, kde-format
 msgctxt "@title"
 msgid "Delete Room"
 msgstr "Szoba törlése"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:270
+#: widgets/dialogs/channelinfoeditablewidget.cpp:271
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This room has a password"
 msgstr "A szoba jelszóval van ellátva"
 
-#: widgets/dialogs/channelinfoeditablewidget.cpp:271
+#: widgets/dialogs/channelinfoeditablewidget.cpp:272
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Add password"
@@ -9455,7 +9455,7 @@ msgid "Create Direct Messages - %1"
 msgstr "Közvetlen üzenetek létrehozása - %1"
 
 #: widgets/dialogs/createdirectmessagesdialog.cpp:43
-#: widgets/dialogs/createnewchanneldialog.cpp:39
+#: widgets/dialogs/createnewchanneldialog.cpp:40
 #: widgets/dialogs/createnewdiscussiondialog.cpp:40
 #: widgets/myaccount/myaccountpersonalaccesscreatedialog.cpp:34
 #, kde-format
@@ -9487,55 +9487,55 @@ msgctxt "@info:placeholder"
 msgid "Select users…"
 msgstr "Felhasználók kiválasztása…"
 
-#: widgets/dialogs/createnewchanneldialog.cpp:24
+#: widgets/dialogs/createnewchanneldialog.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Channel"
 msgstr "Csatorna létrehozása"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:40
+#: widgets/dialogs/createnewchannelwidget.cpp:39
 #, kde-format
 msgid "Topic:"
 msgstr "Téma:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:44
+#: widgets/dialogs/createnewchannelwidget.cpp:43
 #: widgets/dialogs/createnewdiscussionwidget.cpp:64
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Invite users…"
 msgstr "Felhasználók meghívása…"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:45
+#: widgets/dialogs/createnewchannelwidget.cpp:44
 #, kde-format
 msgid "Users:"
 msgstr "Felhasználók:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:49
-#: widgets/dialogs/createnewchannelwidget.cpp:53
+#: widgets/dialogs/createnewchannelwidget.cpp:48
+#: widgets/dialogs/createnewchannelwidget.cpp:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Anyone can send new messages"
 msgstr "Bárki írhat új üzeneteket"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:49
 #, kde-format
 msgid "Read-Only:"
 msgstr "Csak olvasható:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:51
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:50
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Anyone can send new messages"
 msgstr "Bárki írhat új üzeneteket"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:54
+#: widgets/dialogs/createnewchannelwidget.cpp:53
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Only owners can send new messages"
 msgstr "Csak a tulajdonosok írhatnak új üzeneteket"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:60
+#: widgets/dialogs/createnewchannelwidget.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -9545,23 +9545,23 @@ msgstr ""
 "Csak az engedélyezett felhasználók írhatnak új üzeneteket, de a többi "
 "felhasználó is képes válaszolni"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:61
+#: widgets/dialogs/createnewchannelwidget.cpp:60
 #, kde-format
 msgid "Broadcast:"
 msgstr "Műsorszórás:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:65
+#: widgets/dialogs/createnewchannelwidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Only invited people can join"
 msgstr "Csak meghívott személyek csatlakozhatnak"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:67
+#: widgets/dialogs/createnewchannelwidget.cpp:66
 #, kde-format
 msgid "Private Room:"
 msgstr "Személyes szoba:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:75
+#: widgets/dialogs/createnewchannelwidget.cpp:74
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -9575,12 +9575,12 @@ msgstr ""
 "Az üzenetek végpontok között titkosítottak, a keresés nem fog működni, és az "
 "értesítések esetleg nem jelenítik meg az üzenetek tartalmát"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:81
+#: widgets/dialogs/createnewchannelwidget.cpp:80
 #, kde-format
 msgid "Encrypted Room:"
 msgstr "Titkosított szoba:"
 
-#: widgets/dialogs/createnewchannelwidget.cpp:88
+#: widgets/dialogs/createnewchannelwidget.cpp:87
 #, fuzzy, kde-format
 #| msgid "Moderator:"
 #| msgid_plural "Moderators:"
@@ -10185,7 +10185,7 @@ msgid "Display Image"
 msgstr "Kép megjelenítése"
 
 #: widgets/dialogs/showimagedialog.cpp:56
-#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:287
+#: widgets/room/delegate/messageattachmentdelegatehelperimage.cpp:307
 #, kde-format
 msgid "Copy Image to Clipboard"
 msgstr "Kép másolása a vágólapra"
@@ -10330,14 +10330,14 @@ msgid ""
 "Some users are banned from this room. Do you want to unban and add them back?"
 msgstr ""
 
-#: widgets/dialogs/uploadfiledialog.cpp:20
-#: widgets/room/messagelinewidget.cpp:557
+#: widgets/dialogs/uploadfiledialog.cpp:19
+#: widgets/room/messagelinewidget.cpp:556
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload File"
 msgstr "Fájl feltöltése"
 
-#: widgets/dialogs/uploadfiledialog.cpp:32
+#: widgets/dialogs/uploadfiledialog.cpp:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Upload Image"
@@ -10384,7 +10384,7 @@ msgid "You are not authorized to view this page."
 msgstr "Ön nincs felhatalmazva ennek az oldalnak a megtekintésére."
 
 #: widgets/directory/directorywidget.cpp:34
-#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:27
+#: widgets/misc/joinedchannelcompletionlineeditbase.cpp:28
 #: widgets/teams/addteamroomcompletionlineedit.cpp:32
 #, kde-format
 msgctxt "@info:placeholder"
@@ -10664,7 +10664,7 @@ msgstr "Az alkalmazás nem található"
 msgid "Translation"
 msgstr "Fordítás"
 
-#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:74
+#: widgets/explorepermissionsdialog/explorepermissionswidget.cpp:75
 #, kde-format
 msgid "Own Roles:"
 msgstr "Saját szerepek:"
@@ -10707,68 +10707,68 @@ msgctxt "@label:textbox"
 msgid "Select at least one channel to forward the message to."
 msgstr "Válasszon ki legalább egy csatornát az üzenet továbbításához."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:40
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:41
 #, kde-format
 msgid "Impossible to export data."
 msgstr "Az adatok exportálása lehetetlen."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:46
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:80
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:47
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:81
 #, kde-format
 msgid "Impossible to create zip file."
 msgstr "A ZIP-fájl létrehozása lehetetlen."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:69
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:70
 #, fuzzy, kde-format
 #| msgid "Impossible to export data."
 msgid "Impossible to export account."
 msgstr "Az adatok exportálása lehetetlen."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:77
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:78
 #, kde-format
 msgid "Export Done."
 msgstr "Exportálás kész."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:100
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:101
 #, fuzzy, kde-format
 #| msgid "Account %1: export config done."
 msgid "<b>Account %1:</b> export config done."
 msgstr "%1 fiók: beállítások exportálása kész."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:112
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:113
 #, fuzzy, kde-format
 #| msgid "Account %1: export cache done."
 msgid "<b>Account %1:</b> export cache done."
 msgstr "%1 fiók: gyorsítótár exportálása kész."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:122
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:123
 #, fuzzy, kde-format
 #| msgid "Account %1: export logs done."
 msgid "<b>Account %1:</b> export logs done."
 msgstr "%1 fiók: naplók exportálása kész."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:146
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:147
 #, fuzzy, kde-format
 #| msgid "Account %1: export cache done."
 msgid "<b>Account %1:</b> export database done."
 msgstr "%1 fiók: gyorsítótár exportálása kész."
 
-#: widgets/importexportdata/exportdata/exportaccountjob.cpp:167
+#: widgets/importexportdata/exportdata/exportaccountjob.cpp:168
 #, kde-format
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "A(z) „%1” mappa nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:47
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:48
 #, kde-format
 msgid "Accounts Exported."
 msgstr "Fiókok exportálva."
 
-#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:82
+#: widgets/importexportdata/exportdata/exportdatafinishpage.cpp:83
 #, kde-format
 msgid "Generated Zip: %1"
 msgstr ""
 
-#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:23
+#: widgets/importexportdata/exportdata/exportdataselectaccountpage.cpp:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Select Accounts:"
@@ -11668,20 +11668,20 @@ msgctxt "@title:window"
 msgid "Notification"
 msgstr "Értesítések"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:86
-#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:47
+#: widgets/notificationhistory/notificationhistorylistview.cpp:57
+#: widgets/servererrorinfohistory/servererrorinfomessagehistorylistview.cpp:39
 #, kde-format
 msgctxt "@action"
 msgid "Clear"
 msgstr "Törlés"
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:93
+#: widgets/notificationhistory/notificationhistorylistview.cpp:64
 #, kde-format
 msgctxt "@action"
 msgid "Switch To New Room"
 msgstr ""
 
-#: widgets/notificationhistory/notificationhistorylistview.cpp:99
+#: widgets/notificationhistory/notificationhistorylistview.cpp:70
 #: widgets/room/messagelistview.cpp:849
 #, kde-format
 msgctxt "@action"
@@ -11901,76 +11901,76 @@ msgctxt "@title:window"
 msgid "Error Opening File"
 msgstr "Hiba a fájl mentésekor"
 
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:65
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:163
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:66
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:174
 #, kde-format
 msgid "Join"
 msgstr "Csatlakozás"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:439
+#: widgets/room/delegate/messagelistdelegate.cpp:445
 #, kde-format
 msgid "User Info"
 msgstr "Felhasználó-információk"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:450
+#: widgets/room/delegate/messagelistdelegate.cpp:456
 #: widgets/room/messagelistview.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Start a Private Conversation"
 msgstr "Személyes beszélgetés indítása"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "Eredeti üzenet megjelenítése"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:466
+#: widgets/room/delegate/messagelistdelegate.cpp:472
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Translate Message"
 msgstr "Üzenet fordítása"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:736
+#: widgets/room/delegate/messagelistdelegate.cpp:741
 #, kde-format
 msgid "1 reply"
 msgid_plural "%1 replies"
 msgstr[0] "1 válasz"
 msgstr[1] "%1 válasz"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "1 message"
 msgid_plural "%1 messages"
 msgstr[0] "1 üzenet"
 msgstr[1] "%1 üzenet"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:746
+#: widgets/room/delegate/messagelistdelegate.cpp:751
 #, kde-format
 msgid "No message yet"
 msgstr "Még nincs üzenet"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1076
+#: widgets/room/delegate/messagelistdelegate.cpp:1176
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Following"
 msgstr "Követés"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1080
+#: widgets/room/delegate/messagelistdelegate.cpp:1180
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been pinned"
 msgstr "Az üzenet ki lett tűzve"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1084
+#: widgets/room/delegate/messagelistdelegate.cpp:1184
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been starred"
 msgstr "Az üzenet meg lett csillagozva"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1088
+#: widgets/room/delegate/messagelistdelegate.cpp:1188
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Message has been starred"
@@ -11978,25 +11978,25 @@ msgctxt "@info:tooltip"
 msgid "Message has a translated text"
 msgstr "Az üzenet meg lett csillagozva"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1092
+#: widgets/room/delegate/messagelistdelegate.cpp:1192
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reply in Thread"
 msgstr "Válasz szálban"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1096
+#: widgets/room/delegate/messagelistdelegate.cpp:1196
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add reaction"
 msgstr "Reakció hozzáadása"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop"
 msgstr ""
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1102
+#: widgets/room/delegate/messagelistdelegate.cpp:1202
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Speak Text"
@@ -12026,19 +12026,19 @@ msgctxt "@info:tooltip"
 msgid "More Actions"
 msgstr "Alkalmazás kérése"
 
-#: widgets/room/messagelinewidget.cpp:92
+#: widgets/room/messagelinewidget.cpp:91
 #, fuzzy, kde-format
 #| msgid "Attach File"
 msgctxt "@info:tooltip"
 msgid "Attach a file…"
 msgstr "Fájl csatolása"
 
-#: widgets/room/messagelinewidget.cpp:95
+#: widgets/room/messagelinewidget.cpp:94
 #, kde-format
 msgid "Attach File"
 msgstr "Fájl csatolása"
 
-#: widgets/room/messagelinewidget.cpp:103
+#: widgets/room/messagelinewidget.cpp:102
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
 #| msgid "Search moderation message…"
@@ -12046,13 +12046,13 @@ msgctxt "@info:tooltip"
 msgid "Send a video message…"
 msgstr "Moderációs üzenetek keresése…"
 
-#: widgets/room/messagelinewidget.cpp:105
+#: widgets/room/messagelinewidget.cpp:104
 #, kde-format
 msgid "Video Message"
 msgstr "Videoüzenet"
 
-#: widgets/room/messagelinewidget.cpp:114
-#: widgets/room/messagelinewidget.cpp:121
+#: widgets/room/messagelinewidget.cpp:113
+#: widgets/room/messagelinewidget.cpp:120
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
 #| msgid "Search moderation message…"
@@ -12060,80 +12060,80 @@ msgctxt "@info:tooltip"
 msgid "Send a sound message…"
 msgstr "Moderációs üzenetek keresése…"
 
-#: widgets/room/messagelinewidget.cpp:116
+#: widgets/room/messagelinewidget.cpp:115
 #, kde-format
 msgid "Sound Message"
 msgstr "Hangüzenet"
 
-#: widgets/room/messagelinewidget.cpp:128
+#: widgets/room/messagelinewidget.cpp:127
 #, fuzzy, kde-format
 #| msgid "Add Emoticon"
 msgctxt "@info:tooltip"
 msgid "Add emoticon…"
 msgstr "Hangulatjel hozzáadása"
 
-#: widgets/room/messagelinewidget.cpp:130
+#: widgets/room/messagelinewidget.cpp:129
 #, kde-format
 msgid "Add Emoticon"
 msgstr "Hangulatjel hozzáadása"
 
-#: widgets/room/messagelinewidget.cpp:137
+#: widgets/room/messagelinewidget.cpp:136
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Send message"
 msgstr "Üzenet küldése"
 
-#: widgets/room/messagelinewidget.cpp:139
+#: widgets/room/messagelinewidget.cpp:138
 #, kde-format
 msgid "Send Message"
 msgstr "Üzenet küldése"
 
-#: widgets/room/messagelinewidget.cpp:235
+#: widgets/room/messagelinewidget.cpp:234
 #, kde-format
 msgid "Command was failed. Do you want to copy command in clipboard ?"
 msgstr ""
 
-#: widgets/room/messagelinewidget.cpp:236
+#: widgets/room/messagelinewidget.cpp:235
 #, kde-format
 msgctxt "@title:window"
 msgid "Command Error"
 msgstr ""
 
-#: widgets/room/messagelinewidget.cpp:293
+#: widgets/room/messagelinewidget.cpp:292
 #, kde-format
 msgid "Do you want to convert this big text as attachment?"
 msgstr "Szeretné átalakítani ezt a nagy szöveget mellékletté?"
 
-#: widgets/room/messagelinewidget.cpp:294
+#: widgets/room/messagelinewidget.cpp:293
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Too Big"
 msgstr "Az üzenet túl nagy"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, kde-format
 msgid "Message %1 in thread"
 msgstr "Üzenet küldése a(z) %1 szobának szálban"
 
-#: widgets/room/messagelinewidget.cpp:429
+#: widgets/room/messagelinewidget.cpp:428
 #, fuzzy, kde-format
 #| msgctxt "@info:placeholder"
 #| msgid "Search moderation message…"
 msgid "Send a message in %1…"
 msgstr "Moderációs üzenetek keresése…"
 
-#: widgets/room/messagelinewidget.cpp:587
+#: widgets/room/messagelinewidget.cpp:586
 #, kde-format
 msgid "File selected is too big (Maximum size %1)"
 msgstr "A kiválasztott fájl túl nagy (maximális méret: %1)"
 
-#: widgets/room/messagelinewidget.cpp:588
+#: widgets/room/messagelinewidget.cpp:587
 #, kde-format
 msgctxt "@title:window"
 msgid "File upload"
 msgstr "Fájlfeltöltés"
 
-#: widgets/room/messagelinewidget.cpp:592
+#: widgets/room/messagelinewidget.cpp:591
 #, fuzzy, kde-format
 #| msgid "Server doesn't authorized this file (invalid mimetype)"
 msgid "Server doesn't authorized this file (invalid mimetype %1)"
@@ -12336,30 +12336,30 @@ msgctxt "@info:tooltip"
 msgid "Remove attachment"
 msgstr "Melléklet mentése"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "(Try Reconnect)"
 msgstr "(Kísérlet az újrakapcsolódásra)"
 
-#: widgets/room/reconnectinfowidget.cpp:74
+#: widgets/room/reconnectinfowidget.cpp:73
 #, kde-format
 msgid "%1 seconds before reconnecting. %2"
 msgstr "%1 másodperc újrakapcsolódás előtt. %2"
 
-#: widgets/room/roomcounterinfowidget.cpp:18
+#: widgets/room/roomcounterinfowidget.cpp:20
 #, fuzzy, kde-format
 #| msgid "(Jump to first Unread)"
 msgctxt "@action:button"
 msgid "Jump to First Unread"
 msgstr "(Ugrás az első olvasatlanra)"
 
-#: widgets/room/roomcounterinfowidget.cpp:25
+#: widgets/room/roomcounterinfowidget.cpp:27
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark as Read"
 msgstr "Megjelölés olvasottként"
 
-#: widgets/room/roomcounterinfowidget.cpp:60
+#: widgets/room/roomcounterinfowidget.cpp:62
 #, fuzzy, kde-format
 #| msgid "%4 %1 new message since %2. %3"
 #| msgid_plural "%4 %1 new messages since %2. %3"
@@ -12484,40 +12484,40 @@ msgstr "Válasz egy szálban"
 msgid "Reply in Thread for Message: '%1'"
 msgstr "Válasz szálban az üzenetre: „%1”"
 
-#: widgets/room/roomwidget.cpp:402
+#: widgets/room/roomwidget.cpp:403
 #, kde-format
 msgid "Do you want really remove history?"
 msgstr "Biztosan el szeretné távolítani az előzményeket?"
 
-#: widgets/room/roomwidget.cpp:403
+#: widgets/room/roomwidget.cpp:404
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove History"
 msgstr "Előzmények eltávolítása"
 
-#: widgets/room/roomwidget.cpp:447
+#: widgets/room/roomwidget.cpp:448
 #, kde-format
 msgid "Export Messages"
 msgstr "Üzenetek exportálása"
 
-#: widgets/room/roomwidget.cpp:448
+#: widgets/room/roomwidget.cpp:449
 #, kde-format
 msgid "Your email has been queued for sending."
 msgstr "Az e-maile sorba lett állítva a küldéshez."
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, fuzzy, kde-format
 #| msgid "Direct Messages can not be archived"
 msgid "Encrypted content cannot be searched."
 msgstr "Közvetlen üzenetek nem archiválhatók"
 
-#: widgets/room/roomwidget.cpp:610
+#: widgets/room/roomwidget.cpp:611
 #, kde-format
 msgctxt "@title:window"
 msgid "Search Message"
 msgstr "Üzenet keresése"
 
-#: widgets/room/roomwidget.cpp:629
+#: widgets/room/roomwidget.cpp:630
 #, kde-format
 msgid ""
 "A workspace admin needs to install and configure a conference call apps."
@@ -12525,7 +12525,7 @@ msgstr ""
 "A munkaterület adminisztrátorának telepítenie kell és be kell állítania egy "
 "konferenciahívás-alkalmazást."
 
-#: widgets/room/roomwidget.cpp:630
+#: widgets/room/roomwidget.cpp:631
 #, kde-format
 msgctxt "@title:window"
 msgid "Video Conference"
@@ -13129,7 +13129,7 @@ msgstr "&Súgó"
 msgid "Main Toolbar"
 msgstr "Alap eszköztár"
 
-#: widgets/serverchecks/abstractservercheck.cpp:47
+#: widgets/serverchecks/abstractservercheck.cpp:46
 #, kde-format
 msgid "Timed out waiting for the server to answer."
 msgstr ""
@@ -13673,66 +13673,66 @@ msgctxt "@title:window"
 msgid "Team Channels"
 msgstr "Csapatcsatornák"
 
-#: widgets/teams/teamchannelswidget.cpp:63
-#: widgets/teams/teamselectdeletedroomwidget.cpp:34
+#: widgets/teams/teamchannelswidget.cpp:64
+#: widgets/teams/teamselectdeletedroomwidget.cpp:35
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search room…"
 msgstr "Szoba keresése…"
 
-#: widgets/teams/teamchannelswidget.cpp:127
+#: widgets/teams/teamchannelswidget.cpp:128
 #, kde-format
 msgid "Add Existing Room"
 msgstr "Meglévő szoba hozzáadása"
 
-#: widgets/teams/teamchannelswidget.cpp:129
+#: widgets/teams/teamchannelswidget.cpp:130
 #, kde-format
 msgctxt "@action"
 msgid "Create Room"
 msgstr "Szoba létrehozása"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Remove Autojoin"
 msgstr "Automatikus csatlakozás eltávolítása"
 
-#: widgets/teams/teamchannelswidget.cpp:136
+#: widgets/teams/teamchannelswidget.cpp:137
 #, kde-format
 msgctxt "@action"
 msgid "Add Autojoin"
 msgstr "Automatikus csatlakozás hozzáadása"
 
-#: widgets/teams/teamchannelswidget.cpp:143
+#: widgets/teams/teamchannelswidget.cpp:144
 #, kde-format
 msgctxt "@action"
 msgid "Remove from Team"
 msgstr "Eltávolítás a csapatból"
 
-#: widgets/teams/teamchannelswidget.cpp:177
+#: widgets/teams/teamchannelswidget.cpp:178
 #, kde-format
 msgid "Would you like to remove this Channel from team?"
 msgstr "Szeretné eltávolítani ezt a csatornát a csapatból?"
 
-#: widgets/teams/teamchannelswidget.cpp:178
+#: widgets/teams/teamchannelswidget.cpp:179
 #, kde-format
 msgctxt "@title"
 msgid "Remove Channel from Team"
 msgstr "Csatorna eltávolítása a csapatból"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:23
+#: widgets/teams/teamconverttochanneldialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team to Channel"
 msgstr "Csapat csatornává alakítása"
 
-#: widgets/teams/teamconverttochanneldialog.cpp:52
+#: widgets/teams/teamconverttochanneldialog.cpp:53
 #, kde-format
 msgctxt "@title:window"
 msgid "Convert Team '%1' to Channel"
 msgstr "A(z) „%1” csapat csatornává alakítása"
 
-#: widgets/teams/teamconverttochannelwidget.cpp:25
+#: widgets/teams/teamconverttochannelwidget.cpp:26
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
@@ -13750,7 +13750,7 @@ msgctxt "@title:window"
 msgid "Search Rooms"
 msgstr "Szobák keresése"
 
-#: widgets/teams/teamselectdeletedroomdialog.cpp:23
+#: widgets/teams/teamselectdeletedroomdialog.cpp:24
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Rooms"
