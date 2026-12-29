@@ -38,7 +38,7 @@
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolSettings>
 namespace
 {
-constexpr int toolsPageSize = 10;
+constexpr int toolsPageSize = 40;
 }
 using namespace Qt::Literals::StringLiterals;
 McpServerManager::McpServerManager(AccountManager *accountManager, QObject *parent)
