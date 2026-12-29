@@ -5,6 +5,7 @@
 */
 #include "mcpservermanager.h"
 #include "accountmanager.h"
+#include "config-ruqola.h"
 #include "listaccounts/listaccountstool.h"
 #include "mcpserver/createdirectmessage/createdirectmessagetool.h"
 #include "mcpserver/creatediscussion/creatediscussiontool.h"
@@ -48,7 +49,7 @@ McpServerManager::McpServerManager(AccountManager *accountManager, QObject *pare
 {
     TextAutoGenerateTextMcpProtocolCore::McpProtocolImplementation serverInfo;
     serverInfo.setName(u"ruqola_mcp_protocol"_s);
-    serverInfo.setVersion(u"1.0"_s);
+    serverInfo.setVersion(QStringLiteral(RUQOLA_VERSION));
     setServerInfo(serverInfo);
     setInstructions(i18n("Manage information from Ruqola"));
     setToolsPageSize(toolsPageSize);
