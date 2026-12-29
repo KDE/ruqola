@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+# SPDX-License-Identifier: CC0-1.0
+
+[Desktop Entry]
+Type=Service
+Name=Ruqola MCP
+Comment=Control Ruqola (Messages, accounts, …)
+Icon=ruqola
+X-KDE-MCP-Transport=http
+X-KDE-MCP-Url=http://127.0.0.1:8765/mcp
