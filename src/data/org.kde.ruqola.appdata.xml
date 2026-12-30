@@ -362,7 +362,7 @@
       <li xml:lang="sk">Podpora vlákien správ</li>
       <li xml:lang="sl">Podpora niti sporočil</li>
       <li xml:lang="sv">Stöd meddelandetrådar</li>
-      <li xml:lang="tr">İlmekli ileti desteği</li>
+      <li xml:lang="tr">İleti dizisi desteği</li>
       <li xml:lang="uk">Підтримка гілок повідомлень</li>
       <li xml:lang="zh-TW">訊息對話串支援</li>
       <li>Discussion room</li>
@@ -572,7 +572,7 @@
       <li xml:lang="sk">Zobrazenie zmienok/príloh/pripnutých správ/úvodných správ</li>
       <li xml:lang="sl">Prikaz omembe/priloge/pripetega sporočila/začetnega sporočila</li>
       <li xml:lang="sv">Visa omnämnande, bilaga, fästa meddelanden, startmeddelanden</li>
-      <li xml:lang="tr">Söz etme/ek/iğneli ileti/başlangıç iletisi gösterme</li>
+      <li xml:lang="tr">Söz etme/ek/sabitlenmiş ileti/başlangıç iletisi gösterme</li>
       <li xml:lang="uk">Показ згадок/долучень/пришпилених повідомлень/початкового повідомлення</li>
       <li xml:lang="zh-TW">顯示提及/附件/置頂訊息/起始訊息</li>
       <li>Support emoji</li>
@@ -1578,7 +1578,7 @@
           <li xml:lang="sk">Pribudol nástroj Kontrolný zoznam servera na overenie servera po aktualizácii.</li>
           <li xml:lang="sl">Dodajte orodje za preverjanje strežnika, da preverite strežnik po nadgradnji.</li>
           <li xml:lang="sv">Lägg till ett verktyg med serverchecklista för att verifiera en server efter en uppgradering.</li>
-          <li xml:lang="tr">Yükseltme sonrası sunucuyu doğrulamak için bir sunucu kontrol listesi ekle</li>
+          <li xml:lang="tr">Yükseltme sonrası sunucuyu doğrulamak için bir sunucu denetim listesi ekle</li>
           <li xml:lang="uk">Додано інструмент списку перевірки сервера для перевірки сервера після оновлення.</li>
           <li>Adapt to RC 8.6.0 new API</li>
           <li xml:lang="ar">التكيف مع واجهة برمجة التطبيقات الجديدة RC 8.6.0</li>
