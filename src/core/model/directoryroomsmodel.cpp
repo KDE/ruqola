@@ -72,7 +72,7 @@ QVariant DirectoryRoomsModel::data(const QModelIndex &index, int role) const
     const int col = index.column();
     if (role == Qt::ToolTipRole) {
         if (static_cast<DirectoryRoomsRoles>(col) == DirectoryRoomsRoles::Topic) {
-            return roomInfo.topic();
+            return roomInfo.topic().toHtmlEscaped();
         }
     }
 
