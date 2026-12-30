@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 03:39+0000\n"
-"PO-Revision-Date: 2026-12-07 17:42+0300\n"
+"PO-Revision-Date: 2026-12-29 20:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: apps/main.cpp:60
 #, kde-format
@@ -8711,7 +8711,7 @@ msgstr "İleti durumu:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Play Sound"
-msgstr "Ses Çel"
+msgstr "Ses Çal"
 
 #: widgets/dialogs/playsounddialog.cpp:42
 #, kde-format
@@ -11000,7 +11000,7 @@ msgstr "İletiyi Okunmadı Olarak İmle"
 #, kde-format
 msgctxt "@action"
 msgid "Show Full Thread"
-msgstr "Tüm İlmeği Göster"
+msgstr "Tüm Diziyi Göster"
 
 #: widgets/room/messagelistview.cpp:503
 #, kde-format
@@ -11768,7 +11768,7 @@ msgstr "Sonraki Seçili Kanal"
 #: widgets/ruqolamainwindow.cpp:708
 #, kde-format
 msgid "Show Notify History"
-msgstr "Bildiri Geçmişini Göster"
+msgstr "Bildirim Geçmişini Göster"
 
 #: widgets/ruqolamainwindow.cpp:712
 #, kde-format
@@ -11780,7 +11780,7 @@ msgstr "Rocket.Chat Bilgisini Göster"
 #, kde-format
 msgctxt "@action"
 msgid "Server Checklist…"
-msgstr "Sunucu Kontrol Listesi…"
+msgstr "Sunucu Denetim Listesi…"
 
 #: widgets/ruqolamainwindow.cpp:720
 #, kde-format
@@ -11802,7 +11802,7 @@ msgstr "Neler Yeni"
 #: widgets/ruqolamainwindow.cpp:746
 #, kde-format
 msgid "Import Accounts"
-msgstr "Hesaplar İçe Aktar"
+msgstr "Hesapları İçe Aktar"
 
 #: widgets/ruqolamainwindow.cpp:750
 #, kde-format
@@ -12223,7 +12223,7 @@ msgstr "İletiyi Gönder"
 #, kde-format
 msgctxt "@title:window"
 msgid "Server Checklist"
-msgstr "Sunucu Kontrol Listesi"
+msgstr "Sunucu Denetim Listesi"
 
 #: widgets/serverchecks/serverchecklistdialog.cpp:43
 #, kde-format
@@ -12324,13 +12324,13 @@ msgid "unknown"
 msgstr "Bilinmiyor"
 
 #: widgets/serverchecks/serverchecklistdialog.cpp:160
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "RC %1\n"
 "Automated check list from ruqola:\n"
 msgstr ""
 "RC %1\n"
-"Roka’dan otomatikleştirilmiş kontrol listesi:\n"
+"Roka’dan otomatikleştirilmiş denetim listesi:\n"
 
 #: widgets/serverchecks/threadreplycheck.cpp:16
 #, kde-format
