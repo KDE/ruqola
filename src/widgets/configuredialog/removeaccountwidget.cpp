@@ -22,6 +22,7 @@ RemoveAccountWidget::RemoveAccountWidget(QWidget *parent)
     mainLayout->setContentsMargins({});
 
     mInfo->setObjectName(u"mInfo"_s);
+    mInfo->setTextFormat(Qt::PlainText);
     mainLayout->addWidget(mInfo);
 
     mRemoveLogs->setObjectName(u"mRemoveLogs"_s);

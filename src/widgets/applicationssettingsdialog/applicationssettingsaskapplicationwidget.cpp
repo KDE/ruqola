@@ -24,6 +24,7 @@ ApplicationsSettingsAskApplicationWidget::ApplicationsSettingsAskApplicationWidg
     QFont labFont = mTextAppLabel->font();
     labFont.setBold(true);
     mTextAppLabel->setFont(labFont);
+    mTextAppLabel->setTextFormat(Qt::PlainText);
     mainLayout->addWidget(mTextAppLabel);
 
     auto label = new QLabel(i18nc("@label:textbox", "Let your admin know why this app would be useful"), this);
