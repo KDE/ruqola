@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:09+0000\n"
 "PO-Revision-Date: 2026-12-12 07:09-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -1181,7 +1181,7 @@ msgstr "Falha ao marcar sala como lida: %1"
 msgid "Impossible to start mark room as read job"
 msgstr "Impossível iniciar a tarefa de marcar a sala como lida"
 
-#: core/mcpserver/mcpservermanager.cpp:53
+#: core/mcpserver/mcpservermanager.cpp:54
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr "Gerenciar informações do Ruqola"

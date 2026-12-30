@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:09+0000\n"
 "PO-Revision-Date: 2025-12-21 08:27+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -1254,7 +1254,7 @@ msgstr "下載影像"
 msgid "Impossible to start mark room as read job"
 msgstr "無法匯出資料。"
 
-#: core/mcpserver/mcpservermanager.cpp:53
+#: core/mcpserver/mcpservermanager.cpp:54
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:09+0000\n"
 "PO-Revision-Date: 2024-12-24 20:22+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -1263,7 +1263,7 @@ msgstr "चित्रं डाउनलोड् कुर्वन्तु"
 msgid "Impossible to start mark room as read job"
 msgstr "दत्तांशस्य निर्यातं कर्तुं असम्भवम्।"
 
-#: core/mcpserver/mcpservermanager.cpp:53
+#: core/mcpserver/mcpservermanager.cpp:54
 #, kde-format
 msgid "Manage information from Ruqola"
 msgstr ""
