@@ -34,4 +34,14 @@ void drawLighterText(QPainter *painter, const QString &text, QPoint pos);
  * QRectF(pos, pix.deviceIndependentSize()) to draw the pixmap at its natural size.
  */
 void createClipRoundedRectangle(QPainter *painter, const QRectF &rect, const QPixmap &pix, qreal radius = 5);
+/**
+ * Returns whether the mouse cursor is over @p rect, given in the viewport coordinates of the
+ * item view being painted (@p option's widget).
+ */
+[[nodiscard]] bool isHovered(const QStyleOptionViewItem &option, const QRectF &rect);
+/**
+ * Draws a button filling @p rect, with @p text centered in it.
+ * The painter's pen is used for the text, and the painter's state is left unchanged.
+ */
+void drawButton(QPainter *painter, const QStyleOptionViewItem &option, const QRectF &rect, bool hovered, const QString &text = {});
 }

@@ -22,4 +22,5 @@ private Q_SLOTS:
     void layoutChecks();
     void shouldShowPointingHandOverLinks();
     void shouldDetectClickableAreas();
+    void shouldHighlightHoveredButton();
 };

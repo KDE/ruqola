@@ -5,6 +5,8 @@
 */
 
 #include "delegatepaintutil.h"
+#include <QAbstractItemView>
+#include <QCursor>
 #include <QPainter>
 #include <QPainterPath>
 #include <QStyleOptionViewItem>
@@ -40,4 +42,31 @@ void DelegatePaintUtil::createClipRoundedRectangle(QPainter *painter, const QRec
     // pixmap fall outside the rounded path and stay square.
     painter->drawPixmap(rect, pix, QRectF(pix.rect()));
     painter->restore();
+}
+
+bool DelegatePaintUtil::isHovered(const QStyleOptionViewItem &option, const QRectF &rect)
+{
+    const auto view = qobject_cast<const QAbstractItemView *>(option.widget);
+    if (!view || !view->viewport()->underMouse()) {
+        return false;
+    }
+    return rect.contains(view->viewport()->mapFromGlobal(QCursor::pos()));
+}
+
+void DelegatePaintUtil::drawButton(QPainter *painter, const QStyleOptionViewItem &option, const QRectF &rect, bool hovered, const QString &text)
+{
+    const QColor highlightColor = option.palette.color(QPalette::Highlight);
+    QColor backgroundColor = highlightColor;
+    backgroundColor.setAlpha(hovered ? 120 : 60);
+
+    painter->save();
+    painter->setRenderHint(QPainter::Antialiasing);
+    painter->setPen(highlightColor.darker());
+    painter->setBrush(backgroundColor);
+    painter->drawRoundedRect(rect, 5, 5);
+    painter->restore();
+
+    if (!text.isEmpty()) {
+        painter->drawText(rect, Qt::AlignCenter, text);
+    }
 }

@@ -325,4 +325,91 @@ void MessageListDelegateTest::shouldDetectClickableAreas()
     QVERIFY(!delegate.isClickableAt(option, index, QPoint(attachmentRect.left() + 3, attachmentRect.bottom() - 6)));
 }
 
+void MessageListDelegateTest::shouldHighlightHoveredButton()
+{
+    // GIVEN a view with a message having two action buttons
+    MessageAttachmentAction action1;
+    action1.setText(u"first"_s);
+    MessageAttachmentAction action2;
+    action2.setText(u"second"_s);
+    MessageAttachmentActions actions;
+    actions.setAlignment(MessageAttachmentActions::AlignmentButton::Horizontal);
+    actions.setActions({action1, action2});
+    MessageAttachment attachment;
+    attachment.setAttachmentId("hoveredButtonAttachmentId"_ba);
+    attachment.setAttachmentType(MessageAttachment::AttachmentType::NormalText);
+    attachment.setText(u"attachment text"_s);
+    attachment.setMessageAttachmentActions(actions);
+    MessageAttachments attachments;
+    attachments.setMessageAttachments({attachment});
+
+    Message message;
+    message.setMessageId("hoveredButtonId"_ba);
+    message.setUserId("dfaureUserId"_ba);
+    message.setUsername(u"dfaure"_s);
+    message.setTimeStamp(QDateTime(QDate(2020, 2, 1), QTime(4, 7, 15)).toMSecsSinceEpoch());
+    message.setMessageType(Message::NormalText);
+    message.setText(u"plain text"_s);
+    message.setAttachments(attachments);
+
+    QStandardItemModel model;
+    auto item = new QStandardItem;
+    item->setData(message.username(), MessagesModel::Username);
+    item->setData(message.userId(), MessagesModel::UserId);
+    item->setData(message.displayTime(), MessagesModel::Timestamp);
+    item->setData(QVariant::fromValue(&message), MessagesModel::MessagePointer);
+    item->setData(message.text(), MessagesModel::OriginalMessage);
+    item->setData(message.text(), MessagesModel::MessageConvertedText);
+    model.appendRow(item);
+
+    MessageListView view(Ruqola::self()->rocketChatAccount(), MessageListView::Mode::Viewing);
+    view.setModel(&model);
+    view.resize(800, 300);
+    view.show();
+    QVERIFY(QTest::qWaitForWindowExposed(&view));
+
+    auto delegate = qobject_cast<MessageListDelegate *>(view.itemDelegate());
+    QVERIFY(delegate);
+    QStyleOptionViewItem option;
+    option.initFrom(&view);
+    option.widget = &view;
+    option.rect = view.visualRect(model.index(0, 0));
+    const MessageListLayoutBase::Layout layout = delegate->doLayout(option, model.index(0, 0));
+    const QRect actionsRect = layout.attachmentsActionRectList.at(0);
+    // Inside the horizontal padding of each button, where no text is drawn
+    const int buttonMargin = 8;
+    const int firstButtonWidth = option.fontMetrics.size(Qt::TextSingleLine, action1.text()).width() + 2 * buttonMargin;
+    const QPoint firstPos = actionsRect.topLeft() + QPoint(4, option.fontMetrics.height() / 2);
+    const QPoint secondPos = firstPos + QPoint(firstButtonWidth + buttonMargin, 0);
+    const QPoint outsidePos = layout.textRect.center();
+    const auto colorAt = [&view](QPoint pos) {
+        const QImage image = view.viewport()->grab().toImage();
+        return image.pixelColor(pos * image.devicePixelRatio());
+    };
+
+    // WHEN hovering the message outside of the buttons
+    QTest::mouseMove(view.viewport(), outsidePos);
+    // THEN
+    QTRY_COMPARE(view.viewport()->cursor().shape(), Qt::ArrowCursor);
+    const QColor normalColor = colorAt(firstPos);
+    QCOMPARE(colorAt(secondPos), normalColor);
+
+    // WHEN hovering the first button
+    QTest::mouseMove(view.viewport(), firstPos);
+    // THEN only this one is highlighted
+    QTRY_VERIFY(colorAt(firstPos) != normalColor);
+    QCOMPARE(colorAt(secondPos), normalColor);
+
+    // WHEN jumping to the second button
+    QTest::mouseMove(view.viewport(), secondPos);
+    // THEN
+    QTRY_VERIFY(colorAt(secondPos) != normalColor);
+    QCOMPARE(colorAt(firstPos), normalColor);
+
+    // WHEN leaving the buttons
+    QTest::mouseMove(view.viewport(), outsidePos);
+    // THEN
+    QTRY_COMPARE(colorAt(secondPos), normalColor);
+}
+
 #include "moc_messagelistdelegatetest.cpp"

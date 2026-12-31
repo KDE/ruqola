@@ -117,8 +117,15 @@ bool MessageListViewBase::handleMouseEvent(QMouseEvent *event)
             shape = cursorShapeAt(event->pos(), options, mCurrentIndex);
         }
     }
-    if (isHovering && viewport()->cursor().shape() != shape) {
-        viewport()->setCursor(shape);
+    if (isHovering) {
+        const bool shapeChanged = viewport()->cursor().shape() != shape;
+        if (shapeChanged) {
+            viewport()->setCursor(shape);
+        }
+        // The cursor can jump from one button to the next one without changing shape
+        if (mCurrentIndex.isValid() && (shapeChanged || shape == Qt::PointingHandCursor)) {
+            update(mCurrentIndex);
+        }
     }
     return mouseEventSuccess;
 }

@@ -41,7 +41,6 @@ void MessageDelegateHelperConferenceVideo::draw(const Block &block,
                                                 const QStyleOptionViewItem &option) const
 {
     const ConferenceCallLayout layout = layoutConferenceCall(block, option, blockRect.width());
-    painter->setRenderHint(QPainter::Antialiasing);
     // Draw title and buttons
     const int positionY = blockRect.y() + option.fontMetrics.ascent();
     painter->drawText(blockRect.x(), positionY, layout.title);
@@ -49,21 +48,9 @@ void MessageDelegateHelperConferenceVideo::draw(const Block &block,
 
     if (layout.canJoin) {
         // Draw join button
-        const QPen origPen = painter->pen();
-        const QBrush origBrush = painter->brush();
-        const QPen buttonPen(option.palette.color(QPalette::Highlight).darker());
-        QColor backgroundColor = option.palette.color(QPalette::Highlight);
-        backgroundColor.setAlpha(60);
-        const QBrush buttonBrush(backgroundColor);
         const QRectF joinButtonRect = layout.joinButtonRect.translated(blockRect.topLeft());
-        // Rounded rect
-        painter->setPen(buttonPen);
-        painter->setBrush(buttonBrush);
-        painter->drawRoundedRect(joinButtonRect, 5, 5);
-        painter->setBrush(origBrush);
-        painter->setPen(origPen);
-        const QRectF r = joinButtonRect.adjusted((joinButtonRect.width() - layout.joinButtonTextSize.width()) / 2, 0, 0, 0);
-        painter->drawText(r, i18n("Join"));
+        const bool hovered = !block.videoConferenceInfo().url().isEmpty() && DelegatePaintUtil::isHovered(option, joinButtonRect);
+        DelegatePaintUtil::drawButton(painter, option, joinButtonRect, hovered, i18n("Join"));
     }
 
     // Draw avatars!

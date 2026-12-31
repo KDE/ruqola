@@ -109,26 +109,16 @@ void MessageDelegateHelperReactions::draw(QPainter *painter, QRect reactionsRect
 #endif
     const QList<ReactionLayout> layouts = layoutReactions(reactions, reactionsRect, option);
 
-    const QPen origPen = painter->pen();
-    const QBrush origBrush = painter->brush();
-    const QPen buttonPen(option.palette.color(QPalette::Highlight).darker());
-    QColor backgroundColor = option.palette.color(QPalette::Highlight);
-    backgroundColor.setAlpha(60);
-    const QBrush buttonBrush(backgroundColor);
     const qreal smallMargin = 4;
-    painter->setRenderHint(QPainter::Antialiasing);
+    const bool offline = mRocketChatAccount->offlineMode();
 
     QList<QByteArray> animatedReactions;
     for (const ReactionLayout &reactionLayout : layouts) {
         Q_ASSERT(!reactionLayout.emojiString.isEmpty() || !reactionLayout.emojiImagePath.isEmpty());
         const QRectF reactionRect = reactionLayout.reactionRect;
 
-        // Rounded rect
-        painter->setPen(buttonPen);
-        painter->setBrush(buttonBrush);
-        painter->drawRoundedRect(reactionRect.adjusted(0, 0, -1, -1), 5, 5);
-        painter->setBrush(origBrush);
-        painter->setPen(origPen);
+        const bool hovered = !offline && DelegatePaintUtil::isHovered(option, reactionRect);
+        DelegatePaintUtil::drawButton(painter, option, reactionRect.adjusted(0, 0, -1, -1), hovered);
 
         // Emoji
         const QRectF r = reactionRect.adjusted(reactionLayout.emojiOffset, smallMargin, 0, 0);

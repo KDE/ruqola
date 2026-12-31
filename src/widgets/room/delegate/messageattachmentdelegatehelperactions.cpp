@@ -36,24 +36,9 @@ void MessageAttachmentDelegateHelperActions::draw(const MessageAttachmentActions
                                                   const QStyleOptionViewItem &option) const
 {
     const ActionsLayout layout = layoutActions(act, option, messageRect.width());
-    painter->setRenderHint(QPainter::Antialiasing);
     for (const auto &button : std::as_const(layout.buttonList)) {
-        // Draw button
-        const QPen origPen = painter->pen();
-        const QBrush origBrush = painter->brush();
-        const QPen buttonPen(option.palette.color(QPalette::Highlight).darker());
-        QColor backgroundColor = option.palette.color(QPalette::Highlight);
-        backgroundColor.setAlpha(60);
-        const QBrush buttonBrush(backgroundColor);
         const QRectF buttonRect = button.buttonRect.translated(messageRect.topLeft());
-        // Rounded rect
-        painter->setPen(buttonPen);
-        painter->setBrush(buttonBrush);
-        painter->drawRoundedRect(buttonRect, 5, 5);
-        painter->setBrush(origBrush);
-        painter->setPen(origPen);
-        const QRectF r = buttonRect.adjusted((buttonRect.width() - button.buttonRect.width()) / 2, 0, 0, 0);
-        painter->drawText(r, Qt::AlignVCenter | Qt::AlignHCenter, button.text);
+        DelegatePaintUtil::drawButton(painter, option, buttonRect, DelegatePaintUtil::isHovered(option, buttonRect), button.text);
     }
 }
 
