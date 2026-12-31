@@ -45,4 +45,5 @@ Options:
  use-ccache: True
  cppcheck-arguments: '--enable=warning,performance,portability,style,unusedFunction --suppress-xml=cppcheck-suppressions.xml'
  enable-lsan: True
+ enable-ubsan: true
  cmake-options: "-DCI_DISABLE_AUTOTEST=TRUE"
