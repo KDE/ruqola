@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 03:39+0000\n"
-"PO-Revision-Date: 2026-12-29 20:02+0300\n"
+"PO-Revision-Date: 2026-12-30 17:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -5479,7 +5479,7 @@ msgstr "Derin Bağlantı URL’si"
 #: widgets/administratorsettingsdialog/general/generalsettingswidget.cpp:75
 #, kde-format
 msgid "CDN Prefix"
-msgstr "CDN Öneki"
+msgstr "CDN Ön Eki"
 
 #: widgets/administratorsettingsdialog/general/generalsettingswidget.cpp:80
 #: widgets/administratorsettingsdialog/general/generalsettingswidget.cpp:89
@@ -7137,12 +7137,12 @@ msgstr "Paylaşılan Giz"
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:65
 #, kde-format
 msgid "URL room prefix"
-msgstr "URL oda öneki"
+msgstr "URL oda ön eki"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:68
 #, kde-format
 msgid "URL room suffix"
-msgstr "URL oda soneki"
+msgstr "URL oda son eki"
 
 #: widgets/administratorsettingsdialog/videoconference/videoconferencewidget.cpp:71
 #, kde-format
