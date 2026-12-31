@@ -4,7 +4,21 @@
 [Desktop Entry]
 Type=Service
 Name=Ruqola MCP
+Name[ca]=MCP del Ruqola
+Name[ka]=Ruqola MCP
+Name[nl]=Ruqola-MCP
+Name[pt_BR]=Ruqola MCP
+Name[sl]=Ruqola MCP
+Name[tr]=Ruqola MCP
+Name[uk]=MCP Ruqola
 Comment=Control Ruqola (Messages, accounts, …)
+Comment[ca]=Controla el Ruqola (Missatges, comptes…)
+Comment[ka]=Ruqola-ის მართვა (შეტყობინებები, ანგარიშები, ...)
+Comment[nl]=Bestuur Ruqola (berichten, accounts, …)
+Comment[pt_BR]=Controlar o Ruqola (mensagens, contas, …)
+Comment[sl]=Upravljanje aplikacije Ruqola (sporočila, računi …)
+Comment[tr]=Ruqola’yı denetleyin (iletiler, hesaplar, …)
+Comment[uk]=Керування Ruqola (повідомлення, облікові записи…)
 Icon=ruqola
 X-KDE-MCP-Transport=http
 X-KDE-MCP-Url=http://127.0.0.1:8765/mcp
