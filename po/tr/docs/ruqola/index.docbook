@@ -1,0 +1,704 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-kapplication "<application
+>Ruqola</application
+>">
+  <!ENTITY kappname "&i18n-kapplication;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="ruqola" lang="&language;">
+
+<bookinfo id="ruqolainfo">
+
+<title
+>&i18n-kapplication; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2018</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2026‒10‒07</date>
+<releaseinfo
+>2.9.0</releaseinfo>
+
+<abstract>
+<para
+>&i18n-kapplication;, RocketChat için bir istemci uygulamasıdır. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>RocketChat</keyword>
+</keywordset>
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+<para
+>&i18n-kapplication;, Rocket.Chat sunucuları için bir masaüstü istemcisidir. Tümü yerel bir &kde; uygulamasından olmak üzere kanallarda, özel gruplarda, tartışmalarda ve takımlarda sohbet etmenizi, doğrudan iletileşmenizi, dosya paylaşmanızı ve bir sunucuyu yönetmenizi sağlar.</para>
+
+<para
+>&i18n-kapplication;, aynı anda birkaç Rocket.Chat sunucusuna bağlanabilir ve aralarında tez biçimde geçiş yapmanızı sağlar.</para>
+</chapter>
+
+<chapter id="getting-started">
+<title
+>Başlangıç</title>
+
+<sect1 id="adding-server">
+<title
+>Sunucu Ekleme</title>
+<para
+>&i18n-kapplication; ilk kez başlatıldığında bir sunucu hesabı eklemeniz istenir. Başka hesapları daha sonra <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Sunucu Ekle…</guimenuitem
+></menuchoice
+> ögesiyle ekleyebilirsiniz. Sunucu &URL;’sini girin ve bir kimlik doğrulama yöntemi seçin.</para>
+
+<para
+>Sunucunun izin verdiklerine bağlı olarak şu kimlik doğrulama yöntemleri kullanılabilir:</para>
+<itemizedlist>
+<listitem
+><para
+>Kullanıcı adı (veya e-posta) ve parola</para
+></listitem>
+<listitem
+><para
+>Kişisel erişim jetonu</para
+></listitem>
+<listitem
+><para
+>Google, GitHub, GitLab, Facebook veya Twitter gibi OAuth sağlayıcıları</para
+></listitem>
+</itemizedlist>
+
+<para
+>Hesabınızda iki aşamalı kimlik doğrulama etkinse &i18n-kapplication;, oturum açarken kodu sorar. Parolalar sistem cüzdanında depolanır.</para>
+
+<para
+>Sunucu izin veriyorsa <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yeni Kullanıcı Kaydet…</guimenuitem
+></menuchoice
+> ögesiyle yeni bir hesap oluşturabilirsiniz.</para>
+</sect1>
+
+<sect1 id="multiple-servers">
+<title
+>Birkaç Sunucu Kullanma</title>
+<para
+>Yapılandırılmış her hesap bir sekme olarak görünür. Aralarında geçiş yapmak için <menuchoice
+><guimenu
+>Pencere</guimenu
+><guimenuitem
+>Sonraki Sunucu</guimenuitem
+></menuchoice
+> ve <menuchoice
+><guimenu
+>Pencere</guimenu
+><guimenuitem
+>Önceki Sunucu</guimenuitem
+></menuchoice
+> ögelerini kullanın. Hesaplar, ayarlar iletişim kutusunun <guilabel
+>Hesaplar</guilabel
+> sayfasında etkinleştirilebilir, devre dışı bırakılabilir, yeniden sıralanabilir veya kaldırılabilir.</para>
+
+<para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Hesapları Dışa Aktar</guimenuitem
+></menuchoice
+> ve <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Hesapları İçe Aktar</guimenuitem
+></menuchoice
+>, hesap yapılandırmanızı başka bir bilgisayara taşımanızı sağlar.</para>
+</sect1>
+</chapter>
+
+<chapter id="main-window">
+<title
+>Ana Pencere</title>
+
+<sect1 id="room-list">
+<title
+>Oda Listesi</title>
+<para
+>Pencerenin sol tarafında kanallarınız, özel gruplarınız, doğrudan iletileriniz, tartışmalarınız ve takımlarınız listelenir. Üstteki arama alanı listeyi süzer. Durumunuz (çevrim içi, meşgul, uzakta, çevrim dışı veya özel bir durum) pencerenin altındaki durum çubuğundan değiştirilebilir.</para>
+
+<para
+><guimenu
+>Görünüm</guimenu
+> menüsü, listenin görünümünü değiştirir:</para>
+<itemizedlist>
+<listitem
+><para
+><guimenuitem
+>Sıkıştırılmış</guimenuitem
+>, <guimenuitem
+>Orta</guimenuitem
+> veya <guimenuitem
+>Genişletilmiş</guimenuitem
+> görüntü</para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Son İletiye Göre</guimenuitem
+> veya <guimenuitem
+>Abecesel</guimenuitem
+> sıralama, isteğe bağlı olarak <guimenuitem
+>Okunmamışlar En Üstte</guimenuitem
+></para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Oda Avatarını Göster</guimenuitem
+> ve <guimenuitem
+>Sık Kullanılan Odayı Göster</guimenuitem
+></para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Tüm Kanalları Okundu Olarak İmle</guimenuitem
+></para
+></listitem>
+</itemizedlist>
+
+<para
+><menuchoice
+><guimenu
+>Kanal</guimenu
+><guimenuitem
+>Sonraki Okunmamış Kanala Atla</guimenuitem
+></menuchoice
+>, okunmamış iletileri olan sonraki odaya götürür.</para>
+</sect1>
+
+<sect1 id="room-view">
+<title
+>Oda Görünümü</title>
+<para
+>Pencerenin sağ tarafı, seçili odanın iletilerini gösterir. Üst bilgi, oda adını ve konusunu görüntüler; odayı sık kullanılan olarak imleme, oda bilgilerini açma, kullanıcılarını listeleme, iletilerde arama, arama başlatma ve oda menüsünü açma düğmelerini içerir.</para>
+
+<para
+>Oda menüsü şunlara erişim sağlar:</para>
+<itemizedlist>
+<listitem
+><para
+>Sabitlenen, yıldızlanan ve söz edilen iletiler, ileti dizileri, tartışmalar ve dosya ekleri</para
+></listitem>
+<listitem
+><para
+>Kullanıcı ekleme veya davet etme, yasaklanmış kullanıcıları gösterme</para
+></listitem>
+<listitem
+><para
+>Bu odanın bildirim ayarları</para
+></listitem>
+<listitem
+><para
+>İletilerin kendiliğinden çevrilmesi</para
+></listitem>
+<listitem
+><para
+>İletileri dışa aktarma veya budama (gerekli izinlerle)</para
+></listitem>
+<listitem
+><para
+>Sunucu desteklediğinde uçtan uca şifreleme</para
+></listitem>
+</itemizedlist>
+</sect1>
+</chapter>
+
+<chapter id="messages">
+<title
+>İletiler</title>
+
+<sect1 id="writing-messages">
+<title
+>İleti Yazma</title>
+<para
+>İletinizi odanın altındaki metin alanına yazın ve göndermek için &Enter; düğmesine basın. İletiler Markdown biçimlendirmesini destekler. <literal
+>@</literal
+> yazmak kullanıcı adlarını, <literal
+>#</literal
+> kanal adlarını, <literal
+>:</literal
+> ise emojileri tamamlar; <literal
+>/</literal
+> sunucuda kullanılabilen eğik çizgi komutlarını listeler.</para>
+
+<para
+>Metin alanının yanındaki düğmelerle şunları yapabilirsiniz:</para>
+<itemizedlist>
+<listitem
+><para
+>Sunucunun özel emojileri de içinde olmak üzere emoji ekleme</para
+></listitem>
+<listitem
+><para
+>Bir veya daha çok dosya iliştirme (sürükleyip bırakabilir veya yapıştırabilirsiniz de)</para
+></listitem>
+<listitem
+><para
+>Sesli veya görüntülü ileti kaydedip gönderme</para
+></listitem>
+<listitem
+><para
+>Ekran görüntüsü alma gibi, eklentilerin sağladığı araçları kullanma</para
+></listitem>
+</itemizedlist>
+
+<para
+>Yazım denetimi ve kendiliğinden düzeltme yazarken kullanılabilir ve ayarlar iletişim kutusunda yapılandırılabilir.</para>
+</sect1>
+
+<sect1 id="message-actions">
+<title
+>İletiler Üzerinde İşlem Yapma</title>
+<para
+>Bir iletinin üzerine gelindiğinde tepki ekleme, dizide yanıtlama veya iletiyi yıldızlama düğmeleri gösterilir. Bağlam menüsü, izinlerinize bağlı olarak daha çok eylem sunar:</para>
+<itemizedlist>
+<listitem
+><para
+>İletiyi düzenleme, silme veya alıntılama</para
+></listitem>
+<listitem
+><para
+>İletiyi, seçimi veya iletinin bağlantısını kopyalama</para
+></listitem>
+<listitem
+><para
+>Dizide yanıtlama, diziyi izleme veya izlemeyi bırakma, tüm diziyi gösterme</para
+></listitem>
+<listitem
+><para
+>İletiden bir tartışma veya özel konuşma başlatma</para
+></listitem>
+<listitem
+><para
+>İletiyi sabitleme, yıldızlama, iletme veya bildirme</para
+></listitem>
+<listitem
+><para
+>İletiyi okunmamış olarak imleme</para
+></listitem>
+<listitem
+><para
+>İletiyi çevirme veya özgün metni gösterme</para
+></listitem>
+<listitem
+><para
+>Sunucuda etkinse okundu bilgilerini gösterme</para
+></listitem>
+</itemizedlist>
+
+<para
+>Görseller, videolar ve sesler satır içinde görüntülenir ve bir görüntüleyicide açılabilir. &URL; ön izlemeleri ayarlardan etkinleştirilebilir.</para>
+</sect1>
+
+<sect1 id="searching">
+<title
+>Arama</title>
+<para
+>Geçerli odanın iletilerinde arama yapmak için oda üst bilgisindeki arama düğmesini kullanın. <menuchoice
+><guimenu
+>Kanal</guimenu
+><guimenuitem
+>Odaya Katıl…</guimenuitem
+></menuchoice
+>, <guimenuitem
+>Takıma Katıl…</guimenuitem
+> ve <guimenuitem
+>Özel Bir Konuşma Aç…</guimenuitem
+>; oda, takım ve kullanıcı bulmak için sunucu dizininde arama yapar.</para>
+</sect1>
+</chapter>
+
+<chapter id="rooms">
+<title
+>Odalar, Tartışmalar ve Takımlar</title>
+<para
+><guimenu
+>Kanal</guimenu
+> menüsü şunları oluşturmanızı sağlar:</para>
+<itemizedlist>
+<listitem
+><para
+><guimenuitem
+>Yeni Bir Kanal Oluştur…</guimenuitem
+>: isteğe bağlı olarak salt okunur, yayın yapan veya şifrelenmiş olabilen, herkese açık bir kanal veya özel bir grup</para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Doğrudan İleti Oluştur…</guimenuitem
+>: bir veya daha çok kullanıcıyla bir konuşma</para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Tartışma Oluştur…</guimenuitem
+>: bir odaya bağlı bir alt konuşma</para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Takım Oluştur…</guimenuitem
+>: kendi kanalları olan bir kullanıcı grubu</para
+></listitem>
+</itemizedlist>
+
+<para
+>Oda bilgileri iletişim kutusu; odanın adını, konusunu, duyurusunu, açıklamasını ve avatarını gösterir. Sahipler bunları düzenleyebilir, oda türünü değiştirebilir, bir parola ayarlayabilir ve salt okunur kipi veya ileti budama gibi seçenekleri yapılandırabilir. Takım sahipleri takım kanalları ekleyebilir, kaldırabilir ve dönüştürebilir.</para>
+</chapter>
+
+<chapter id="notifications">
+<title
+>Bildirimler</title>
+<para
+>&i18n-kapplication;, yeni iletileri ve söz etmeleri size bildirmek için masaüstü bildirim sistemini kullanır; oda listesinde ve sistem tepsisinde okunmamış ileti sayaçlarını gösterir. Bildirim davranışı (masaüstü uyarısı, ses, e-posta), oda menüsündeki <guimenuitem
+>Bildirimi Yapılandır…</guimenuitem
+> ögesiyle her oda için ayarlanabilir.</para>
+
+<para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Bildirim Geçmişini Göster</guimenuitem
+></menuchoice
+>, oturum sırasında aldığınız bildirimleri listeler.</para>
+</chapter>
+
+<chapter id="encryption">
+<title
+>Uçtan Uca Şifreleme</title>
+<para
+>Sunucu etkinleştirdiğinde &i18n-kapplication;, doğrudan iletiler ve özel gruplar için Rocket.Chat uçtan uca şifrelemesini destekler. Şifreleme anahtarlarınız, <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Hesabım…</guimenuitem
+></menuchoice
+> iletişim kutusunun <guilabel
+>Şifreleme</guilabel
+> sayfasında yönetebileceğiniz bir parolayla korunur. Şifrelenmiş odaların üst bilgisinde bir kilit simgesi gösterilir. Şifrelenmiş iletilerin içeriğinde arama yapılamayacağını unutmayın.</para>
+</chapter>
+
+<chapter id="my-account">
+<title
+>Hesabım</title>
+<para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Hesabım…</guimenuitem
+></menuchoice
+>, Rocket.Chat profilinizi yönetmenizi sağlar:</para>
+<itemizedlist>
+<listitem
+><para
+>Profil: ad, kullanıcı adı, e-posta, avatar, durum iletisi ve parola</para
+></listitem>
+<listitem
+><para
+>Sunucunun sunduğu tercihler</para
+></listitem>
+<listitem
+><para
+>İki aşamalı kimlik doğrulama (e-posta veya TOTP)</para
+></listitem>
+<listitem
+><para
+>Uçtan uca şifreleme anahtarları</para
+></listitem>
+<listitem
+><para
+>Kişisel erişim jetonları</para
+></listitem>
+<listitem
+><para
+>Hesabınızda oturum açmış aygıtlar</para
+></listitem>
+<listitem
+><para
+>Özellik ön izlemeleri</para
+></listitem>
+</itemizedlist>
+</chapter>
+
+<chapter id="administration">
+<title
+>Sunucu Yönetimi</title>
+<para
+>Gerekli izinlere sahip kullanıcılar, sunucuyu <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yönetim</guimenuitem
+></menuchoice
+> menüsünden yönetebilir.</para>
+
+<para
+><guimenuitem
+>Yönetici…</guimenuitem
+>; sunucu bilgilerine, odalara, kullanıcılara, davetlere, özel emojilere, özel seslere, özel kullanıcı durumlarına, rollere, izinlere, OAuth uygulamalarına, denetim konsoluna ve sunucu günlüklerine erişim sağlar.</para>
+
+<para
+><guimenuitem
+>Sunucu Ayarları…</guimenuitem
+>, sunucu yapılandırmasını değiştirmenizi; <guimenuitem
+>Uygulamalar</guimenuitem
+> girdileri ise Rocket.Chat Marketplace uygulamalarına göz atmanızı ve onları yönetmenizi sağlar.</para>
+
+<para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Sunucu Denetim Listesi…</guimenuitem
+></menuchoice
+>, sunucu yapılandırmasını yaygın sorunlara karşı denetler.</para>
+</chapter>
+
+<chapter id="offline">
+<title
+>Çevrim Dışı Kip</title>
+<para
+>&i18n-kapplication;, iletileri yerel bir veri tabanında tutabilir (<guilabel
+>Genel</guilabel
+> ayarlarında <guilabel
+>Yerel veri tabanını etkinleştir</guilabel
+> seçeneğini etkinleştirin); böylece odalar daha hızlı görüntülenir ve bağlantı kesildiğinde okunabilir kalır. <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çevrim Dışı Olarak Çalış</guimenuitem
+></menuchoice
+>, sunucu bağlantısını bilerek keser.</para>
+</chapter>
+
+<chapter id="configuration">
+<title
+>&i18n-kapplication; Uygulamasını Yapılandırma</title>
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&i18n-kapplication; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+>, şu sayfaları içeren ayarlar iletişim kutusunu açar:</para>
+<variablelist>
+<varlistentry
+><term
+><guilabel
+>Hesaplar</guilabel
+></term>
+<listitem
+><para
+>Sunucu hesaplarını ekleyin, değiştirin, etkinleştirin, devre dışı bırakın veya kaldırın.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Genel</guilabel
+></term>
+<listitem
+><para
+>Sistem tepsisi simgesi, başlangıçtaki durum, görsel ve &URL; ön izlemeleri, canlandırmalı GIF’ler, yerel veri tabanı, günlükleme ve diğer davranış seçenekleri.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Yazı tipi</guilabel
+></term>
+<listitem
+><para
+>İletileri görüntülemek için kullanılan yazı tipi.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Yazım Denetimi</guilabel
+> ve <guilabel
+>Kendiliğinden Düzeltme</guilabel
+></term>
+<listitem
+><para
+>Yazarken kullanılan dil ve düzeltme kuralları.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Çeviri</guilabel
+></term>
+<listitem
+><para
+>İletileri çevirmek için kullanılan çeviri motoru.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Erişilebilirlik</guilabel
+></term>
+<listitem
+><para
+>Kullanılabilir olduğunda metinden konuşmaya ve konuşmadan metne seçenekleri.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Eklentiler</guilabel
+></term>
+<listitem
+><para
+>Metin paylaşma, web kısayolları, ekran görüntüleri veya yapay zekâ motoruyla metin oluşturma gibi eklentileri etkinleştirin veya devre dışı bırakın.</para
+></listitem
+></varlistentry>
+<varlistentry
+><term
+><guilabel
+>Kullanıcı Geri Bildirimi</guilabel
+></term>
+<listitem
+><para
+>Geliştiricilere hangi anonim kullanım istatistiklerinin gönderileceğini seçin.</para
+></listitem
+></varlistentry>
+</variablelist>
+<para
+>Renk şeması <guimenu
+>Ayarlar</guimenu
+> menüsünden, ileti yazı tipi boyutu ise <guimenu
+>Görünüm</guimenu
+> menüsünden değiştirilebilir.</para>
+</chapter>
+
+<chapter id="tools">
+<title
+>Araçlar</title>
+<para
+><guimenu
+>Araçlar</guimenu
+> menüsü, çoğunlukla sorun gidermede yararlı olan yardımcılar sağlar:</para>
+<itemizedlist>
+<listitem
+><para
+><guimenuitem
+>Kanal Günlüğünü Göster</guimenuitem
+> ve <guimenuitem
+>Sunucu Hatalarını Göster</guimenuitem
+></para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Rocket.Chat Bilgisini Göster</guimenuitem
+>: sunucunun sürümü ve yetenekleri</para
+></listitem>
+<listitem
+><para
+><guimenuitem
+>Yeniden Cüzdan Erişimi İste</guimenuitem
+>: parola cüzdandan okunamadığında</para
+></listitem>
+</itemizedlist>
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-kapplication;</para>
+<para
+>Program telif hakkı 2018–2026 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; &Laurent.Montel; &Laurent.Montel.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->

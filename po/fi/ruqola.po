@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:09+0000\n"
+"POT-Creation-Date: 2026-12-31 01:00+0000\n"
 "PO-Revision-Date: 2026-03-03 17:06+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -8059,19 +8059,19 @@ msgctxt "@title:window"
 msgid "Ask Application"
 msgstr "Kysy sovellusta"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:29
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:30
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Let your admin know why this app would be useful"
 msgstr "Kerro ylläpidolle, miksi sovelluksesta olisi hyötyä"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:35
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Message for workspace admin"
 msgstr "Viesti työtilan ylläpidolle"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:48
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:49
 #, kde-format
 msgid "Want to use %1"
 msgstr "Haluaa käyttää: %1"
@@ -8851,7 +8851,7 @@ msgctxt "@option:check"
 msgid "Remove logs stored on disk"
 msgstr "Poista levylle talletetut lokit"
 
-#: widgets/configuredialog/removeaccountwidget.cpp:41
+#: widgets/configuredialog/removeaccountwidget.cpp:42
 #, kde-format
 msgid "Do you want to remove this account '%1'?"
 msgstr "Haluatko poistaa tilin ”%1”?"

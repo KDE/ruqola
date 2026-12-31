@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:09+0000\n"
+"POT-Creation-Date: 2026-12-31 01:00+0000\n"
 "PO-Revision-Date: 2024-12-24 20:22+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -8057,19 +8057,19 @@ msgctxt "@title:window"
 msgid "Ask Application"
 msgstr "आवेदनम् पृच्छतु"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:29
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:30
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Let your admin know why this app would be useful"
 msgstr "भवतः व्यवस्थापकं ज्ञापयन्तु यत् एतत् एप् किमर्थं उपयोगी भविष्यति"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:35
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Message for workspace admin"
 msgstr "कार्यक्षेत्रप्रशासकस्य कृते सन्देशः"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:48
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:49
 #, kde-format
 msgid "Want to use %1"
 msgstr "%1 इत्यस्य उपयोगं कर्तुम् इच्छति"
@@ -8858,7 +8858,7 @@ msgctxt "@option:check"
 msgid "Remove logs stored on disk"
 msgstr "डिस्कमध्ये संगृहीतं लॉग्स् निष्कासयन्तु"
 
-#: widgets/configuredialog/removeaccountwidget.cpp:41
+#: widgets/configuredialog/removeaccountwidget.cpp:42
 #, kde-format
 msgid "Do you want to remove this account '%1'?"
 msgstr "किं भवान् एतत् खातं '%1' अपसारयितुम् इच्छति?"

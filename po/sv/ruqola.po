@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:09+0000\n"
+"POT-Creation-Date: 2026-12-31 01:00+0000\n"
 "PO-Revision-Date: 2026-09-27 14:59+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -8020,19 +8020,19 @@ msgctxt "@title:window"
 msgid "Ask Application"
 msgstr "Fråga program"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:29
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:30
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Let your admin know why this app would be useful"
 msgstr "Tala om för din administratör varför programmet skulle vara användbart"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:35
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Message for workspace admin"
 msgstr "Meddelande till administratörer av arbetsytan"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:48
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:49
 #, kde-format
 msgid "Want to use %1"
 msgstr "Vill använda %1"
@@ -8810,7 +8810,7 @@ msgctxt "@option:check"
 msgid "Remove logs stored on disk"
 msgstr "Ta bort loggar lagrade på disk"
 
-#: widgets/configuredialog/removeaccountwidget.cpp:41
+#: widgets/configuredialog/removeaccountwidget.cpp:42
 #, kde-format
 msgid "Do you want to remove this account '%1'?"
 msgstr "Vill du ta bort kontot '%1'?"

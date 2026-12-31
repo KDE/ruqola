@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:09+0000\n"
+"POT-Creation-Date: 2026-12-31 01:00+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-doc@kde.org>\n"
@@ -8095,19 +8095,19 @@ msgctxt "@title:window"
 msgid "Ask Application"
 msgstr "Demandi Aplikaĵon"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:29
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:30
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Let your admin know why this app would be useful"
 msgstr "Lasu vian admin ekscii kial ĉi apo estus utila"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:35
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Message for workspace admin"
 msgstr "Mesaĝo por laborspaca admin"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:48
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:49
 #, kde-format
 msgid "Want to use %1"
 msgstr "Volas uzi %1"
@@ -8886,7 +8886,7 @@ msgctxt "@option:check"
 msgid "Remove logs stored on disk"
 msgstr "Forigi protokolojn konservitajn sur disko"
 
-#: widgets/configuredialog/removeaccountwidget.cpp:41
+#: widgets/configuredialog/removeaccountwidget.cpp:42
 #, kde-format
 msgid "Do you want to remove this account '%1'?"
 msgstr "Ĉu vi volas forigi ĉi tiun konton '%1'?"

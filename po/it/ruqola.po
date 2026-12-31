@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:09+0000\n"
+"POT-Creation-Date: 2026-12-31 01:00+0000\n"
 "PO-Revision-Date: 2026-12-14 10:21+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -7953,7 +7953,7 @@ msgctxt "@title:window"
 msgid "Ask Application"
 msgstr "Richiedi applicazione"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:29
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:30
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Let your admin know why this app would be useful"
@@ -7961,13 +7961,13 @@ msgstr ""
 "Fai sapere al tuo amministratore perché questa applicazione potrebbe essere "
 "utile"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:35
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:36
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Message for workspace admin"
 msgstr "Messaggio per l'amministratore dell'area di lavoro"
 
-#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:48
+#: widgets/applicationssettingsdialog/applicationssettingsaskapplicationwidget.cpp:49
 #, kde-format
 msgid "Want to use %1"
 msgstr "Vorrei utilizzare %1"
@@ -8724,7 +8724,7 @@ msgctxt "@option:check"
 msgid "Remove logs stored on disk"
 msgstr "Rimuovi i log archiviati su disco"
 
-#: widgets/configuredialog/removeaccountwidget.cpp:41
+#: widgets/configuredialog/removeaccountwidget.cpp:42
 #, kde-format
 msgid "Do you want to remove this account '%1'?"
 msgstr "Vuoi rimuovere questo account «%1»?"
