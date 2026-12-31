@@ -245,11 +245,11 @@ void MessageListDelegate::setSearchText(const QString &newSearchText)
     }
 }
 
-void MessageListDelegate::drawLastSeenLine(QPainter *painter, int displayLastSeenY, const QStyleOptionViewItem &option)
+void MessageListDelegate::drawLastSeenLine(QPainter *painter, int displayLastSeenY, const QStyleOptionViewItem &option, const QColor &drawLastSeenLineColor)
 {
     qCDebug(RUQOLA_NOTIFICATION_DELEGATE_LAST_UNSEENLINE_WIDGETS_LOG) << "Draw last unseed line";
     const QPen origPen = painter->pen();
-    painter->setPen(Qt::red);
+    painter->setPen(drawLastSeenLineColor);
     painter->drawLine(option.rect.left(), displayLastSeenY, option.rect.right(), displayLastSeenY);
     painter->setPen(origPen);
 }
@@ -268,7 +268,8 @@ void MessageListDelegate::drawModerationDate(QPainter *painter,
                                              const QModelIndex &index,
                                              const QStyleOptionViewItem &option,
                                              const QString &roomName,
-                                             bool drawLastSeenLine)
+                                             bool drawLastSeenLine,
+                                             const QColor &drawLastSeenLineColor)
 {
     const QPen origPen = painter->pen();
     const qreal margin = MessageDelegateUtils::basicMargin();
@@ -280,7 +281,7 @@ void MessageListDelegate::drawModerationDate(QPainter *painter,
     const int lineY = (dateAreaRect.top() + dateAreaRect.bottom()) / 2;
     if (drawLastSeenLine) {
         qCDebug(RUQOLA_NOTIFICATION_DELEGATE_LAST_UNSEENLINE_WIDGETS_LOG) << "Draw last unseed line on moderation date" << dateAndRoomNameStr;
-        painter->setPen(Qt::red);
+        painter->setPen(drawLastSeenLineColor);
     } else {
         QColor lightColor(painter->pen().color());
         lightColor.setAlpha(60);
@@ -291,7 +292,11 @@ void MessageListDelegate::drawModerationDate(QPainter *painter,
     painter->setPen(origPen);
 }
 
-void MessageListDelegate::drawDate(QPainter *painter, const QModelIndex &index, const QStyleOptionViewItem &option, bool drawLastSeenLine)
+void MessageListDelegate::drawDate(QPainter *painter,
+                                   const QModelIndex &index,
+                                   const QStyleOptionViewItem &option,
+                                   bool drawLastSeenLine,
+                                   const QColor &drawLastSeenLineColor)
 {
     const QPen origPen = painter->pen();
     const qreal margin = MessageDelegateUtils::basicMargin();
@@ -303,7 +308,7 @@ void MessageListDelegate::drawDate(QPainter *painter, const QModelIndex &index, 
     const int lineY = (dateAreaRect.top() + dateAreaRect.bottom()) / 2;
     if (drawLastSeenLine) {
         qCDebug(RUQOLA_NOTIFICATION_DELEGATE_LAST_UNSEENLINE_WIDGETS_LOG) << "Draw last unseed line on date" << dateStr;
-        painter->setPen(Qt::red);
+        painter->setPen(drawLastSeenLineColor);
     } else {
         QColor lightColor(painter->pen().color());
         lightColor.setAlpha(60);
@@ -559,16 +564,16 @@ void MessageListDelegate::paint(QPainter *painter, const QStyleOptionViewItem &o
     // Draw date if it differs from the previous message
     const bool displayLastSeenMessage = index.data(MessagesModel::DisplayLastSeenMessage).toBool();
     if (message->moderationMessage() && !message->moderationMessage()->isEmpty()) {
-        drawModerationDate(painter, index, option, message->moderationMessage()->roomName(), displayLastSeenMessage);
+        drawModerationDate(painter, index, option, message->moderationMessage()->roomName(), displayLastSeenMessage, mReplyThreadColorMode);
     } else if (index.data(MessagesModel::DateDiffersFromPrevious).toBool()) {
         if (displayLastSeenMessage) {
             qCDebug(RUQOLA_NOTIFICATION_DELEGATE_LAST_UNSEENLINE_WIDGETS_LOG)
                 << "Draw last unseed line displayLastSeenMessage (displayLastSeenMessage): " << message->text();
         }
-        drawDate(painter, index, option, displayLastSeenMessage);
+        drawDate(painter, index, option, displayLastSeenMessage, mReplyThreadColorMode);
     } else if (displayLastSeenMessage) {
         qCDebug(RUQOLA_NOTIFICATION_DELEGATE_LAST_UNSEENLINE_WIDGETS_LOG) << "Draw last unseed line displayLastSeenMessage: " << message->text();
-        drawLastSeenLine(painter, qRound(layout.displayLastSeenMessageY), option);
+        drawLastSeenLine(painter, qRound(layout.displayLastSeenMessageY), option, mReplyThreadColorMode);
     }
 
     // Timestamp. Normally drawn at its laid-out position; only the Normal layout's

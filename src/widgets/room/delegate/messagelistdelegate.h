@@ -63,7 +63,8 @@ public:
 
     [[nodiscard]] bool helpEvent(QHelpEvent *event, QAbstractItemView *view, const QStyleOptionViewItem &option, const QModelIndex &index) override;
 
-    static void drawDate(QPainter *painter, const QModelIndex &index, const QStyleOptionViewItem &option, bool drawLastSeenLine);
+    static void
+    drawDate(QPainter *painter, const QModelIndex &index, const QStyleOptionViewItem &option, bool drawLastSeenLine, const QColor &drawLastSeenLineColor);
 
     void setShowThreadContext(bool b);
 
@@ -132,9 +133,14 @@ private:
     LIBRUQOLAWIDGETS_NO_EXPORT void clearAvatarSizeHintCache();
 
     [[nodiscard]] MessageListLayoutBase::Layout doLayout(const QStyleOptionViewItem &option, const QModelIndex &index) const;
-    static LIBRUQOLAWIDGETS_NO_EXPORT void drawLastSeenLine(QPainter *painter, int displayLastSeenY, const QStyleOptionViewItem &option);
     static LIBRUQOLAWIDGETS_NO_EXPORT void
-    drawModerationDate(QPainter *painter, const QModelIndex &index, const QStyleOptionViewItem &option, const QString &roomName, bool drawLastSeenLine);
+    drawLastSeenLine(QPainter *painter, int displayLastSeenY, const QStyleOptionViewItem &option, const QColor &drawLastSeenLineColor);
+    static LIBRUQOLAWIDGETS_NO_EXPORT void drawModerationDate(QPainter *painter,
+                                                              const QModelIndex &index,
+                                                              const QStyleOptionViewItem &option,
+                                                              const QString &roomName,
+                                                              bool drawLastSeenLine,
+                                                              const QColor &drawLastSeenLineColor);
     [[nodiscard]] static LIBRUQOLAWIDGETS_NO_EXPORT QRect reactionsRect(const MessageListLayoutBase::Layout &layout);
     [[nodiscard]] static LIBRUQOLAWIDGETS_NO_EXPORT QRect threadRect(const MessageListLayoutBase::Layout &layout);
     [[nodiscard]] static LIBRUQOLAWIDGETS_NO_EXPORT QRect discussionRect(const MessageListLayoutBase::Layout &layout);
