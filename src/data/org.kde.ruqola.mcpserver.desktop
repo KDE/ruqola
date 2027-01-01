@@ -4,6 +4,7 @@
 [Desktop Entry]
 Type=Service
 Name=Ruqola MCP
+Name[ar]=خادم MCP رقولة
 Name[ca]=MCP del Ruqola
 Name[ka]=Ruqola MCP
 Name[nl]=Ruqola-MCP
@@ -12,6 +13,7 @@ Name[sl]=Ruqola MCP
 Name[tr]=Ruqola MCP
 Name[uk]=MCP Ruqola
 Comment=Control Ruqola (Messages, accounts, …)
+Comment[ar]=التحكم في رقولة (الرسائل، الحسابات، …)
 Comment[ca]=Controla el Ruqola (Missatges, comptes…)
 Comment[ka]=Ruqola-ის მართვა (შეტყობინებები, ანგარიშები, ...)
 Comment[nl]=Bestuur Ruqola (berichten, accounts, …)
