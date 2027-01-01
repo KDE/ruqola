@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ruqola\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:00+0000\n"
+"POT-Creation-Date: 2027-01-01 01:01+0000\n"
 "PO-Revision-Date: 2026-12-12 13:55+0100\n"
 "Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
@@ -11561,100 +11561,100 @@ msgctxt "@title:window"
 msgid "Error Opening File"
 msgstr "Fout bij openen van bestand"
 
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:66
-#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:174
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:53
+#: widgets/room/delegate/messagedelegatehelperconferencevideo.cpp:161
 #, kde-format
 msgid "Join"
 msgstr "Deelnemen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:445
+#: widgets/room/delegate/messagelistdelegate.cpp:450
 #, kde-format
 msgid "User Info"
 msgstr "Gebruikersinformatie"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:456
+#: widgets/room/delegate/messagelistdelegate.cpp:461
 #: widgets/room/messagelistview.cpp:582
 #, kde-format
 msgctxt "@action"
 msgid "Start a Private Conversation"
 msgstr "Een privé conversatie beginnen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:472
+#: widgets/room/delegate/messagelistdelegate.cpp:477
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "Oorspronkelijke bericht tonen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:472
+#: widgets/room/delegate/messagelistdelegate.cpp:477
 #: widgets/room/messagelistview.cpp:694 widgets/room/messagelistview.cpp:756
 #, kde-format
 msgctxt "@action"
 msgid "Translate Message"
 msgstr "Bericht vertalen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:741
+#: widgets/room/delegate/messagelistdelegate.cpp:746
 #, kde-format
 msgid "1 reply"
 msgid_plural "%1 replies"
 msgstr[0] "1 antwoord"
 msgstr[1] "%1 antwoorden"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:751
+#: widgets/room/delegate/messagelistdelegate.cpp:756
 #, kde-format
 msgid "1 message"
 msgid_plural "%1 messages"
 msgstr[0] "1 bericht"
 msgstr[1] "%1 berichten"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:751
+#: widgets/room/delegate/messagelistdelegate.cpp:756
 #, kde-format
 msgid "No message yet"
 msgstr "Nog geen bericht"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1176
+#: widgets/room/delegate/messagelistdelegate.cpp:1181
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Following"
 msgstr "Bezig met volgen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1180
+#: widgets/room/delegate/messagelistdelegate.cpp:1185
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been pinned"
 msgstr "Bericht is vastgepind"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1184
+#: widgets/room/delegate/messagelistdelegate.cpp:1189
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has been starred"
 msgstr "Bericht heeft een ster gekregen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1188
+#: widgets/room/delegate/messagelistdelegate.cpp:1193
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Message has a translated text"
 msgstr "Melding heeft een vertaalde tekst"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1192
+#: widgets/room/delegate/messagelistdelegate.cpp:1197
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reply in Thread"
 msgstr "In discussie antwoorden"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1196
+#: widgets/room/delegate/messagelistdelegate.cpp:1201
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add reaction"
 msgstr "Reactie toevoegen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1202
+#: widgets/room/delegate/messagelistdelegate.cpp:1207
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop"
 msgstr "Stoppen"
 
-#: widgets/room/delegate/messagelistdelegate.cpp:1202
+#: widgets/room/delegate/messagelistdelegate.cpp:1207
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Speak Text"
